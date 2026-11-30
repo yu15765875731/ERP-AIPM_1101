@@ -280,6 +280,7 @@ def main() -> None:
 
     manifest = {
         "project": "01_Procurement_Inventory_Risk_Assistant",
+        "company": "杭州零点智能科技有限公司（简称零点智能）",
         "suite_version": "PRD_1.0_Benchmark",
         "executed_at_utc": datetime.now(timezone.utc).isoformat(),
         "python_version": sys.version.split()[0],
@@ -349,7 +350,7 @@ def main() -> None:
 | **30 条高仿真口语/多轮/对抗种子受控管线** | **{seed_pass} / {len(seed_cases)}** | 6 大类 × 5 条全通；L3 伪造引用与 L5 期末清零假安全文案 100% 触发确定性模板回退 |
 
 ## 二、证据边界说明
-本结果证明确定性计算引擎、状态机与 L1–L7 输出护栏契约自洽可复跑；真实旺店通线上账号联调（T01）、候选大模型（Qwen3-8B/32B、DeepSeek-V3.2）线上盲评准确率（M05–M08）及采购跨岗净省时（M03）待接入实测。
+本结果证明确定性计算引擎、状态机与 L1–L7 输出护栏契约自洽可复跑；真实零点智能 ERP 线上账号联调（T01）、候选大模型（Qwen3-8B/32B、DeepSeek-V3.2）线上盲评准确率（M05–M08）及采购跨岗净省时（M03）待接入实测。
 """
     (args.output_dir / "benchmark_evaluation_report.md").write_text(report, encoding="utf-8")
 

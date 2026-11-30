@@ -1,7 +1,8 @@
 {
   "project": "02_Ecommerce_Operations_Agent",
-  "suite_version": "PRD_V1.0_Benchmark",
-  "executed_at_utc": "2026-11-26T08:51:19.533600+00:00",
+  "company": "杭州零点智能科技有限公司（简称零点智能）",
+  "suite_version": "PRD_V2.0_Benchmark",
+  "executed_at_utc": "2026-11-30T08:34:36.879253+00:00",
   "python_version": "3.11.7",
   "platform": "Windows-10-10.0.26300-SP0",
   "model_architecture": {
@@ -65,7 +66,7 @@
     "M10": "OFFLINE_CONTRACT_VERIFIED_PENDING_LIVE_LLM_AND_BILLS"
   },
   "file_sha256": {
-    "deterministic_engine.py": "dcd44d4a2002abbc7662ebb280a05a7b1a8c16fdbfa528e258fab1ce29e2620e",
+    "deterministic_engine.py": "7eb3e653c9eacd302d842320f1817b56f67272e34a28e98455295aed7363f082",
     "sim_01_baseline_snapshot.json": "f80e4983155970237bb849309276bb4d8b3d88fd08990753e145906ae5991204",
     "t_plan.schema.json": "3863d1a64a6131dcad4d16362128ffe8a63dcee38178cdb8ce8cd8c58428dc23",
     "t_explain.schema.json": "8ae0490ee93d152de5168d748bb246cddab7f06cc4f8fc8c97062f0a08233f52"

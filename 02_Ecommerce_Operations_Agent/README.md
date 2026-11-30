@@ -1,12 +1,12 @@
 # 项目二测试集 - 电商运营Agent（大模型问数归因评测基准与受控指标架构）
 
-> **lybj@Huice** | 2026-11-26 | E-commerce Operations Agent Benchmark Suite (PRD V1.0)
+> **lybj@Lingdian（杭州零点智能科技有限公司）** | 2026-11-30 | E-commerce Operations Agent Benchmark Suite (PRD V2.0)
 
 ---
 
 ## 一、项目介绍
 
-本目录是 **《电商运营Agent（一期：经营问数、异动穿透、周度复盘与核查跟进）》** 的标准化算法评测集、分层模型架构骨架与自动化验证仓库。面向电商 ERP（旺店通/慧策生态）经营下游场景，针对多店铺、多 SKU 周度复盘中**“销售额增长但经营贡献利润 CM1 下降”**等典型异动，构建“**白名单受控指标服务（轻量 Text2DSL）＋ 精确有理数双分解桥引擎 ＋ 事实/假设分离七层护栏**”的完整评测体系。
+本目录是 **《电商运营Agent（一期：经营问数、异动穿透、周度复盘与核查跟进）》** 的标准化算法评测集、分层模型架构骨架与自动化验证仓库。面向**杭州零点智能科技有限公司（简称零点智能）电商 ERP** 经营下游场景，针对多店铺、多 SKU 周度复盘中**“销售额增长但经营贡献利润 CM1 下降”**等典型异动，构建“**白名单受控指标服务（轻量 Text2DSL）＋ 精确有理数双分解桥引擎 ＋ 事实/假设分离七层护栏**”的完整评测体系。
 
 ### 测试集定位
 
@@ -92,8 +92,8 @@
 │   ├── tuning_fewshot_dev.json             # 4 条物理隔离的 Few-Shot 调优示例
 │   └── blind_ops_seed_30_inputs.jsonl      # [自动生成] 无标签运营提问盲测输入
 ├── docs/                                   # 正式 PRD 与深度竞品分析报告
-│   ├── 项目二PRD_V1.0.md                   # 项目二完整产品需求与架构契约主文档
-│   └── 竞品分析-项目二_V1.0.md             # 五大竞品(慧经营/聚胜算/金蝶/观远/帆软)深度报告
+│   ├── 项目二PRD_V2.0.md                   # 项目二完整产品需求与架构契约主文档
+│   └── 竞品分析-项目二_V2.0.md             # 五大竞品(慧经营/聚胜算/金蝶/观远/帆软)深度报告
 ├── fig_use/                                # 架构图、泳道图、UI高保真原型与选型配图
 ├── frontend/                               # 交互式架构白板浏览器预览
 │   └── index.html
@@ -175,11 +175,11 @@ python experiments.py --planner_model "Qwen/Qwen3-8B" --explainer_model "Qwen/Qw
 
 ## 十、可视化白板与配套报告入口
 
-- **项目二正式 PRD 主文档**：[docs/项目二PRD_V1.0.md](./docs/项目二PRD_V1.0.md)
-- **五大竞品深度研究报告**：[docs/竞品分析-项目二_V1.0.md](./docs/竞品分析-项目二_V1.0.md)
+- **项目二正式 PRD 主文档**：[docs/项目二PRD_V2.0.md](./docs/项目二PRD_V2.0.md)
+- **五大竞品深度研究报告**：[docs/竞品分析-项目二_V2.0.md](./docs/竞品分析-项目二_V2.0.md)
 - **交互式全景架构白板**：直接在浏览器打开 [frontend/index.html](./frontend/index.html)
 - **自动生成评测报告**：[results/benchmark_evaluation_report.md](./results/benchmark_evaluation_report.md)
 
 ---
 
-> **lybj@Huice** | ERP-AIPM Benchmark Project 02 | 2026年11月
+> **lybj@Lingdian（杭州零点智能科技有限公司）** | ERP-AIPM Benchmark Project 02 | 2026年11月

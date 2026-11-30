@@ -1,6 +1,6 @@
 """Project 2: E-commerce Operations Agent - Deterministic Metric, Exact Rational Dual-Bridge & 7-Layer Guardrail Engine.
 
-Implements all core contracts from `项目二PRD_V1.0.md`:
+Implements all core contracts from `项目二PRD_V2.0.md`:
 - R-SCOPE: Honest scope validation & anti-silent-clipping on company-wide queries.
 - R-DIFF-PERM: Anti-differential-inference lock (blocks CM1/GROSS_MARGIN when `has_cost_perm=False`).
 - R-WATERMARK: Cross-table bill watermark alignment gate (orders vs T+1 ad/platform bills).

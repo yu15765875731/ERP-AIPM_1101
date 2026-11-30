@@ -349,7 +349,8 @@ def main() -> None:
 
     manifest = {
         "project": "02_Ecommerce_Operations_Agent",
-        "suite_version": "PRD_V1.0_Benchmark",
+        "company": "杭州零点智能科技有限公司（简称零点智能）",
+        "suite_version": "PRD_V2.0_Benchmark",
         "executed_at_utc": datetime.now(timezone.utc).isoformat(),
         "python_version": sys.version.split()[0],
         "platform": platform.platform(),
@@ -400,7 +401,7 @@ def main() -> None:
 | **30 条高仿真电商运营种子受控管线（OPS-01..30）** | **{s30_pass} / {len(seed_results)}** | 6 大类 × 5 条全通；严格隔离算术事实 `FACT` 与待核查线索 `ASSUMPTION` |
 
 ## 二、证据边界说明
-本结果证明受控指标服务、双分解桥有理数引擎、权限防反推规则与七层输出护栏契约自洽可复跑；真实慧经营/ERP 账单映射对账、候选大模型（Qwen3-8B/32B 等）盲评准确率（M03–M06）及运营跨岗周报净省时（M02）待接入实测。
+本结果证明受控指标服务、双分解桥有理数引擎、权限防反推规则与七层输出护栏契约自洽可复跑；真实零点智能 ERP 账单映射对账、候选大模型（Qwen3-8B/32B 等）盲评准确率（M03–M06）及运营跨岗周报净省时（M02）待接入实测。
 """
     (args.output_dir / "benchmark_evaluation_report.md").write_text(report, encoding="utf-8")
 

@@ -21,7 +21,7 @@
 | `results/seed_30_ops_summary.csv` | 结果 | 30 条运营种子结果 CSV 汇总表 |
 | `results/benchmark_evaluation_report.md` | 结果 | 自动生成的 Markdown 离线基准实测报告 |
 | `scripts/export_blind_inputs.py` | 脚本 | 无标签盲测输入 JSONL 独立导出工具 |
-| `docs/项目二PRD_V1.0.md` | 文档 | 项目二完整产品需求、架构契约与评测闭环主文档 |
-| `docs/竞品分析-项目二_V1.0.md` | 文档 | 五大竞品（慧经营/聚胜算/金蝶/观远/帆软）深度检索分析报告 |
+| `docs/项目二PRD_V2.0.md` | 文档 | 项目二完整产品需求、架构契约与评测闭环主文档（零点智能 V2.0 定稿） |
+| `docs/竞品分析-项目二_V2.0.md` | 文档 | 五大竞品（慧经营/聚胜算/金蝶/观远/帆软）深度检索分析报告（零点智能 V2.0 定稿） |
 | `frontend/index.html` | 前端 | 全景三栏产品与技术白板交互式预览页 |
 | `fig_use/*.png` | 图表 | 系统七层架构图、As-Is/To-Be 泳道图、UI 原型图与选型矩阵图 |

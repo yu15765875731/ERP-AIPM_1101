@@ -1,12 +1,12 @@
 # ERP-AIPM 智能决策双项目评测基准与受控模型架构仓库
 
-> **lybj@Huice** | 2026-11-26 | E-Commerce ERP AI Product & Algorithm Benchmark Suite (`ERP-AIPM_1101`)
+> **lybj@Lingdian（杭州零点智能科技有限公司）** | 2026-11-30 | E-Commerce ERP AI Product & Algorithm Benchmark Suite (`ERP-AIPM_1101`)
 
 ---
 
 ## 一、项目介绍
 
-本仓库是围绕**电商 ERP（旺店通/慧策生态）全业务链**构建的 AI 产品评测基准集（Benchmark Dataset）、受控双核模型架构骨架与可复跑自动化验证工程。仓库包含同一电商 ERP 业务主干上**上下游互补、职责严格解耦**的两个核心 AI 项目测试子库：
+本仓库是围绕**杭州零点智能科技有限公司（简称零点智能）电商 ERP 全业务链**构建的 AI 产品评测基准集（Benchmark Dataset）、受控双核模型架构骨架与可复跑自动化验证工程。仓库包含零点智能同一电商 ERP 业务主干上**上下游互补、职责严格解耦**的两个核心 AI 项目测试子库：
 
 1. **[01_Procurement_Inventory_Risk_Assistant](./01_Procurement_Inventory_Risk_Assistant/)** —— **项目一：采购库存风险问答助手（供应链上游）**
    - 面向采购经办、仓库主管与负责人，解决供应商临时延期、拆批与微信口语含糊回复下的**到仓转可售（`R-SLA`）时序缺口复核与实物恢复追踪**。
@@ -79,7 +79,7 @@ ERP-AIPM_1101/ (E:\AIPM CLASS\测试集)
 │   └── README.md                               # 项目一详细使用指南与指标说明
 ├── 02_Ecommerce_Operations_Agent/              # 项目二：电商运营Agent测试集与架构
 │   ├── dataset/                                # SIM-01快照 + 26条规则护栏集 + 30条运营种子 + 盲测JSONL + Schema
-│   ├── docs/                                   # 《项目二PRD_V1.0.md》与《竞品分析-项目二_V1.0.md》
+│   ├── docs/                                   # 《项目二PRD_V2.0.md》与《竞品分析-项目二_V2.0.md》
 │   ├── fig_use/                                # 全景图与6张高清彩色架构/泳道/UI原型插图
 │   ├── frontend/                               # index.html 交互式缩放白板
 │   ├── models/                                 # Tier1-3门禁、防差分反推、Fraction双桥引擎与分层LLM骨架
@@ -129,4 +129,4 @@ python 02_Ecommerce_Operations_Agent/experiments.py --num_property_runs 200
 
 ---
 
-> **lybj@Huice** | 电商 ERP 智能决策产品与评测基准工程 | 2026年11月
+> **lybj@Lingdian（杭州零点智能科技有限公司）** | 电商 ERP 智能决策产品与评测基准工程 | 2026年11月
