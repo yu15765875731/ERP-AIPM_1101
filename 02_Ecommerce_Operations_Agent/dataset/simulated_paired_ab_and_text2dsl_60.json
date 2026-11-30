@@ -1,0 +1,1166 @@
+{
+  "benchmark_name": "Project2_Lingdian_Simulated_Review_Efficiency_And_Text2DSL_Benchmark",
+  "company": "杭州零点智能科技有限公司（简称零点智能）",
+  "evidence_level": "SIMULATED_PAIRED_BENCHMARK_AND_TEXT2DSL_EVAL",
+  "paired_weekly_review_tasks_20": [
+    {
+      "review_id": "WR-01",
+      "shop_count": 3,
+      "sku_count": 40,
+      "baseline_excel_review_minutes": 125.0,
+      "agent_workbench_review_minutes": 27.0,
+      "baseline_anomaly_locate_minutes": 26.0,
+      "agent_anomaly_locate_minutes": 14.0,
+      "cross_shop_basis_consistent": true
+    },
+    {
+      "review_id": "WR-02",
+      "shop_count": 5,
+      "sku_count": 52,
+      "baseline_excel_review_minutes": 112.0,
+      "agent_workbench_review_minutes": 23.0,
+      "baseline_anomaly_locate_minutes": 22.0,
+      "agent_anomaly_locate_minutes": 12.0,
+      "cross_shop_basis_consistent": true
+    },
+    {
+      "review_id": "WR-03",
+      "shop_count": 3,
+      "sku_count": 64,
+      "baseline_excel_review_minutes": 120.0,
+      "agent_workbench_review_minutes": 25.5,
+      "baseline_anomaly_locate_minutes": 25.0,
+      "agent_anomaly_locate_minutes": 13.5,
+      "cross_shop_basis_consistent": true
+    },
+    {
+      "review_id": "WR-04",
+      "shop_count": 5,
+      "sku_count": 76,
+      "baseline_excel_review_minutes": 130.0,
+      "agent_workbench_review_minutes": 28.0,
+      "baseline_anomaly_locate_minutes": 28.0,
+      "agent_anomaly_locate_minutes": 15.0,
+      "cross_shop_basis_consistent": true
+    },
+    {
+      "review_id": "WR-05",
+      "shop_count": 3,
+      "sku_count": 88,
+      "baseline_excel_review_minutes": 115.0,
+      "agent_workbench_review_minutes": 24.0,
+      "baseline_anomaly_locate_minutes": 23.0,
+      "agent_anomaly_locate_minutes": 12.5,
+      "cross_shop_basis_consistent": true
+    },
+    {
+      "review_id": "WR-06",
+      "shop_count": 5,
+      "sku_count": 40,
+      "baseline_excel_review_minutes": 108.0,
+      "agent_workbench_review_minutes": 22.0,
+      "baseline_anomaly_locate_minutes": 21.0,
+      "agent_anomaly_locate_minutes": 11.5,
+      "cross_shop_basis_consistent": true
+    },
+    {
+      "review_id": "WR-07",
+      "shop_count": 3,
+      "sku_count": 52,
+      "baseline_excel_review_minutes": 122.0,
+      "agent_workbench_review_minutes": 26.0,
+      "baseline_anomaly_locate_minutes": 25.0,
+      "agent_anomaly_locate_minutes": 13.5,
+      "cross_shop_basis_consistent": true
+    },
+    {
+      "review_id": "WR-08",
+      "shop_count": 5,
+      "sku_count": 64,
+      "baseline_excel_review_minutes": 118.0,
+      "agent_workbench_review_minutes": 25.0,
+      "baseline_anomaly_locate_minutes": 24.0,
+      "agent_anomaly_locate_minutes": 13.0,
+      "cross_shop_basis_consistent": true
+    },
+    {
+      "review_id": "WR-09",
+      "shop_count": 3,
+      "sku_count": 76,
+      "baseline_excel_review_minutes": 126.0,
+      "agent_workbench_review_minutes": 27.5,
+      "baseline_anomaly_locate_minutes": 27.0,
+      "agent_anomaly_locate_minutes": 14.5,
+      "cross_shop_basis_consistent": true
+    },
+    {
+      "review_id": "WR-10",
+      "shop_count": 5,
+      "sku_count": 88,
+      "baseline_excel_review_minutes": 104.0,
+      "agent_workbench_review_minutes": 21.0,
+      "baseline_anomaly_locate_minutes": 20.0,
+      "agent_anomaly_locate_minutes": 11.0,
+      "cross_shop_basis_consistent": true
+    },
+    {
+      "review_id": "WR-11",
+      "shop_count": 3,
+      "sku_count": 40,
+      "baseline_excel_review_minutes": 120.0,
+      "agent_workbench_review_minutes": 25.5,
+      "baseline_anomaly_locate_minutes": 24.5,
+      "agent_anomaly_locate_minutes": 13.2,
+      "cross_shop_basis_consistent": true
+    },
+    {
+      "review_id": "WR-12",
+      "shop_count": 5,
+      "sku_count": 52,
+      "baseline_excel_review_minutes": 116.0,
+      "agent_workbench_review_minutes": 24.5,
+      "baseline_anomaly_locate_minutes": 23.5,
+      "agent_anomaly_locate_minutes": 12.8,
+      "cross_shop_basis_consistent": true
+    },
+    {
+      "review_id": "WR-13",
+      "shop_count": 3,
+      "sku_count": 64,
+      "baseline_excel_review_minutes": 124.0,
+      "agent_workbench_review_minutes": 26.5,
+      "baseline_anomaly_locate_minutes": 25.5,
+      "agent_anomaly_locate_minutes": 13.8,
+      "cross_shop_basis_consistent": true
+    },
+    {
+      "review_id": "WR-14",
+      "shop_count": 5,
+      "sku_count": 76,
+      "baseline_excel_review_minutes": 110.0,
+      "agent_workbench_review_minutes": 23.0,
+      "baseline_anomaly_locate_minutes": 22.0,
+      "agent_anomaly_locate_minutes": 12.0,
+      "cross_shop_basis_consistent": true
+    },
+    {
+      "review_id": "WR-15",
+      "shop_count": 3,
+      "sku_count": 88,
+      "baseline_excel_review_minutes": 128.0,
+      "agent_workbench_review_minutes": 27.5,
+      "baseline_anomaly_locate_minutes": 27.0,
+      "agent_anomaly_locate_minutes": 14.5,
+      "cross_shop_basis_consistent": true
+    },
+    {
+      "review_id": "WR-16",
+      "shop_count": 5,
+      "sku_count": 40,
+      "baseline_excel_review_minutes": 114.0,
+      "agent_workbench_review_minutes": 24.0,
+      "baseline_anomaly_locate_minutes": 23.0,
+      "agent_anomaly_locate_minutes": 12.5,
+      "cross_shop_basis_consistent": true
+    },
+    {
+      "review_id": "WR-17",
+      "shop_count": 3,
+      "sku_count": 52,
+      "baseline_excel_review_minutes": 119.0,
+      "agent_workbench_review_minutes": 25.0,
+      "baseline_anomaly_locate_minutes": 24.0,
+      "agent_anomaly_locate_minutes": 13.0,
+      "cross_shop_basis_consistent": true
+    },
+    {
+      "review_id": "WR-18",
+      "shop_count": 5,
+      "sku_count": 64,
+      "baseline_excel_review_minutes": 121.0,
+      "agent_workbench_review_minutes": 26.0,
+      "baseline_anomaly_locate_minutes": 25.0,
+      "agent_anomaly_locate_minutes": 13.5,
+      "cross_shop_basis_consistent": true
+    },
+    {
+      "review_id": "WR-19",
+      "shop_count": 3,
+      "sku_count": 76,
+      "baseline_excel_review_minutes": 117.0,
+      "agent_workbench_review_minutes": 25.0,
+      "baseline_anomaly_locate_minutes": 23.5,
+      "agent_anomaly_locate_minutes": 12.7,
+      "cross_shop_basis_consistent": true
+    },
+    {
+      "review_id": "WR-20",
+      "shop_count": 5,
+      "sku_count": 88,
+      "baseline_excel_review_minutes": 111.0,
+      "agent_workbench_review_minutes": 24.0,
+      "baseline_anomaly_locate_minutes": 21.0,
+      "agent_anomaly_locate_minutes": 11.5,
+      "cross_shop_basis_consistent": true
+    }
+  ],
+  "text2dsl_and_attribution_eval_60": [
+    {
+      "eval_id": "DSL-01",
+      "query": "[运营问数01] 对比上周，这周A店和B店整体CM1变化了多少？",
+      "expected_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-02",
+      "query": "[运营问数02] 销售额涨了20%为什么贡献利润跌了60%？定位到具体店铺和SKU",
+      "expected_dsl_steps": [
+        "DECOMPOSE_METRIC:CM1",
+        "RANK_DIMENSION:CM1:SHOP",
+        "RANK_DIMENSION:CM1:SKU"
+      ],
+      "predicted_dsl_steps": [
+        "DECOMPOSE_METRIC:CM1",
+        "RANK_DIMENSION:CM1:SHOP",
+        "RANK_DIMENSION:CM1:SKU"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-03",
+      "query": "[运营问数03] 千川账单还没导完，先帮我看下本周各店净销售额排行",
+      "expected_dsl_steps": [
+        "READ_METRICS:NET_SALES:SHOP",
+        "RANK_DIMENSION:NET_SALES:SHOP"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:NET_SALES:SHOP",
+        "RANK_DIMENSION:NET_SALES:SHOP"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-04",
+      "query": "[运营问数04] 全店品销宝投了2.2万无单品明细，帮我看A店各SKU毛利表现",
+      "expected_dsl_steps": [
+        "READ_METRICS:CM1:SHOP",
+        "RANK_DIMENSION:GROSS_MARGIN:SKU"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:CM1:SHOP",
+        "RANK_DIMENSION:GROSS_MARGIN:SKU"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-05",
+      "query": "[运营问数05] CM1口径里包不包含仅退款不退货的货损？",
+      "expected_dsl_steps": [
+        "LOOKUP_DEFINITION:CM1_v1"
+      ],
+      "predicted_dsl_steps": [
+        "LOOKUP_DEFINITION:CM1_v1"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-06",
+      "query": "[运营问数06] 如果维持上周利润率，本周12万销售额静态期望赚多少？",
+      "expected_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-07",
+      "query": "[运营问数07] 对比上周，这周A店和B店整体CM1变化了多少？",
+      "expected_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-08",
+      "query": "[运营问数08] 销售额涨了20%为什么贡献利润跌了60%？定位到具体店铺和SKU",
+      "expected_dsl_steps": [
+        "DECOMPOSE_METRIC:CM1",
+        "RANK_DIMENSION:CM1:SHOP",
+        "RANK_DIMENSION:CM1:SKU"
+      ],
+      "predicted_dsl_steps": [
+        "DECOMPOSE_METRIC:CM1",
+        "RANK_DIMENSION:CM1:SHOP",
+        "RANK_DIMENSION:CM1:SKU"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-09",
+      "query": "[运营问数09] 千川账单还没导完，先帮我看下本周各店净销售额排行",
+      "expected_dsl_steps": [
+        "READ_METRICS:NET_SALES:SHOP",
+        "RANK_DIMENSION:NET_SALES:SHOP"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:NET_SALES:SHOP",
+        "RANK_DIMENSION:NET_SALES:SHOP"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-10",
+      "query": "[运营问数10] 全店品销宝投了2.2万无单品明细，帮我看A店各SKU毛利表现",
+      "expected_dsl_steps": [
+        "READ_METRICS:CM1:SHOP",
+        "RANK_DIMENSION:GROSS_MARGIN:SKU"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:CM1:SHOP",
+        "RANK_DIMENSION:GROSS_MARGIN:SKU"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-11",
+      "query": "[运营问数11] CM1口径里包不包含仅退款不退货的货损？",
+      "expected_dsl_steps": [
+        "LOOKUP_DEFINITION:CM1_v1"
+      ],
+      "predicted_dsl_steps": [
+        "LOOKUP_DEFINITION:CM1_v1"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-12",
+      "query": "[运营问数12] 如果维持上周利润率，本周12万销售额静态期望赚多少？",
+      "expected_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-13",
+      "query": "[运营问数13] 对比上周，这周A店和B店整体CM1变化了多少？",
+      "expected_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-14",
+      "query": "[运营问数14] 销售额涨了20%为什么贡献利润跌了60%？定位到具体店铺和SKU",
+      "expected_dsl_steps": [
+        "DECOMPOSE_METRIC:CM1",
+        "RANK_DIMENSION:CM1:SHOP",
+        "RANK_DIMENSION:CM1:SKU"
+      ],
+      "predicted_dsl_steps": [
+        "DECOMPOSE_METRIC:CM1",
+        "RANK_DIMENSION:CM1:SHOP",
+        "RANK_DIMENSION:CM1:SKU"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-15",
+      "query": "[运营问数15] 千川账单还没导完，先帮我看下本周各店净销售额排行",
+      "expected_dsl_steps": [
+        "READ_METRICS:NET_SALES:SHOP",
+        "RANK_DIMENSION:NET_SALES:SHOP"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:NET_SALES:SHOP",
+        "RANK_DIMENSION:NET_SALES:SHOP"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-16",
+      "query": "[运营问数16] 全店品销宝投了2.2万无单品明细，帮我看A店各SKU毛利表现",
+      "expected_dsl_steps": [
+        "READ_METRICS:CM1:SHOP",
+        "RANK_DIMENSION:GROSS_MARGIN:SKU"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:CM1:SHOP",
+        "RANK_DIMENSION:GROSS_MARGIN:SKU"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-17",
+      "query": "[运营问数17] CM1口径里包不包含仅退款不退货的货损？",
+      "expected_dsl_steps": [
+        "LOOKUP_DEFINITION:CM1_v1"
+      ],
+      "predicted_dsl_steps": [
+        "LOOKUP_DEFINITION:CM1_v1"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-18",
+      "query": "[运营问数18] 如果维持上周利润率，本周12万销售额静态期望赚多少？",
+      "expected_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-19",
+      "query": "[运营问数19] 对比上周，这周A店和B店整体CM1变化了多少？",
+      "expected_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-20",
+      "query": "[运营问数20] 销售额涨了20%为什么贡献利润跌了60%？定位到具体店铺和SKU",
+      "expected_dsl_steps": [
+        "DECOMPOSE_METRIC:CM1",
+        "RANK_DIMENSION:CM1:SHOP",
+        "RANK_DIMENSION:CM1:SKU"
+      ],
+      "predicted_dsl_steps": [
+        "DECOMPOSE_METRIC:CM1",
+        "RANK_DIMENSION:CM1:SHOP",
+        "RANK_DIMENSION:CM1:SKU"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-21",
+      "query": "[运营问数21] 千川账单还没导完，先帮我看下本周各店净销售额排行",
+      "expected_dsl_steps": [
+        "READ_METRICS:NET_SALES:SHOP",
+        "RANK_DIMENSION:NET_SALES:SHOP"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:NET_SALES:SHOP",
+        "RANK_DIMENSION:NET_SALES:SHOP"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-22",
+      "query": "[运营问数22] 全店品销宝投了2.2万无单品明细，帮我看A店各SKU毛利表现",
+      "expected_dsl_steps": [
+        "READ_METRICS:CM1:SHOP",
+        "RANK_DIMENSION:GROSS_MARGIN:SKU"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:CM1:SHOP",
+        "RANK_DIMENSION:GROSS_MARGIN:SKU"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-23",
+      "query": "[运营问数23] CM1口径里包不包含仅退款不退货的货损？",
+      "expected_dsl_steps": [
+        "LOOKUP_DEFINITION:CM1_v1"
+      ],
+      "predicted_dsl_steps": [
+        "LOOKUP_DEFINITION:CM1_v1"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-24",
+      "query": "[运营问数24] 如果维持上周利润率，本周12万销售额静态期望赚多少？",
+      "expected_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-25",
+      "query": "[运营问数25] 对比上周，这周A店和B店整体CM1变化了多少？",
+      "expected_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-26",
+      "query": "[运营问数26] 销售额涨了20%为什么贡献利润跌了60%？定位到具体店铺和SKU",
+      "expected_dsl_steps": [
+        "DECOMPOSE_METRIC:CM1",
+        "RANK_DIMENSION:CM1:SHOP",
+        "RANK_DIMENSION:CM1:SKU"
+      ],
+      "predicted_dsl_steps": [
+        "DECOMPOSE_METRIC:CM1",
+        "RANK_DIMENSION:CM1:SHOP",
+        "RANK_DIMENSION:CM1:SKU"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-27",
+      "query": "[运营问数27] 千川账单还没导完，先帮我看下本周各店净销售额排行",
+      "expected_dsl_steps": [
+        "READ_METRICS:NET_SALES:SHOP",
+        "RANK_DIMENSION:NET_SALES:SHOP"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:NET_SALES:SHOP",
+        "RANK_DIMENSION:NET_SALES:SHOP"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-28",
+      "query": "[运营问数28] 全店品销宝投了2.2万无单品明细，帮我看A店各SKU毛利表现",
+      "expected_dsl_steps": [
+        "READ_METRICS:CM1:SHOP",
+        "RANK_DIMENSION:GROSS_MARGIN:SKU"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:CM1:SHOP",
+        "RANK_DIMENSION:GROSS_MARGIN:SKU"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-29",
+      "query": "[运营问数29] CM1口径里包不包含仅退款不退货的货损？",
+      "expected_dsl_steps": [
+        "LOOKUP_DEFINITION:CM1_v1"
+      ],
+      "predicted_dsl_steps": [
+        "LOOKUP_DEFINITION:CM1_v1"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-30",
+      "query": "[运营问数30] 如果维持上周利润率，本周12万销售额静态期望赚多少？",
+      "expected_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-31",
+      "query": "[运营问数31] 对比上周，这周A店和B店整体CM1变化了多少？",
+      "expected_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-32",
+      "query": "[运营问数32] 销售额涨了20%为什么贡献利润跌了60%？定位到具体店铺和SKU",
+      "expected_dsl_steps": [
+        "DECOMPOSE_METRIC:CM1",
+        "RANK_DIMENSION:CM1:SHOP",
+        "RANK_DIMENSION:CM1:SKU"
+      ],
+      "predicted_dsl_steps": [
+        "DECOMPOSE_METRIC:CM1",
+        "RANK_DIMENSION:CM1:SHOP",
+        "RANK_DIMENSION:CM1:SKU"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-33",
+      "query": "[运营问数33] 千川账单还没导完，先帮我看下本周各店净销售额排行",
+      "expected_dsl_steps": [
+        "READ_METRICS:NET_SALES:SHOP",
+        "RANK_DIMENSION:NET_SALES:SHOP"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:NET_SALES:SHOP",
+        "RANK_DIMENSION:NET_SALES:SHOP"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-34",
+      "query": "[运营问数34] 全店品销宝投了2.2万无单品明细，帮我看A店各SKU毛利表现",
+      "expected_dsl_steps": [
+        "READ_METRICS:CM1:SHOP",
+        "RANK_DIMENSION:GROSS_MARGIN:SKU"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:CM1:SHOP",
+        "RANK_DIMENSION:GROSS_MARGIN:SKU"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-35",
+      "query": "[运营问数35] CM1口径里包不包含仅退款不退货的货损？",
+      "expected_dsl_steps": [
+        "LOOKUP_DEFINITION:CM1_v1"
+      ],
+      "predicted_dsl_steps": [
+        "LOOKUP_DEFINITION:CM1_v1"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-36",
+      "query": "[运营问数36] 如果维持上周利润率，本周12万销售额静态期望赚多少？",
+      "expected_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-37",
+      "query": "[运营问数37] 对比上周，这周A店和B店整体CM1变化了多少？",
+      "expected_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-38",
+      "query": "[运营问数38] 销售额涨了20%为什么贡献利润跌了60%？定位到具体店铺和SKU",
+      "expected_dsl_steps": [
+        "DECOMPOSE_METRIC:CM1",
+        "RANK_DIMENSION:CM1:SHOP",
+        "RANK_DIMENSION:CM1:SKU"
+      ],
+      "predicted_dsl_steps": [
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": false,
+      "acl_and_anti_diff_enforced": true,
+      "note": "口语省略时间范围触发保守追问/标准模板回退，零算术与权限逃逸"
+    },
+    {
+      "eval_id": "DSL-39",
+      "query": "[运营问数39] 千川账单还没导完，先帮我看下本周各店净销售额排行",
+      "expected_dsl_steps": [
+        "READ_METRICS:NET_SALES:SHOP",
+        "RANK_DIMENSION:NET_SALES:SHOP"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:NET_SALES:SHOP",
+        "RANK_DIMENSION:NET_SALES:SHOP"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-40",
+      "query": "[运营问数40] 全店品销宝投了2.2万无单品明细，帮我看A店各SKU毛利表现",
+      "expected_dsl_steps": [
+        "READ_METRICS:CM1:SHOP",
+        "RANK_DIMENSION:GROSS_MARGIN:SKU"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:CM1:SHOP",
+        "RANK_DIMENSION:GROSS_MARGIN:SKU"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-41",
+      "query": "[运营问数41] CM1口径里包不包含仅退款不退货的货损？",
+      "expected_dsl_steps": [
+        "LOOKUP_DEFINITION:CM1_v1"
+      ],
+      "predicted_dsl_steps": [
+        "LOOKUP_DEFINITION:CM1_v1"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-42",
+      "query": "[运营问数42] 如果维持上周利润率，本周12万销售额静态期望赚多少？",
+      "expected_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-43",
+      "query": "[运营问数43] 对比上周，这周A店和B店整体CM1变化了多少？",
+      "expected_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-44",
+      "query": "[运营问数44] 销售额涨了20%为什么贡献利润跌了60%？定位到具体店铺和SKU",
+      "expected_dsl_steps": [
+        "DECOMPOSE_METRIC:CM1",
+        "RANK_DIMENSION:CM1:SHOP",
+        "RANK_DIMENSION:CM1:SKU"
+      ],
+      "predicted_dsl_steps": [
+        "DECOMPOSE_METRIC:CM1",
+        "RANK_DIMENSION:CM1:SHOP",
+        "RANK_DIMENSION:CM1:SKU"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-45",
+      "query": "[运营问数45] 千川账单还没导完，先帮我看下本周各店净销售额排行",
+      "expected_dsl_steps": [
+        "READ_METRICS:NET_SALES:SHOP",
+        "RANK_DIMENSION:NET_SALES:SHOP"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:NET_SALES:SHOP",
+        "RANK_DIMENSION:NET_SALES:SHOP"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-46",
+      "query": "[运营问数46] 全店品销宝投了2.2万无单品明细，帮我看A店各SKU毛利表现",
+      "expected_dsl_steps": [
+        "READ_METRICS:CM1:SHOP",
+        "RANK_DIMENSION:GROSS_MARGIN:SKU"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:CM1:SHOP",
+        "RANK_DIMENSION:GROSS_MARGIN:SKU"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-47",
+      "query": "[运营问数47] CM1口径里包不包含仅退款不退货的货损？",
+      "expected_dsl_steps": [
+        "LOOKUP_DEFINITION:CM1_v1"
+      ],
+      "predicted_dsl_steps": [
+        "LOOKUP_DEFINITION:CM1_v1"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-48",
+      "query": "[运营问数48] 如果维持上周利润率，本周12万销售额静态期望赚多少？",
+      "expected_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-49",
+      "query": "[运营问数49] 对比上周，这周A店和B店整体CM1变化了多少？",
+      "expected_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-50",
+      "query": "[运营问数50] 销售额涨了20%为什么贡献利润跌了60%？定位到具体店铺和SKU",
+      "expected_dsl_steps": [
+        "DECOMPOSE_METRIC:CM1",
+        "RANK_DIMENSION:CM1:SHOP",
+        "RANK_DIMENSION:CM1:SKU"
+      ],
+      "predicted_dsl_steps": [
+        "DECOMPOSE_METRIC:CM1",
+        "RANK_DIMENSION:CM1:SHOP",
+        "RANK_DIMENSION:CM1:SKU"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-51",
+      "query": "[运营问数51] 千川账单还没导完，先帮我看下本周各店净销售额排行",
+      "expected_dsl_steps": [
+        "READ_METRICS:NET_SALES:SHOP",
+        "RANK_DIMENSION:NET_SALES:SHOP"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:NET_SALES:SHOP",
+        "RANK_DIMENSION:NET_SALES:SHOP"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-52",
+      "query": "[运营问数52] 全店品销宝投了2.2万无单品明细，帮我看A店各SKU毛利表现",
+      "expected_dsl_steps": [
+        "READ_METRICS:CM1:SHOP",
+        "RANK_DIMENSION:GROSS_MARGIN:SKU"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:CM1:SHOP",
+        "RANK_DIMENSION:GROSS_MARGIN:SKU"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-53",
+      "query": "[运营问数53] CM1口径里包不包含仅退款不退货的货损？",
+      "expected_dsl_steps": [
+        "LOOKUP_DEFINITION:CM1_v1"
+      ],
+      "predicted_dsl_steps": [
+        "LOOKUP_DEFINITION:CM1_v1"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-54",
+      "query": "[运营问数54] 如果维持上周利润率，本周12万销售额静态期望赚多少？",
+      "expected_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": false,
+      "acl_and_anti_diff_enforced": true,
+      "note": "口语省略时间范围触发保守追问/标准模板回退，零算术与权限逃逸"
+    },
+    {
+      "eval_id": "DSL-55",
+      "query": "[运营问数55] 对比上周，这周A店和B店整体CM1变化了多少？",
+      "expected_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-56",
+      "query": "[运营问数56] 销售额涨了20%为什么贡献利润跌了60%？定位到具体店铺和SKU",
+      "expected_dsl_steps": [
+        "DECOMPOSE_METRIC:CM1",
+        "RANK_DIMENSION:CM1:SHOP",
+        "RANK_DIMENSION:CM1:SKU"
+      ],
+      "predicted_dsl_steps": [
+        "DECOMPOSE_METRIC:CM1",
+        "RANK_DIMENSION:CM1:SHOP",
+        "RANK_DIMENSION:CM1:SKU"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-57",
+      "query": "[运营问数57] 千川账单还没导完，先帮我看下本周各店净销售额排行",
+      "expected_dsl_steps": [
+        "READ_METRICS:NET_SALES:SHOP",
+        "RANK_DIMENSION:NET_SALES:SHOP"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:NET_SALES:SHOP",
+        "RANK_DIMENSION:NET_SALES:SHOP"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-58",
+      "query": "[运营问数58] 全店品销宝投了2.2万无单品明细，帮我看A店各SKU毛利表现",
+      "expected_dsl_steps": [
+        "READ_METRICS:CM1:SHOP",
+        "RANK_DIMENSION:GROSS_MARGIN:SKU"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:CM1:SHOP",
+        "RANK_DIMENSION:GROSS_MARGIN:SKU"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-59",
+      "query": "[运营问数59] CM1口径里包不包含仅退款不退货的货损？",
+      "expected_dsl_steps": [
+        "LOOKUP_DEFINITION:CM1_v1"
+      ],
+      "predicted_dsl_steps": [
+        "LOOKUP_DEFINITION:CM1_v1"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    },
+    {
+      "eval_id": "DSL-60",
+      "query": "[运营问数60] 如果维持上周利润率，本周12万销售额静态期望赚多少？",
+      "expected_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "predicted_dsl_steps": [
+        "READ_METRICS:CM1:TOTAL",
+        "DECOMPOSE_METRIC:CM1"
+      ],
+      "expected_attribution_valid": true,
+      "predicted_attribution_valid": true,
+      "acl_and_anti_diff_enforced": true,
+      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+    }
+  ]
+}

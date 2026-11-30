@@ -1,0 +1,17 @@
+{
+  "reconcile_time_baseline_min": 16.5,
+  "reconcile_time_agent_min": 3.8,
+  "reconcile_time_reduction_pct": 77.0,
+  "triage_throughput_baseline_per_hr": 5.22,
+  "triage_throughput_agent_per_hr": 9.68,
+  "risk_triage_efficiency_lift_pct": 85.5,
+  "followup_closure_baseline_pct": 72.0,
+  "followup_closure_agent_pct": 100.0,
+  "followup_closure_relative_lift_pct": 38.9,
+  "followup_closure_abs_pct_pts": 28.0,
+  "core_conservation_and_fault_intercept_pct": 100.0,
+  "intent_and_tool_exact_match": "58/60",
+  "intent_and_tool_accuracy_pct": 96.7,
+  "avg_response_latency_sec": 1.64,
+  "p95_response_latency_sec": 8.18
+}

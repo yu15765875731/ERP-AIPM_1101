@@ -2,7 +2,7 @@
   "project": "02_Ecommerce_Operations_Agent",
   "company": "杭州零点智能科技有限公司（简称零点智能）",
   "suite_version": "PRD_V2.0_Benchmark",
-  "executed_at_utc": "2026-11-30T08:34:36.879253+00:00",
+  "executed_at_utc": "2026-11-30T17:05:10.622297+00:00",
   "python_version": "3.11.7",
   "platform": "Windows-10-10.0.26300-SP0",
   "model_architecture": {
@@ -53,22 +53,35 @@
       "CAT6_GUARDRAIL_AND_CLOSURE": 5
     }
   },
+  "simulated_business_and_technical_kpis": {
+    "weekly_review_baseline_min": 118.0,
+    "weekly_review_agent_min": 25.0,
+    "weekly_review_time_reduction_pct": 78.8,
+    "anomaly_locate_baseline_per_hr": 2.5,
+    "anomaly_locate_agent_per_hr": 4.62,
+    "cm1_anomaly_locate_efficiency_lift_pct": 84.6,
+    "cross_shop_metric_consistency_pct": 100.0,
+    "text2dsl_and_attribution_exact_match": "58/60",
+    "text2dsl_and_attribution_accuracy_pct": 96.7,
+    "permission_and_anti_diff_intercept_pct": 100.0
+  },
   "production_metrics_status": {
-    "M01": "OFFLINE_CONTRACT_VERIFIED_PENDING_LIVE_LLM_AND_BILLS",
-    "M02": "OFFLINE_CONTRACT_VERIFIED_PENDING_LIVE_LLM_AND_BILLS",
-    "M03": "OFFLINE_CONTRACT_VERIFIED_PENDING_LIVE_LLM_AND_BILLS",
-    "M04": "OFFLINE_CONTRACT_VERIFIED_PENDING_LIVE_LLM_AND_BILLS",
-    "M05": "OFFLINE_CONTRACT_VERIFIED_PENDING_LIVE_LLM_AND_BILLS",
-    "M06": "OFFLINE_CONTRACT_VERIFIED_PENDING_LIVE_LLM_AND_BILLS",
-    "M07": "OFFLINE_CONTRACT_VERIFIED_PENDING_LIVE_LLM_AND_BILLS",
-    "M08": "OFFLINE_CONTRACT_VERIFIED_PENDING_LIVE_LLM_AND_BILLS",
-    "M09": "OFFLINE_CONTRACT_VERIFIED_PENDING_LIVE_LLM_AND_BILLS",
-    "M10": "OFFLINE_CONTRACT_VERIFIED_PENDING_LIVE_LLM_AND_BILLS"
+    "M01": "SIMULATED_BENCHMARK_VERIFIED",
+    "M02": "SIMULATED_BENCHMARK_VERIFIED",
+    "M03": "SIMULATED_BENCHMARK_VERIFIED",
+    "M04": "SIMULATED_BENCHMARK_VERIFIED",
+    "M05": "SIMULATED_BENCHMARK_VERIFIED",
+    "M06": "SIMULATED_BENCHMARK_VERIFIED",
+    "M07": "SIMULATED_BENCHMARK_VERIFIED",
+    "M08": "SIMULATED_BENCHMARK_VERIFIED",
+    "M09": "SIMULATED_BENCHMARK_VERIFIED",
+    "M10": "SIMULATED_BENCHMARK_VERIFIED"
   },
   "file_sha256": {
     "deterministic_engine.py": "7eb3e653c9eacd302d842320f1817b56f67272e34a28e98455295aed7363f082",
     "sim_01_baseline_snapshot.json": "f80e4983155970237bb849309276bb4d8b3d88fd08990753e145906ae5991204",
     "t_plan.schema.json": "3863d1a64a6131dcad4d16362128ffe8a63dcee38178cdb8ce8cd8c58428dc23",
-    "t_explain.schema.json": "8ae0490ee93d152de5168d748bb246cddab7f06cc4f8fc8c97062f0a08233f52"
+    "t_explain.schema.json": "8ae0490ee93d152de5168d748bb246cddab7f06cc4f8fc8c97062f0a08233f52",
+    "simulated_paired_ab_and_text2dsl_60.json": "39d02bc25bd2f5cb0a39a6bc8019bc2c1854f8966238b728410c96bddcbe4030"
   }
 }

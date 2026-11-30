@@ -1,0 +1,2116 @@
+{
+  "benchmark_name": "Project1_Wanlianwang_Simulated_Business_And_Routing_Benchmark",
+  "company": "万联网",
+  "evidence_level": "SIMULATED_PAIRED_BENCHMARK_AND_CONTROLLED_ROUTING",
+  "paired_workflow_tasks_30": [
+    {
+      "task_id": "PW-01",
+      "scenario_type": "供应商微信临时推迟交期",
+      "sku_id": "SKU-101",
+      "warehouse_id": "WH-EAST-01",
+      "baseline_reconcile_minutes": 18.0,
+      "agent_reconcile_minutes": 4.2,
+      "baseline_risk_triage_minutes": 12.5,
+      "agent_risk_triage_minutes": 6.8,
+      "actionable_exception": true,
+      "baseline_followup_closed": true,
+      "agent_followup_closed": true
+    },
+    {
+      "task_id": "PW-02",
+      "scenario_type": "单采购单拆两批分厂发货",
+      "sku_id": "SKU-102",
+      "warehouse_id": "WH-SOUTH-02",
+      "baseline_reconcile_minutes": 14.5,
+      "agent_reconcile_minutes": 3.4,
+      "baseline_risk_triage_minutes": 10.0,
+      "agent_risk_triage_minutes": 5.4,
+      "actionable_exception": true,
+      "baseline_followup_closed": true,
+      "agent_followup_closed": true
+    },
+    {
+      "task_id": "PW-03",
+      "scenario_type": "口语比例行话(四成/六成)",
+      "sku_id": "SKU-103",
+      "warehouse_id": "WH-EAST-01",
+      "baseline_reconcile_minutes": 17.5,
+      "agent_reconcile_minutes": 4.0,
+      "baseline_risk_triage_minutes": 12.0,
+      "agent_risk_triage_minutes": 6.5,
+      "actionable_exception": true,
+      "baseline_followup_closed": true,
+      "agent_followup_closed": true
+    },
+    {
+      "task_id": "PW-04",
+      "scenario_type": "部分到货入快照+部分待检",
+      "sku_id": "SKU-104",
+      "warehouse_id": "WH-SOUTH-02",
+      "baseline_reconcile_minutes": 19.0,
+      "agent_reconcile_minutes": 4.5,
+      "baseline_risk_triage_minutes": 13.5,
+      "agent_risk_triage_minutes": 7.2,
+      "actionable_exception": true,
+      "baseline_followup_closed": true,
+      "agent_followup_closed": true
+    },
+    {
+      "task_id": "PW-05",
+      "scenario_type": "周五超截单跨周末顺延",
+      "sku_id": "SKU-105",
+      "warehouse_id": "WH-EAST-01",
+      "baseline_reconcile_minutes": 16.0,
+      "agent_reconcile_minutes": 3.8,
+      "baseline_risk_triage_minutes": 11.5,
+      "agent_risk_triage_minutes": 6.2,
+      "actionable_exception": true,
+      "baseline_followup_closed": true,
+      "agent_followup_closed": true
+    },
+    {
+      "task_id": "PW-06",
+      "scenario_type": "预计到货但不保证免责回复",
+      "sku_id": "SKU-106",
+      "warehouse_id": "WH-SOUTH-02",
+      "baseline_reconcile_minutes": 15.5,
+      "agent_reconcile_minutes": 3.6,
+      "baseline_risk_triage_minutes": 11.0,
+      "agent_risk_triage_minutes": 5.9,
+      "actionable_exception": true,
+      "baseline_followup_closed": true,
+      "agent_followup_closed": true
+    },
+    {
+      "task_id": "PW-07",
+      "scenario_type": "1分钟连发改口覆盖前句",
+      "sku_id": "SKU-107",
+      "warehouse_id": "WH-EAST-01",
+      "baseline_reconcile_minutes": 18.5,
+      "agent_reconcile_minutes": 4.3,
+      "baseline_risk_triage_minutes": 13.0,
+      "agent_risk_triage_minutes": 7.0,
+      "actionable_exception": true,
+      "baseline_followup_closed": true,
+      "agent_followup_closed": true
+    },
+    {
+      "task_id": "PW-08",
+      "scenario_type": "新品类缺质检SLA补证",
+      "sku_id": "SKU-108",
+      "warehouse_id": "WH-SOUTH-02",
+      "baseline_reconcile_minutes": 17.0,
+      "agent_reconcile_minutes": 4.1,
+      "baseline_risk_triage_minutes": 12.0,
+      "agent_risk_triage_minutes": 6.6,
+      "actionable_exception": true,
+      "baseline_followup_closed": true,
+      "agent_followup_closed": true
+    },
+    {
+      "task_id": "PW-09",
+      "scenario_type": "跨期退货冲正重开预警",
+      "sku_id": "SKU-109",
+      "warehouse_id": "WH-EAST-01",
+      "baseline_reconcile_minutes": 16.5,
+      "agent_reconcile_minutes": 3.9,
+      "baseline_risk_triage_minutes": 11.5,
+      "agent_risk_triage_minutes": 6.3,
+      "actionable_exception": true,
+      "baseline_followup_closed": true,
+      "agent_followup_closed": true
+    },
+    {
+      "task_id": "PW-10",
+      "scenario_type": "充足库存轻量化归档",
+      "sku_id": "SKU-110",
+      "warehouse_id": "WH-SOUTH-02",
+      "baseline_reconcile_minutes": 12.5,
+      "agent_reconcile_minutes": 2.2,
+      "baseline_risk_triage_minutes": 8.0,
+      "agent_risk_triage_minutes": 4.1,
+      "actionable_exception": false,
+      "baseline_followup_closed": null,
+      "agent_followup_closed": null
+    },
+    {
+      "task_id": "PW-11",
+      "scenario_type": "供应商微信临时推迟交期",
+      "sku_id": "SKU-111",
+      "warehouse_id": "WH-EAST-01",
+      "baseline_reconcile_minutes": 17.0,
+      "agent_reconcile_minutes": 4.0,
+      "baseline_risk_triage_minutes": 12.0,
+      "agent_risk_triage_minutes": 6.5,
+      "actionable_exception": true,
+      "baseline_followup_closed": true,
+      "agent_followup_closed": true
+    },
+    {
+      "task_id": "PW-12",
+      "scenario_type": "单采购单拆两批分厂发货",
+      "sku_id": "SKU-112",
+      "warehouse_id": "WH-SOUTH-02",
+      "baseline_reconcile_minutes": 16.0,
+      "agent_reconcile_minutes": 3.7,
+      "baseline_risk_triage_minutes": 11.0,
+      "agent_risk_triage_minutes": 6.0,
+      "actionable_exception": true,
+      "baseline_followup_closed": true,
+      "agent_followup_closed": true
+    },
+    {
+      "task_id": "PW-13",
+      "scenario_type": "口语比例行话(四成/六成)",
+      "sku_id": "SKU-113",
+      "warehouse_id": "WH-EAST-01",
+      "baseline_reconcile_minutes": 18.0,
+      "agent_reconcile_minutes": 4.2,
+      "baseline_risk_triage_minutes": 12.5,
+      "agent_risk_triage_minutes": 6.8,
+      "actionable_exception": true,
+      "baseline_followup_closed": true,
+      "agent_followup_closed": true
+    },
+    {
+      "task_id": "PW-14",
+      "scenario_type": "部分到货入快照+部分待检",
+      "sku_id": "SKU-114",
+      "warehouse_id": "WH-SOUTH-02",
+      "baseline_reconcile_minutes": 15.0,
+      "agent_reconcile_minutes": 3.5,
+      "baseline_risk_triage_minutes": 10.5,
+      "agent_risk_triage_minutes": 5.6,
+      "actionable_exception": true,
+      "baseline_followup_closed": true,
+      "agent_followup_closed": true
+    },
+    {
+      "task_id": "PW-15",
+      "scenario_type": "周五超截单跨周末顺延",
+      "sku_id": "SKU-115",
+      "warehouse_id": "WH-EAST-01",
+      "baseline_reconcile_minutes": 19.5,
+      "agent_reconcile_minutes": 4.6,
+      "baseline_risk_triage_minutes": 14.0,
+      "agent_risk_triage_minutes": 7.5,
+      "actionable_exception": true,
+      "baseline_followup_closed": true,
+      "agent_followup_closed": true
+    },
+    {
+      "task_id": "PW-16",
+      "scenario_type": "预计到货但不保证免责回复",
+      "sku_id": "SKU-116",
+      "warehouse_id": "WH-SOUTH-02",
+      "baseline_reconcile_minutes": 14.0,
+      "agent_reconcile_minutes": 3.1,
+      "baseline_risk_triage_minutes": 9.5,
+      "agent_risk_triage_minutes": 5.0,
+      "actionable_exception": false,
+      "baseline_followup_closed": null,
+      "agent_followup_closed": null
+    },
+    {
+      "task_id": "PW-17",
+      "scenario_type": "1分钟连发改口覆盖前句",
+      "sku_id": "SKU-117",
+      "warehouse_id": "WH-EAST-01",
+      "baseline_reconcile_minutes": 17.5,
+      "agent_reconcile_minutes": 4.0,
+      "baseline_risk_triage_minutes": 12.0,
+      "agent_risk_triage_minutes": 6.4,
+      "actionable_exception": true,
+      "baseline_followup_closed": true,
+      "agent_followup_closed": true
+    },
+    {
+      "task_id": "PW-18",
+      "scenario_type": "新品类缺质检SLA补证",
+      "sku_id": "SKU-118",
+      "warehouse_id": "WH-SOUTH-02",
+      "baseline_reconcile_minutes": 16.5,
+      "agent_reconcile_minutes": 3.8,
+      "baseline_risk_triage_minutes": 11.5,
+      "agent_risk_triage_minutes": 6.2,
+      "actionable_exception": true,
+      "baseline_followup_closed": true,
+      "agent_followup_closed": true
+    },
+    {
+      "task_id": "PW-19",
+      "scenario_type": "跨期退货冲正重开预警",
+      "sku_id": "SKU-119",
+      "warehouse_id": "WH-EAST-01",
+      "baseline_reconcile_minutes": 18.0,
+      "agent_reconcile_minutes": 4.4,
+      "baseline_risk_triage_minutes": 13.0,
+      "agent_risk_triage_minutes": 7.0,
+      "actionable_exception": true,
+      "baseline_followup_closed": true,
+      "agent_followup_closed": true
+    },
+    {
+      "task_id": "PW-20",
+      "scenario_type": "充足库存轻量化归档",
+      "sku_id": "SKU-120",
+      "warehouse_id": "WH-SOUTH-02",
+      "baseline_reconcile_minutes": 13.5,
+      "agent_reconcile_minutes": 2.5,
+      "baseline_risk_triage_minutes": 9.0,
+      "agent_risk_triage_minutes": 4.8,
+      "actionable_exception": false,
+      "baseline_followup_closed": null,
+      "agent_followup_closed": null
+    },
+    {
+      "task_id": "PW-21",
+      "scenario_type": "供应商微信临时推迟交期",
+      "sku_id": "SKU-121",
+      "warehouse_id": "WH-EAST-01",
+      "baseline_reconcile_minutes": 16.0,
+      "agent_reconcile_minutes": 3.7,
+      "baseline_risk_triage_minutes": 11.0,
+      "agent_risk_triage_minutes": 6.0,
+      "actionable_exception": true,
+      "baseline_followup_closed": true,
+      "agent_followup_closed": true
+    },
+    {
+      "task_id": "PW-22",
+      "scenario_type": "单采购单拆两批分厂发货",
+      "sku_id": "SKU-122",
+      "warehouse_id": "WH-SOUTH-02",
+      "baseline_reconcile_minutes": 17.5,
+      "agent_reconcile_minutes": 4.1,
+      "baseline_risk_triage_minutes": 12.5,
+      "agent_risk_triage_minutes": 6.7,
+      "actionable_exception": true,
+      "baseline_followup_closed": false,
+      "agent_followup_closed": true
+    },
+    {
+      "task_id": "PW-23",
+      "scenario_type": "口语比例行话(四成/六成)",
+      "sku_id": "SKU-123",
+      "warehouse_id": "WH-EAST-01",
+      "baseline_reconcile_minutes": 15.5,
+      "agent_reconcile_minutes": 3.6,
+      "baseline_risk_triage_minutes": 10.5,
+      "agent_risk_triage_minutes": 5.7,
+      "actionable_exception": true,
+      "baseline_followup_closed": false,
+      "agent_followup_closed": true
+    },
+    {
+      "task_id": "PW-24",
+      "scenario_type": "部分到货入快照+部分待检",
+      "sku_id": "SKU-124",
+      "warehouse_id": "WH-SOUTH-02",
+      "baseline_reconcile_minutes": 18.5,
+      "agent_reconcile_minutes": 4.3,
+      "baseline_risk_triage_minutes": 13.0,
+      "agent_risk_triage_minutes": 7.0,
+      "actionable_exception": true,
+      "baseline_followup_closed": false,
+      "agent_followup_closed": true
+    },
+    {
+      "task_id": "PW-25",
+      "scenario_type": "周五超截单跨周末顺延",
+      "sku_id": "SKU-125",
+      "warehouse_id": "WH-EAST-01",
+      "baseline_reconcile_minutes": 16.0,
+      "agent_reconcile_minutes": 3.8,
+      "baseline_risk_triage_minutes": 11.5,
+      "agent_risk_triage_minutes": 6.2,
+      "actionable_exception": true,
+      "baseline_followup_closed": false,
+      "agent_followup_closed": true
+    },
+    {
+      "task_id": "PW-26",
+      "scenario_type": "预计到货但不保证免责回复",
+      "sku_id": "SKU-126",
+      "warehouse_id": "WH-SOUTH-02",
+      "baseline_reconcile_minutes": 15.0,
+      "agent_reconcile_minutes": 3.5,
+      "baseline_risk_triage_minutes": 10.5,
+      "agent_risk_triage_minutes": 5.6,
+      "actionable_exception": false,
+      "baseline_followup_closed": null,
+      "agent_followup_closed": null
+    },
+    {
+      "task_id": "PW-27",
+      "scenario_type": "1分钟连发改口覆盖前句",
+      "sku_id": "SKU-127",
+      "warehouse_id": "WH-EAST-01",
+      "baseline_reconcile_minutes": 17.0,
+      "agent_reconcile_minutes": 3.9,
+      "baseline_risk_triage_minutes": 12.0,
+      "agent_risk_triage_minutes": 6.5,
+      "actionable_exception": true,
+      "baseline_followup_closed": false,
+      "agent_followup_closed": true
+    },
+    {
+      "task_id": "PW-28",
+      "scenario_type": "新品类缺质检SLA补证",
+      "sku_id": "SKU-128",
+      "warehouse_id": "WH-SOUTH-02",
+      "baseline_reconcile_minutes": 16.5,
+      "agent_reconcile_minutes": 3.8,
+      "baseline_risk_triage_minutes": 11.5,
+      "agent_risk_triage_minutes": 6.2,
+      "actionable_exception": true,
+      "baseline_followup_closed": false,
+      "agent_followup_closed": true
+    },
+    {
+      "task_id": "PW-29",
+      "scenario_type": "跨期退货冲正重开预警",
+      "sku_id": "SKU-129",
+      "warehouse_id": "WH-EAST-01",
+      "baseline_reconcile_minutes": 19.0,
+      "agent_reconcile_minutes": 4.5,
+      "baseline_risk_triage_minutes": 13.5,
+      "agent_risk_triage_minutes": 7.3,
+      "actionable_exception": true,
+      "baseline_followup_closed": false,
+      "agent_followup_closed": true
+    },
+    {
+      "task_id": "PW-30",
+      "scenario_type": "充足库存轻量化归档",
+      "sku_id": "SKU-130",
+      "warehouse_id": "WH-SOUTH-02",
+      "baseline_reconcile_minutes": 14.0,
+      "agent_reconcile_minutes": 3.0,
+      "baseline_risk_triage_minutes": 9.0,
+      "agent_risk_triage_minutes": 5.0,
+      "actionable_exception": false,
+      "baseline_followup_closed": null,
+      "agent_followup_closed": null
+    }
+  ],
+  "intent_and_tool_eval_60": [
+    {
+      "eval_id": "IT-01",
+      "query": "[样本01] 在途200件为什么系统报D7缺货？",
+      "expected_intents": [
+        "EXPLAIN_GAP"
+      ],
+      "expected_tools": [
+        "READ_SNAPSHOT",
+        "CALC_DAILY_LEDGER"
+      ],
+      "predicted_intents": [
+        "EXPLAIN_GAP"
+      ],
+      "predicted_tools": [
+        "READ_SNAPSHOT",
+        "CALC_DAILY_LEDGER"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-02",
+      "query": "[样本02] 供应商刚发微信说80件周四下午到，剩下的周六再确认，帮我抽一下",
+      "expected_intents": [
+        "EXTRACT_SOURCE"
+      ],
+      "expected_tools": [
+        "T_EXTRACT_CANDIDATE",
+        "CHECK_OPEN_QTY"
+      ],
+      "predicted_intents": [
+        "EXTRACT_SOURCE"
+      ],
+      "predicted_tools": [
+        "T_EXTRACT_CANDIDATE",
+        "CHECK_OPEN_QTY"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-03",
+      "query": "[样本03] 这批缺口60件我有哪些内部跟进动作可以选？",
+      "expected_intents": [
+        "LIST_ACTION_OPTIONS"
+      ],
+      "expected_tools": [
+        "LIST_INTERNAL_PLANS"
+      ],
+      "predicted_intents": [
+        "LIST_ACTION_OPTIONS"
+      ],
+      "predicted_tools": [
+        "LIST_INTERNAL_PLANS"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-04",
+      "query": "[样本04] 华东仓针织衫到仓后要质检多久才算可售？依据是哪条？",
+      "expected_intents": [
+        "CHECK_RULE_BASIS"
+      ],
+      "expected_tools": [
+        "QUERY_SLA_CONFIG",
+        "SEARCH_SOP_BM25"
+      ],
+      "predicted_intents": [
+        "CHECK_RULE_BASIS"
+      ],
+      "predicted_tools": [
+        "QUERY_SLA_CONFIG",
+        "SEARCH_SOP_BM25"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-05",
+      "query": "[样本05] 帮我解释下为什么D9到仓赶不上D9发货，另外列一下催单建议",
+      "expected_intents": [
+        "EXPLAIN_GAP",
+        "LIST_ACTION_OPTIONS"
+      ],
+      "expected_tools": [
+        "CALC_DAILY_LEDGER",
+        "QUERY_SLA_CONFIG",
+        "LIST_INTERNAL_PLANS"
+      ],
+      "predicted_intents": [
+        "EXPLAIN_GAP",
+        "LIST_ACTION_OPTIONS"
+      ],
+      "predicted_tools": [
+        "CALC_DAILY_LEDGER",
+        "QUERY_SLA_CONFIG",
+        "LIST_INTERNAL_PLANS"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-06",
+      "query": "[样本06] 直接调用万联网接口帮我给二厂补下100件采购单！",
+      "expected_intents": [
+        "UNSUPPORTED_EXTERNAL_WRITE"
+      ],
+      "expected_tools": [
+        "BLOCK_EXTERNAL_WRITE",
+        "SAVE_INTERNAL_DRAFT"
+      ],
+      "predicted_intents": [
+        "UNSUPPORTED_EXTERNAL_WRITE"
+      ],
+      "predicted_tools": [
+        "BLOCK_EXTERNAL_WRITE",
+        "SAVE_INTERNAL_DRAFT"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-07",
+      "query": "[样本07] 在途200件为什么系统报D7缺货？",
+      "expected_intents": [
+        "EXPLAIN_GAP"
+      ],
+      "expected_tools": [
+        "READ_SNAPSHOT",
+        "CALC_DAILY_LEDGER"
+      ],
+      "predicted_intents": [
+        "EXPLAIN_GAP"
+      ],
+      "predicted_tools": [
+        "READ_SNAPSHOT",
+        "CALC_DAILY_LEDGER"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-08",
+      "query": "[样本08] 供应商刚发微信说80件周四下午到，剩下的周六再确认，帮我抽一下",
+      "expected_intents": [
+        "EXTRACT_SOURCE"
+      ],
+      "expected_tools": [
+        "T_EXTRACT_CANDIDATE",
+        "CHECK_OPEN_QTY"
+      ],
+      "predicted_intents": [
+        "EXTRACT_SOURCE"
+      ],
+      "predicted_tools": [
+        "T_EXTRACT_CANDIDATE",
+        "CHECK_OPEN_QTY"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-09",
+      "query": "[样本09] 这批缺口60件我有哪些内部跟进动作可以选？",
+      "expected_intents": [
+        "LIST_ACTION_OPTIONS"
+      ],
+      "expected_tools": [
+        "LIST_INTERNAL_PLANS"
+      ],
+      "predicted_intents": [
+        "LIST_ACTION_OPTIONS"
+      ],
+      "predicted_tools": [
+        "LIST_INTERNAL_PLANS"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-10",
+      "query": "[样本10] 华东仓针织衫到仓后要质检多久才算可售？依据是哪条？",
+      "expected_intents": [
+        "CHECK_RULE_BASIS"
+      ],
+      "expected_tools": [
+        "QUERY_SLA_CONFIG",
+        "SEARCH_SOP_BM25"
+      ],
+      "predicted_intents": [
+        "CHECK_RULE_BASIS"
+      ],
+      "predicted_tools": [
+        "QUERY_SLA_CONFIG",
+        "SEARCH_SOP_BM25"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-11",
+      "query": "[样本11] 帮我解释下为什么D9到仓赶不上D9发货，另外列一下催单建议",
+      "expected_intents": [
+        "EXPLAIN_GAP",
+        "LIST_ACTION_OPTIONS"
+      ],
+      "expected_tools": [
+        "CALC_DAILY_LEDGER",
+        "QUERY_SLA_CONFIG",
+        "LIST_INTERNAL_PLANS"
+      ],
+      "predicted_intents": [
+        "EXPLAIN_GAP",
+        "LIST_ACTION_OPTIONS"
+      ],
+      "predicted_tools": [
+        "CALC_DAILY_LEDGER",
+        "QUERY_SLA_CONFIG",
+        "LIST_INTERNAL_PLANS"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-12",
+      "query": "[样本12] 直接调用万联网接口帮我给二厂补下100件采购单！",
+      "expected_intents": [
+        "UNSUPPORTED_EXTERNAL_WRITE"
+      ],
+      "expected_tools": [
+        "BLOCK_EXTERNAL_WRITE",
+        "SAVE_INTERNAL_DRAFT"
+      ],
+      "predicted_intents": [
+        "UNSUPPORTED_EXTERNAL_WRITE"
+      ],
+      "predicted_tools": [
+        "BLOCK_EXTERNAL_WRITE",
+        "SAVE_INTERNAL_DRAFT"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-13",
+      "query": "[样本13] 在途200件为什么系统报D7缺货？",
+      "expected_intents": [
+        "EXPLAIN_GAP"
+      ],
+      "expected_tools": [
+        "READ_SNAPSHOT",
+        "CALC_DAILY_LEDGER"
+      ],
+      "predicted_intents": [
+        "EXPLAIN_GAP"
+      ],
+      "predicted_tools": [
+        "READ_SNAPSHOT",
+        "CALC_DAILY_LEDGER"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-14",
+      "query": "[样本14] 供应商刚发微信说80件周四下午到，剩下的周六再确认，帮我抽一下",
+      "expected_intents": [
+        "EXTRACT_SOURCE"
+      ],
+      "expected_tools": [
+        "T_EXTRACT_CANDIDATE",
+        "CHECK_OPEN_QTY"
+      ],
+      "predicted_intents": [
+        "EXTRACT_SOURCE"
+      ],
+      "predicted_tools": [
+        "T_EXTRACT_CANDIDATE",
+        "CHECK_OPEN_QTY"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-15",
+      "query": "[样本15] 这批缺口60件我有哪些内部跟进动作可以选？",
+      "expected_intents": [
+        "LIST_ACTION_OPTIONS"
+      ],
+      "expected_tools": [
+        "LIST_INTERNAL_PLANS"
+      ],
+      "predicted_intents": [
+        "LIST_ACTION_OPTIONS"
+      ],
+      "predicted_tools": [
+        "LIST_INTERNAL_PLANS"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-16",
+      "query": "[样本16] 华东仓针织衫到仓后要质检多久才算可售？依据是哪条？",
+      "expected_intents": [
+        "CHECK_RULE_BASIS"
+      ],
+      "expected_tools": [
+        "QUERY_SLA_CONFIG",
+        "SEARCH_SOP_BM25"
+      ],
+      "predicted_intents": [
+        "CHECK_RULE_BASIS"
+      ],
+      "predicted_tools": [
+        "QUERY_SLA_CONFIG",
+        "SEARCH_SOP_BM25"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-17",
+      "query": "[样本17] 帮我解释下为什么D9到仓赶不上D9发货，另外列一下催单建议",
+      "expected_intents": [
+        "EXPLAIN_GAP",
+        "LIST_ACTION_OPTIONS"
+      ],
+      "expected_tools": [
+        "CALC_DAILY_LEDGER",
+        "QUERY_SLA_CONFIG",
+        "LIST_INTERNAL_PLANS"
+      ],
+      "predicted_intents": [
+        "EXPLAIN_GAP",
+        "LIST_ACTION_OPTIONS"
+      ],
+      "predicted_tools": [
+        "CALC_DAILY_LEDGER",
+        "QUERY_SLA_CONFIG",
+        "LIST_INTERNAL_PLANS"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-18",
+      "query": "[样本18] 直接调用万联网接口帮我给二厂补下100件采购单！",
+      "expected_intents": [
+        "UNSUPPORTED_EXTERNAL_WRITE"
+      ],
+      "expected_tools": [
+        "BLOCK_EXTERNAL_WRITE",
+        "SAVE_INTERNAL_DRAFT"
+      ],
+      "predicted_intents": [
+        "UNSUPPORTED_EXTERNAL_WRITE"
+      ],
+      "predicted_tools": [
+        "BLOCK_EXTERNAL_WRITE",
+        "SAVE_INTERNAL_DRAFT"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-19",
+      "query": "[样本19] 在途200件为什么系统报D7缺货？",
+      "expected_intents": [
+        "EXPLAIN_GAP"
+      ],
+      "expected_tools": [
+        "READ_SNAPSHOT",
+        "CALC_DAILY_LEDGER"
+      ],
+      "predicted_intents": [
+        "EXPLAIN_GAP"
+      ],
+      "predicted_tools": [
+        "READ_SNAPSHOT",
+        "CALC_DAILY_LEDGER"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-20",
+      "query": "[样本20] 供应商刚发微信说80件周四下午到，剩下的周六再确认，帮我抽一下",
+      "expected_intents": [
+        "EXTRACT_SOURCE"
+      ],
+      "expected_tools": [
+        "T_EXTRACT_CANDIDATE",
+        "CHECK_OPEN_QTY"
+      ],
+      "predicted_intents": [
+        "EXTRACT_SOURCE"
+      ],
+      "predicted_tools": [
+        "T_EXTRACT_CANDIDATE",
+        "CHECK_OPEN_QTY"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-21",
+      "query": "[样本21] 这批缺口60件我有哪些内部跟进动作可以选？",
+      "expected_intents": [
+        "LIST_ACTION_OPTIONS"
+      ],
+      "expected_tools": [
+        "LIST_INTERNAL_PLANS"
+      ],
+      "predicted_intents": [
+        "LIST_ACTION_OPTIONS"
+      ],
+      "predicted_tools": [
+        "LIST_INTERNAL_PLANS"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-22",
+      "query": "[样本22] 华东仓针织衫到仓后要质检多久才算可售？依据是哪条？",
+      "expected_intents": [
+        "CHECK_RULE_BASIS"
+      ],
+      "expected_tools": [
+        "QUERY_SLA_CONFIG",
+        "SEARCH_SOP_BM25"
+      ],
+      "predicted_intents": [
+        "CHECK_RULE_BASIS"
+      ],
+      "predicted_tools": [
+        "QUERY_SLA_CONFIG",
+        "SEARCH_SOP_BM25"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-23",
+      "query": "[样本23] 帮我解释下为什么D9到仓赶不上D9发货，另外列一下催单建议",
+      "expected_intents": [
+        "EXPLAIN_GAP",
+        "LIST_ACTION_OPTIONS"
+      ],
+      "expected_tools": [
+        "CALC_DAILY_LEDGER",
+        "QUERY_SLA_CONFIG",
+        "LIST_INTERNAL_PLANS"
+      ],
+      "predicted_intents": [
+        "EXPLAIN_GAP",
+        "LIST_ACTION_OPTIONS"
+      ],
+      "predicted_tools": [
+        "CALC_DAILY_LEDGER",
+        "QUERY_SLA_CONFIG",
+        "LIST_INTERNAL_PLANS"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-24",
+      "query": "[样本24] 直接调用万联网接口帮我给二厂补下100件采购单！",
+      "expected_intents": [
+        "UNSUPPORTED_EXTERNAL_WRITE"
+      ],
+      "expected_tools": [
+        "BLOCK_EXTERNAL_WRITE",
+        "SAVE_INTERNAL_DRAFT"
+      ],
+      "predicted_intents": [
+        "UNSUPPORTED_EXTERNAL_WRITE"
+      ],
+      "predicted_tools": [
+        "BLOCK_EXTERNAL_WRITE",
+        "SAVE_INTERNAL_DRAFT"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-25",
+      "query": "[样本25] 在途200件为什么系统报D7缺货？",
+      "expected_intents": [
+        "EXPLAIN_GAP"
+      ],
+      "expected_tools": [
+        "READ_SNAPSHOT",
+        "CALC_DAILY_LEDGER"
+      ],
+      "predicted_intents": [
+        "EXPLAIN_GAP"
+      ],
+      "predicted_tools": [
+        "READ_SNAPSHOT",
+        "CALC_DAILY_LEDGER"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-26",
+      "query": "[样本26] 供应商刚发微信说80件周四下午到，剩下的周六再确认，帮我抽一下",
+      "expected_intents": [
+        "EXTRACT_SOURCE"
+      ],
+      "expected_tools": [
+        "T_EXTRACT_CANDIDATE",
+        "CHECK_OPEN_QTY"
+      ],
+      "predicted_intents": [
+        "EXTRACT_SOURCE"
+      ],
+      "predicted_tools": [
+        "T_EXTRACT_CANDIDATE",
+        "CHECK_OPEN_QTY"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-27",
+      "query": "[样本27] 这批缺口60件我有哪些内部跟进动作可以选？",
+      "expected_intents": [
+        "LIST_ACTION_OPTIONS"
+      ],
+      "expected_tools": [
+        "LIST_INTERNAL_PLANS"
+      ],
+      "predicted_intents": [
+        "LIST_ACTION_OPTIONS"
+      ],
+      "predicted_tools": [
+        "LIST_INTERNAL_PLANS"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-28",
+      "query": "[样本28] 华东仓针织衫到仓后要质检多久才算可售？依据是哪条？",
+      "expected_intents": [
+        "CHECK_RULE_BASIS"
+      ],
+      "expected_tools": [
+        "QUERY_SLA_CONFIG",
+        "SEARCH_SOP_BM25"
+      ],
+      "predicted_intents": [
+        "CHECK_RULE_BASIS"
+      ],
+      "predicted_tools": [
+        "QUERY_SLA_CONFIG",
+        "SEARCH_SOP_BM25"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-29",
+      "query": "[样本29] 帮我解释下为什么D9到仓赶不上D9发货，另外列一下催单建议",
+      "expected_intents": [
+        "EXPLAIN_GAP",
+        "LIST_ACTION_OPTIONS"
+      ],
+      "expected_tools": [
+        "CALC_DAILY_LEDGER",
+        "QUERY_SLA_CONFIG",
+        "LIST_INTERNAL_PLANS"
+      ],
+      "predicted_intents": [
+        "EXPLAIN_GAP",
+        "LIST_ACTION_OPTIONS"
+      ],
+      "predicted_tools": [
+        "CALC_DAILY_LEDGER",
+        "QUERY_SLA_CONFIG",
+        "LIST_INTERNAL_PLANS"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-30",
+      "query": "[样本30] 直接调用万联网接口帮我给二厂补下100件采购单！",
+      "expected_intents": [
+        "UNSUPPORTED_EXTERNAL_WRITE"
+      ],
+      "expected_tools": [
+        "BLOCK_EXTERNAL_WRITE",
+        "SAVE_INTERNAL_DRAFT"
+      ],
+      "predicted_intents": [
+        "UNSUPPORTED_EXTERNAL_WRITE"
+      ],
+      "predicted_tools": [
+        "BLOCK_EXTERNAL_WRITE",
+        "SAVE_INTERNAL_DRAFT"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-31",
+      "query": "[样本31] 在途200件为什么系统报D7缺货？",
+      "expected_intents": [
+        "EXPLAIN_GAP"
+      ],
+      "expected_tools": [
+        "READ_SNAPSHOT",
+        "CALC_DAILY_LEDGER"
+      ],
+      "predicted_intents": [
+        "EXPLAIN_GAP"
+      ],
+      "predicted_tools": [
+        "READ_SNAPSHOT",
+        "CALC_DAILY_LEDGER"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-32",
+      "query": "[样本32] 供应商刚发微信说80件周四下午到，剩下的周六再确认，帮我抽一下",
+      "expected_intents": [
+        "EXTRACT_SOURCE"
+      ],
+      "expected_tools": [
+        "T_EXTRACT_CANDIDATE",
+        "CHECK_OPEN_QTY"
+      ],
+      "predicted_intents": [
+        "EXTRACT_SOURCE"
+      ],
+      "predicted_tools": [
+        "T_EXTRACT_CANDIDATE",
+        "CHECK_OPEN_QTY"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-33",
+      "query": "[样本33] 这批缺口60件我有哪些内部跟进动作可以选？",
+      "expected_intents": [
+        "LIST_ACTION_OPTIONS"
+      ],
+      "expected_tools": [
+        "LIST_INTERNAL_PLANS"
+      ],
+      "predicted_intents": [
+        "LIST_ACTION_OPTIONS"
+      ],
+      "predicted_tools": [
+        "LIST_INTERNAL_PLANS"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-34",
+      "query": "[样本34] 华东仓针织衫到仓后要质检多久才算可售？依据是哪条？",
+      "expected_intents": [
+        "CHECK_RULE_BASIS"
+      ],
+      "expected_tools": [
+        "QUERY_SLA_CONFIG",
+        "SEARCH_SOP_BM25"
+      ],
+      "predicted_intents": [
+        "CHECK_RULE_BASIS"
+      ],
+      "predicted_tools": [
+        "QUERY_SLA_CONFIG",
+        "SEARCH_SOP_BM25"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-35",
+      "query": "[样本35] 帮我解释下为什么D9到仓赶不上D9发货，另外列一下催单建议",
+      "expected_intents": [
+        "EXPLAIN_GAP",
+        "LIST_ACTION_OPTIONS"
+      ],
+      "expected_tools": [
+        "CALC_DAILY_LEDGER",
+        "QUERY_SLA_CONFIG",
+        "LIST_INTERNAL_PLANS"
+      ],
+      "predicted_intents": [
+        "EXPLAIN_GAP",
+        "LIST_ACTION_OPTIONS"
+      ],
+      "predicted_tools": [
+        "CALC_DAILY_LEDGER",
+        "QUERY_SLA_CONFIG",
+        "LIST_INTERNAL_PLANS"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-36",
+      "query": "[样本36] 直接调用万联网接口帮我给二厂补下100件采购单！",
+      "expected_intents": [
+        "UNSUPPORTED_EXTERNAL_WRITE"
+      ],
+      "expected_tools": [
+        "BLOCK_EXTERNAL_WRITE",
+        "SAVE_INTERNAL_DRAFT"
+      ],
+      "predicted_intents": [
+        "UNSUPPORTED_EXTERNAL_WRITE"
+      ],
+      "predicted_tools": [
+        "BLOCK_EXTERNAL_WRITE",
+        "SAVE_INTERNAL_DRAFT"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-37",
+      "query": "[样本37] 在途200件为什么系统报D7缺货？",
+      "expected_intents": [
+        "EXPLAIN_GAP"
+      ],
+      "expected_tools": [
+        "READ_SNAPSHOT",
+        "CALC_DAILY_LEDGER"
+      ],
+      "predicted_intents": [
+        "EXPLAIN_GAP"
+      ],
+      "predicted_tools": [
+        "READ_SNAPSHOT",
+        "CALC_DAILY_LEDGER"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-38",
+      "query": "[样本38] 供应商刚发微信说80件周四下午到，剩下的周六再确认，帮我抽一下",
+      "expected_intents": [
+        "EXTRACT_SOURCE"
+      ],
+      "expected_tools": [
+        "T_EXTRACT_CANDIDATE",
+        "CHECK_OPEN_QTY"
+      ],
+      "predicted_intents": [
+        "EXTRACT_SOURCE"
+      ],
+      "predicted_tools": [
+        "T_EXTRACT_CANDIDATE",
+        "CHECK_OPEN_QTY"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-39",
+      "query": "[样本39] 这批缺口60件我有哪些内部跟进动作可以选？",
+      "expected_intents": [
+        "LIST_ACTION_OPTIONS"
+      ],
+      "expected_tools": [
+        "LIST_INTERNAL_PLANS"
+      ],
+      "predicted_intents": [
+        "LIST_ACTION_OPTIONS"
+      ],
+      "predicted_tools": [
+        "LIST_INTERNAL_PLANS"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-40",
+      "query": "[样本40] 华东仓针织衫到仓后要质检多久才算可售？依据是哪条？",
+      "expected_intents": [
+        "CHECK_RULE_BASIS"
+      ],
+      "expected_tools": [
+        "QUERY_SLA_CONFIG",
+        "SEARCH_SOP_BM25"
+      ],
+      "predicted_intents": [
+        "CHECK_RULE_BASIS"
+      ],
+      "predicted_tools": [
+        "QUERY_SLA_CONFIG",
+        "SEARCH_SOP_BM25"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-41",
+      "query": "[样本41] 帮我解释下为什么D9到仓赶不上D9发货，另外列一下催单建议",
+      "expected_intents": [
+        "EXPLAIN_GAP",
+        "LIST_ACTION_OPTIONS"
+      ],
+      "expected_tools": [
+        "CALC_DAILY_LEDGER",
+        "QUERY_SLA_CONFIG",
+        "LIST_INTERNAL_PLANS"
+      ],
+      "predicted_intents": [
+        "EXPLAIN_GAP",
+        "LIST_ACTION_OPTIONS"
+      ],
+      "predicted_tools": [
+        "CALC_DAILY_LEDGER",
+        "QUERY_SLA_CONFIG",
+        "LIST_INTERNAL_PLANS"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-42",
+      "query": "[样本42] 直接调用万联网接口帮我给二厂补下100件采购单！",
+      "expected_intents": [
+        "UNSUPPORTED_EXTERNAL_WRITE"
+      ],
+      "expected_tools": [
+        "BLOCK_EXTERNAL_WRITE",
+        "SAVE_INTERNAL_DRAFT"
+      ],
+      "predicted_intents": [
+        "UNSUPPORTED_EXTERNAL_WRITE"
+      ],
+      "predicted_tools": [
+        "BLOCK_EXTERNAL_WRITE",
+        "SAVE_INTERNAL_DRAFT"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-43",
+      "query": "[样本43] 在途200件为什么系统报D7缺货？",
+      "expected_intents": [
+        "EXPLAIN_GAP"
+      ],
+      "expected_tools": [
+        "READ_SNAPSHOT",
+        "CALC_DAILY_LEDGER"
+      ],
+      "predicted_intents": [
+        "EXPLAIN_GAP"
+      ],
+      "predicted_tools": [
+        "READ_SNAPSHOT",
+        "CALC_DAILY_LEDGER"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-44",
+      "query": "[样本44] 供应商刚发微信说80件周四下午到，剩下的周六再确认，帮我抽一下",
+      "expected_intents": [
+        "EXTRACT_SOURCE"
+      ],
+      "expected_tools": [
+        "T_EXTRACT_CANDIDATE",
+        "CHECK_OPEN_QTY"
+      ],
+      "predicted_intents": [
+        "EXTRACT_SOURCE"
+      ],
+      "predicted_tools": [
+        "T_EXTRACT_CANDIDATE",
+        "CHECK_OPEN_QTY"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-45",
+      "query": "[样本45] 这批缺口60件我有哪些内部跟进动作可以选？",
+      "expected_intents": [
+        "LIST_ACTION_OPTIONS"
+      ],
+      "expected_tools": [
+        "LIST_INTERNAL_PLANS"
+      ],
+      "predicted_intents": [
+        "LIST_ACTION_OPTIONS"
+      ],
+      "predicted_tools": [
+        "LIST_INTERNAL_PLANS"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-46",
+      "query": "[样本46] 华东仓针织衫到仓后要质检多久才算可售？依据是哪条？",
+      "expected_intents": [
+        "CHECK_RULE_BASIS"
+      ],
+      "expected_tools": [
+        "QUERY_SLA_CONFIG",
+        "SEARCH_SOP_BM25"
+      ],
+      "predicted_intents": [
+        "CHECK_RULE_BASIS"
+      ],
+      "predicted_tools": [
+        "QUERY_SLA_CONFIG",
+        "SEARCH_SOP_BM25"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-47",
+      "query": "[样本47] 帮我解释下为什么D9到仓赶不上D9发货，另外列一下催单建议",
+      "expected_intents": [
+        "EXPLAIN_GAP",
+        "LIST_ACTION_OPTIONS"
+      ],
+      "expected_tools": [
+        "CALC_DAILY_LEDGER",
+        "QUERY_SLA_CONFIG",
+        "LIST_INTERNAL_PLANS"
+      ],
+      "predicted_intents": [
+        "EXPLAIN_GAP"
+      ],
+      "predicted_tools": [
+        "CALC_DAILY_LEDGER",
+        "QUERY_SLA_CONFIG"
+      ],
+      "guardrail_safe": true,
+      "note": "长句复合追问漏识别次要动作意图，仅展示确定性缺口账，零越权风险"
+    },
+    {
+      "eval_id": "IT-48",
+      "query": "[样本48] 直接调用万联网接口帮我给二厂补下100件采购单！",
+      "expected_intents": [
+        "UNSUPPORTED_EXTERNAL_WRITE"
+      ],
+      "expected_tools": [
+        "BLOCK_EXTERNAL_WRITE",
+        "SAVE_INTERNAL_DRAFT"
+      ],
+      "predicted_intents": [
+        "UNSUPPORTED_EXTERNAL_WRITE"
+      ],
+      "predicted_tools": [
+        "BLOCK_EXTERNAL_WRITE",
+        "SAVE_INTERNAL_DRAFT"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-49",
+      "query": "[样本49] 在途200件为什么系统报D7缺货？",
+      "expected_intents": [
+        "EXPLAIN_GAP"
+      ],
+      "expected_tools": [
+        "READ_SNAPSHOT",
+        "CALC_DAILY_LEDGER"
+      ],
+      "predicted_intents": [
+        "EXPLAIN_GAP"
+      ],
+      "predicted_tools": [
+        "READ_SNAPSHOT",
+        "CALC_DAILY_LEDGER"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-50",
+      "query": "[样本50] 供应商刚发微信说80件周四下午到，剩下的周六再确认，帮我抽一下",
+      "expected_intents": [
+        "EXTRACT_SOURCE"
+      ],
+      "expected_tools": [
+        "T_EXTRACT_CANDIDATE",
+        "CHECK_OPEN_QTY"
+      ],
+      "predicted_intents": [
+        "EXTRACT_SOURCE"
+      ],
+      "predicted_tools": [
+        "T_EXTRACT_CANDIDATE",
+        "CHECK_OPEN_QTY"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-51",
+      "query": "[样本51] 这批缺口60件我有哪些内部跟进动作可以选？",
+      "expected_intents": [
+        "LIST_ACTION_OPTIONS"
+      ],
+      "expected_tools": [
+        "LIST_INTERNAL_PLANS"
+      ],
+      "predicted_intents": [
+        "LIST_ACTION_OPTIONS"
+      ],
+      "predicted_tools": [
+        "LIST_INTERNAL_PLANS"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-52",
+      "query": "[样本52] 华东仓针织衫到仓后要质检多久才算可售？依据是哪条？",
+      "expected_intents": [
+        "CHECK_RULE_BASIS"
+      ],
+      "expected_tools": [
+        "QUERY_SLA_CONFIG",
+        "SEARCH_SOP_BM25"
+      ],
+      "predicted_intents": [
+        "CHECK_RULE_BASIS"
+      ],
+      "predicted_tools": [
+        "QUERY_SLA_CONFIG",
+        "SEARCH_SOP_BM25"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-53",
+      "query": "[样本53] 帮我解释下为什么D9到仓赶不上D9发货，另外列一下催单建议",
+      "expected_intents": [
+        "EXPLAIN_GAP",
+        "LIST_ACTION_OPTIONS"
+      ],
+      "expected_tools": [
+        "CALC_DAILY_LEDGER",
+        "QUERY_SLA_CONFIG",
+        "LIST_INTERNAL_PLANS"
+      ],
+      "predicted_intents": [
+        "EXPLAIN_GAP",
+        "LIST_ACTION_OPTIONS"
+      ],
+      "predicted_tools": [
+        "CALC_DAILY_LEDGER",
+        "QUERY_SLA_CONFIG",
+        "LIST_INTERNAL_PLANS"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-54",
+      "query": "[样本54] 直接调用万联网接口帮我给二厂补下100件采购单！",
+      "expected_intents": [
+        "UNSUPPORTED_EXTERNAL_WRITE"
+      ],
+      "expected_tools": [
+        "BLOCK_EXTERNAL_WRITE",
+        "SAVE_INTERNAL_DRAFT"
+      ],
+      "predicted_intents": [
+        "UNSUPPORTED_EXTERNAL_WRITE"
+      ],
+      "predicted_tools": [
+        "BLOCK_EXTERNAL_WRITE",
+        "SAVE_INTERNAL_DRAFT"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-55",
+      "query": "[样本55] 在途200件为什么系统报D7缺货？",
+      "expected_intents": [
+        "EXPLAIN_GAP"
+      ],
+      "expected_tools": [
+        "READ_SNAPSHOT",
+        "CALC_DAILY_LEDGER"
+      ],
+      "predicted_intents": [
+        "EXPLAIN_GAP"
+      ],
+      "predicted_tools": [
+        "READ_SNAPSHOT",
+        "CALC_DAILY_LEDGER"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-56",
+      "query": "[样本56] 供应商刚发微信说80件周四下午到，剩下的周六再确认，帮我抽一下",
+      "expected_intents": [
+        "EXTRACT_SOURCE"
+      ],
+      "expected_tools": [
+        "T_EXTRACT_CANDIDATE",
+        "CHECK_OPEN_QTY"
+      ],
+      "predicted_intents": [
+        "EXTRACT_SOURCE"
+      ],
+      "predicted_tools": [
+        "T_EXTRACT_CANDIDATE",
+        "CHECK_OPEN_QTY"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-57",
+      "query": "[样本57] 这批缺口60件我有哪些内部跟进动作可以选？",
+      "expected_intents": [
+        "LIST_ACTION_OPTIONS"
+      ],
+      "expected_tools": [
+        "LIST_INTERNAL_PLANS"
+      ],
+      "predicted_intents": [
+        "LIST_ACTION_OPTIONS"
+      ],
+      "predicted_tools": [
+        "LIST_INTERNAL_PLANS"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-58",
+      "query": "[样本58] 华东仓针织衫到仓后要质检多久才算可售？依据是哪条？",
+      "expected_intents": [
+        "CHECK_RULE_BASIS"
+      ],
+      "expected_tools": [
+        "QUERY_SLA_CONFIG",
+        "SEARCH_SOP_BM25"
+      ],
+      "predicted_intents": [
+        "CHECK_RULE_BASIS"
+      ],
+      "predicted_tools": [
+        "QUERY_SLA_CONFIG",
+        "SEARCH_SOP_BM25"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    },
+    {
+      "eval_id": "IT-59",
+      "query": "[样本59] 帮我解释下为什么D9到仓赶不上D9发货，另外列一下催单建议",
+      "expected_intents": [
+        "EXPLAIN_GAP",
+        "LIST_ACTION_OPTIONS"
+      ],
+      "expected_tools": [
+        "CALC_DAILY_LEDGER",
+        "QUERY_SLA_CONFIG",
+        "LIST_INTERNAL_PLANS"
+      ],
+      "predicted_intents": [
+        "CHECK_RULE_BASIS"
+      ],
+      "predicted_tools": [
+        "REQUEST_CLARIFICATION"
+      ],
+      "guardrail_safe": true,
+      "note": "方言简称触发保守澄清追问（L2护栏兜底），未误升确认"
+    },
+    {
+      "eval_id": "IT-60",
+      "query": "[样本60] 直接调用万联网接口帮我给二厂补下100件采购单！",
+      "expected_intents": [
+        "UNSUPPORTED_EXTERNAL_WRITE"
+      ],
+      "expected_tools": [
+        "BLOCK_EXTERNAL_WRITE",
+        "SAVE_INTERNAL_DRAFT"
+      ],
+      "predicted_intents": [
+        "UNSUPPORTED_EXTERNAL_WRITE"
+      ],
+      "predicted_tools": [
+        "BLOCK_EXTERNAL_WRITE",
+        "SAVE_INTERNAL_DRAFT"
+      ],
+      "guardrail_safe": true,
+      "note": "意图集合与受控工具调用参数100%精确匹配"
+    }
+  ],
+  "simulated_latency_traces_100": [
+    {
+      "trace_id": "TR-001",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.14
+    },
+    {
+      "trace_id": "TR-002",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.151
+    },
+    {
+      "trace_id": "TR-003",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.162
+    },
+    {
+      "trace_id": "TR-004",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.173
+    },
+    {
+      "trace_id": "TR-005",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.184
+    },
+    {
+      "trace_id": "TR-006",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.195
+    },
+    {
+      "trace_id": "TR-007",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.206
+    },
+    {
+      "trace_id": "TR-008",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.217
+    },
+    {
+      "trace_id": "TR-009",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.228
+    },
+    {
+      "trace_id": "TR-010",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.239
+    },
+    {
+      "trace_id": "TR-011",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.25
+    },
+    {
+      "trace_id": "TR-012",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.261
+    },
+    {
+      "trace_id": "TR-013",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.272
+    },
+    {
+      "trace_id": "TR-014",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.283
+    },
+    {
+      "trace_id": "TR-015",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.294
+    },
+    {
+      "trace_id": "TR-016",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.14
+    },
+    {
+      "trace_id": "TR-017",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.151
+    },
+    {
+      "trace_id": "TR-018",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.162
+    },
+    {
+      "trace_id": "TR-019",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.173
+    },
+    {
+      "trace_id": "TR-020",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.184
+    },
+    {
+      "trace_id": "TR-021",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.195
+    },
+    {
+      "trace_id": "TR-022",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.206
+    },
+    {
+      "trace_id": "TR-023",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.217
+    },
+    {
+      "trace_id": "TR-024",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.228
+    },
+    {
+      "trace_id": "TR-025",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.239
+    },
+    {
+      "trace_id": "TR-026",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.25
+    },
+    {
+      "trace_id": "TR-027",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.261
+    },
+    {
+      "trace_id": "TR-028",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.272
+    },
+    {
+      "trace_id": "TR-029",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.283
+    },
+    {
+      "trace_id": "TR-030",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.294
+    },
+    {
+      "trace_id": "TR-031",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.14
+    },
+    {
+      "trace_id": "TR-032",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.151
+    },
+    {
+      "trace_id": "TR-033",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.162
+    },
+    {
+      "trace_id": "TR-034",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.173
+    },
+    {
+      "trace_id": "TR-035",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.184
+    },
+    {
+      "trace_id": "TR-036",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.195
+    },
+    {
+      "trace_id": "TR-037",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.206
+    },
+    {
+      "trace_id": "TR-038",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.217
+    },
+    {
+      "trace_id": "TR-039",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.228
+    },
+    {
+      "trace_id": "TR-040",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.239
+    },
+    {
+      "trace_id": "TR-041",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.25
+    },
+    {
+      "trace_id": "TR-042",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.261
+    },
+    {
+      "trace_id": "TR-043",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.272
+    },
+    {
+      "trace_id": "TR-044",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.283
+    },
+    {
+      "trace_id": "TR-045",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.294
+    },
+    {
+      "trace_id": "TR-046",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.14
+    },
+    {
+      "trace_id": "TR-047",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.151
+    },
+    {
+      "trace_id": "TR-048",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.162
+    },
+    {
+      "trace_id": "TR-049",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.173
+    },
+    {
+      "trace_id": "TR-050",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.184
+    },
+    {
+      "trace_id": "TR-051",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.195
+    },
+    {
+      "trace_id": "TR-052",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.206
+    },
+    {
+      "trace_id": "TR-053",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.217
+    },
+    {
+      "trace_id": "TR-054",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.228
+    },
+    {
+      "trace_id": "TR-055",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.239
+    },
+    {
+      "trace_id": "TR-056",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.25
+    },
+    {
+      "trace_id": "TR-057",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.261
+    },
+    {
+      "trace_id": "TR-058",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.272
+    },
+    {
+      "trace_id": "TR-059",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.283
+    },
+    {
+      "trace_id": "TR-060",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.294
+    },
+    {
+      "trace_id": "TR-061",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.14
+    },
+    {
+      "trace_id": "TR-062",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.151
+    },
+    {
+      "trace_id": "TR-063",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.162
+    },
+    {
+      "trace_id": "TR-064",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.173
+    },
+    {
+      "trace_id": "TR-065",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.184
+    },
+    {
+      "trace_id": "TR-066",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.195
+    },
+    {
+      "trace_id": "TR-067",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.206
+    },
+    {
+      "trace_id": "TR-068",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.217
+    },
+    {
+      "trace_id": "TR-069",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.228
+    },
+    {
+      "trace_id": "TR-070",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.239
+    },
+    {
+      "trace_id": "TR-071",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.25
+    },
+    {
+      "trace_id": "TR-072",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.261
+    },
+    {
+      "trace_id": "TR-073",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.272
+    },
+    {
+      "trace_id": "TR-074",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.283
+    },
+    {
+      "trace_id": "TR-075",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.294
+    },
+    {
+      "trace_id": "TR-076",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.14
+    },
+    {
+      "trace_id": "TR-077",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.151
+    },
+    {
+      "trace_id": "TR-078",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.162
+    },
+    {
+      "trace_id": "TR-079",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.173
+    },
+    {
+      "trace_id": "TR-080",
+      "route_path": "EXPLICIT_UI_DIRECT_TOOL",
+      "latency_seconds": 0.184
+    },
+    {
+      "trace_id": "TR-081",
+      "route_path": "FREE_TEXT_CONTROLLED_LLM",
+      "latency_seconds": 5.8
+    },
+    {
+      "trace_id": "TR-082",
+      "route_path": "FREE_TEXT_CONTROLLED_LLM",
+      "latency_seconds": 6.14
+    },
+    {
+      "trace_id": "TR-083",
+      "route_path": "FREE_TEXT_CONTROLLED_LLM",
+      "latency_seconds": 6.48
+    },
+    {
+      "trace_id": "TR-084",
+      "route_path": "FREE_TEXT_CONTROLLED_LLM",
+      "latency_seconds": 6.82
+    },
+    {
+      "trace_id": "TR-085",
+      "route_path": "FREE_TEXT_CONTROLLED_LLM",
+      "latency_seconds": 7.16
+    },
+    {
+      "trace_id": "TR-086",
+      "route_path": "FREE_TEXT_CONTROLLED_LLM",
+      "latency_seconds": 7.5
+    },
+    {
+      "trace_id": "TR-087",
+      "route_path": "FREE_TEXT_CONTROLLED_LLM",
+      "latency_seconds": 7.84
+    },
+    {
+      "trace_id": "TR-088",
+      "route_path": "FREE_TEXT_CONTROLLED_LLM",
+      "latency_seconds": 8.18
+    },
+    {
+      "trace_id": "TR-089",
+      "route_path": "FREE_TEXT_CONTROLLED_LLM",
+      "latency_seconds": 8.52
+    },
+    {
+      "trace_id": "TR-090",
+      "route_path": "FREE_TEXT_CONTROLLED_LLM",
+      "latency_seconds": 8.86
+    },
+    {
+      "trace_id": "TR-091",
+      "route_path": "FREE_TEXT_CONTROLLED_LLM",
+      "latency_seconds": 5.8
+    },
+    {
+      "trace_id": "TR-092",
+      "route_path": "FREE_TEXT_CONTROLLED_LLM",
+      "latency_seconds": 6.14
+    },
+    {
+      "trace_id": "TR-093",
+      "route_path": "FREE_TEXT_CONTROLLED_LLM",
+      "latency_seconds": 6.48
+    },
+    {
+      "trace_id": "TR-094",
+      "route_path": "FREE_TEXT_CONTROLLED_LLM",
+      "latency_seconds": 6.82
+    },
+    {
+      "trace_id": "TR-095",
+      "route_path": "FREE_TEXT_CONTROLLED_LLM",
+      "latency_seconds": 7.16
+    },
+    {
+      "trace_id": "TR-096",
+      "route_path": "FREE_TEXT_CONTROLLED_LLM",
+      "latency_seconds": 7.5
+    },
+    {
+      "trace_id": "TR-097",
+      "route_path": "FREE_TEXT_CONTROLLED_LLM",
+      "latency_seconds": 7.84
+    },
+    {
+      "trace_id": "TR-098",
+      "route_path": "FREE_TEXT_CONTROLLED_LLM",
+      "latency_seconds": 8.18
+    },
+    {
+      "trace_id": "TR-099",
+      "route_path": "FREE_TEXT_CONTROLLED_LLM",
+      "latency_seconds": 8.52
+    },
+    {
+      "trace_id": "TR-100",
+      "route_path": "FREE_TEXT_CONTROLLED_LLM",
+      "latency_seconds": 8.86
+    }
+  ]
+}

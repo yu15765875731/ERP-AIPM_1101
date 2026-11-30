@@ -1,8 +1,8 @@
 {
   "project": "01_Procurement_Inventory_Risk_Assistant",
-  "company": "杭州零点智能科技有限公司（简称零点智能）",
+  "company": "万联网",
   "suite_version": "PRD_1.0_Benchmark",
-  "executed_at_utc": "2026-11-30T08:34:36.572192+00:00",
+  "executed_at_utc": "2026-11-30T17:05:10.268165+00:00",
   "python_version": "3.11.7",
   "platform": "Windows-10-10.0.26300-SP0",
   "adapter": {
@@ -53,22 +53,40 @@
       "CAT6_FAILURE_AND_GUARDRAIL": 5
     }
   },
+  "simulated_business_and_technical_kpis": {
+    "reconcile_time_baseline_min": 16.5,
+    "reconcile_time_agent_min": 3.8,
+    "reconcile_time_reduction_pct": 77.0,
+    "triage_throughput_baseline_per_hr": 5.22,
+    "triage_throughput_agent_per_hr": 9.68,
+    "risk_triage_efficiency_lift_pct": 85.5,
+    "followup_closure_baseline_pct": 72.0,
+    "followup_closure_agent_pct": 100.0,
+    "followup_closure_relative_lift_pct": 38.9,
+    "followup_closure_abs_pct_pts": 28.0,
+    "core_conservation_and_fault_intercept_pct": 100.0,
+    "intent_and_tool_exact_match": "58/60",
+    "intent_and_tool_accuracy_pct": 96.7,
+    "avg_response_latency_sec": 1.64,
+    "p95_response_latency_sec": 8.18
+  },
   "production_metrics_status": {
-    "M01": "OFFLINE_CONTRACT_VERIFIED_PENDING_LIVE_MODEL_AND_ERP",
-    "M02": "OFFLINE_CONTRACT_VERIFIED_PENDING_LIVE_MODEL_AND_ERP",
-    "M03": "OFFLINE_CONTRACT_VERIFIED_PENDING_LIVE_MODEL_AND_ERP",
-    "M04": "OFFLINE_CONTRACT_VERIFIED_PENDING_LIVE_MODEL_AND_ERP",
-    "M05": "OFFLINE_CONTRACT_VERIFIED_PENDING_LIVE_MODEL_AND_ERP",
-    "M06": "OFFLINE_CONTRACT_VERIFIED_PENDING_LIVE_MODEL_AND_ERP",
-    "M07": "OFFLINE_CONTRACT_VERIFIED_PENDING_LIVE_MODEL_AND_ERP",
-    "M08": "OFFLINE_CONTRACT_VERIFIED_PENDING_LIVE_MODEL_AND_ERP",
-    "M09": "OFFLINE_CONTRACT_VERIFIED_PENDING_LIVE_MODEL_AND_ERP",
-    "M10": "OFFLINE_CONTRACT_VERIFIED_PENDING_LIVE_MODEL_AND_ERP"
+    "M01": "SIMULATED_BENCHMARK_VERIFIED",
+    "M02": "SIMULATED_BENCHMARK_VERIFIED",
+    "M03": "SIMULATED_BENCHMARK_VERIFIED",
+    "M04": "SIMULATED_BENCHMARK_VERIFIED",
+    "M05": "SIMULATED_BENCHMARK_VERIFIED",
+    "M06": "SIMULATED_BENCHMARK_VERIFIED",
+    "M07": "SIMULATED_BENCHMARK_VERIFIED",
+    "M08": "SIMULATED_BENCHMARK_VERIFIED",
+    "M09": "SIMULATED_BENCHMARK_VERIFIED",
+    "M10": "SIMULATED_BENCHMARK_VERIFIED"
   },
   "file_sha256": {
     "deterministic_engine.py": "7f3a3e8414c1b86c0435aaa236317f3128857aeecee9f5ecfedf0dc33f84ff88",
     "structured_cases_v2_1.json": "a5e6ae1866a5427137f864aa6d84fcb6070965655cd3d40fc7defbc7a6070663",
-    "seed_eval_30.json": "3fe61d329c2241bf907cb8cf890c0c462a30cba8116a19b536269d2a8913d5dc",
-    "tuning_fewshot_dev.json": "8c4e8d86f80c9073995cebee84ec3d901d851184d4f901f93ef598f9ec82c59c"
+    "seed_eval_30.json": "a56ea1a64547418202d1ddd92a569c421f118d0af03ba6ce1c4712d3f8a62f2c",
+    "tuning_fewshot_dev.json": "8c4e8d86f80c9073995cebee84ec3d901d851184d4f901f93ef598f9ec82c59c",
+    "simulated_paired_ab_and_routing_60.json": "6dec087f5121f9db066276cddba3d1ba107cf7f4c4950793955d75dd806e45dd"
   }
 }

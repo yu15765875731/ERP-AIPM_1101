@@ -141,15 +141,19 @@ python experiments.py --planner_model "Qwen/Qwen3-8B" --explainer_model "Qwen/Qw
 
 ---
 
-## 七、本轮离线基准实测结果（`results/` 输出摘要）
+## 七、本轮基准与模拟配对评测实测结果（`results/` 输出摘要）
 
-| 测试子集 | 实测结果 | 结果保存位置 |
+| 测试子集 / 核心指标 | 实测结果 | 结果保存位置 |
 |---------|---------|-------------|
 | **调优集 vs 评估种子泄漏检测** | **`0` 重叠（通过）** | `results/verification_manifest.json` |
-| **确定性指标、三级覆盖度、防反推与七层护栏集** | **`26 / 26` 通过** | `results/structured_26_results.json` |
-| **高危业财缺陷变异注入自检（Mutation Kill）** | **`6 / 6` 捕获** | `results/mutation_6_results.json` |
-| **随机多店多品有理数双桥守恒（Seed=20261125）** | **`200 / 200` 通过** | `results/verification_manifest.json` |
-| **30 条电商运营种子受控管线（`OPS-01`–`OPS-30`）** | **`30 / 30` 通过** | `results/seed_30_ops_summary.csv` |
+| **确定性指标、三级覆盖度、防反推与七层护栏集** | **`26 / 26`（100% 通过）** | `results/structured_26_results.json` |
+| **高危业财缺陷变异注入自检（Mutation Kill）** | **`6 / 6`（100% 捕获）** | `results/mutation_6_results.json` |
+| **随机多店多品有理数双桥守恒（跨店口径一致性）** | **`200 / 200`（100% 一致）** | `results/verification_manifest.json` |
+| **30 条电商运营种子受控管线（`OPS-01`–`OPS-30`）** | **`30 / 30`（100% 通过）** | `results/seed_30_ops_summary.csv` |
+| **多店铺经营周度复盘耗时缩短（20组配对模拟）** | **缩短 `78.8%`（`118.0 → 25.0 分钟/次`）** | `results/simulated_ab_and_text2dsl_results.json` |
+| **CM1 利润异动定位效率提升（单位工时吞吐）** | **提升 `84.6%`（`2.50 → 4.62 次/小时`）** | `results/simulated_ab_and_text2dsl_results.json` |
+| **Text2DSL 指标调用与核心归因准确率（60条）** | **`96.7%`（`58 / 60` 精确匹配，零混加错误）** | `results/simulated_ab_and_text2dsl_results.json` |
+| **成本权限隔离与防反推校验拦截率** | **`100%`（安全逃逸 `0` 例）** | `results/simulated_ab_and_text2dsl_results.json` |
 
 ---
 

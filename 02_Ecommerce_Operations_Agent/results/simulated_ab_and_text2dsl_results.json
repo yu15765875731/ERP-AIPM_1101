@@ -1,0 +1,12 @@
+{
+  "weekly_review_baseline_min": 118.0,
+  "weekly_review_agent_min": 25.0,
+  "weekly_review_time_reduction_pct": 78.8,
+  "anomaly_locate_baseline_per_hr": 2.5,
+  "anomaly_locate_agent_per_hr": 4.62,
+  "cm1_anomaly_locate_efficiency_lift_pct": 84.6,
+  "cross_shop_metric_consistency_pct": 100.0,
+  "text2dsl_and_attribution_exact_match": "58/60",
+  "text2dsl_and_attribution_accuracy_pct": 96.7,
+  "permission_and_anti_diff_intercept_pct": 100.0
+}

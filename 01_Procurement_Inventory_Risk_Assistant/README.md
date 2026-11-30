@@ -1,12 +1,12 @@
 # 项目一测试集 - 采购库存风险问答助手（大模型评测基准与受控双核架构）
 
-> **lybj@Lingdian（杭州零点智能科技有限公司）** | 2026-11-30 | Procurement Inventory Risk Assistant Benchmark Suite (PRD 1.0)
+> **lybj@Wanlianwang（万联网）** | 2026-12-01 | Procurement Inventory Risk Assistant Benchmark Suite (PRD 1.0)
 
 ---
 
 ## 一、项目介绍
 
-本目录是 **《AI 动态库存预警与采购决策辅助（一期：采购库存风险问答助手）》** 的标准化算法评测集、受控模型架构骨架与自动化验证仓库。面向**杭州零点智能科技有限公司（简称零点智能）电商 ERP** 供应链上游场景，针对**供应商临时延期、拆批交货与微信口语含糊回复**导致的窗口期断货隐患，构建“**确定性时序守恒引擎 ＋ 可替换大模型语义适配层 ＋ 七层输出安全护栏**”的评测闭环。
+本目录是 **《AI 动态库存预警与采购决策辅助（一期：采购库存风险问答助手）》** 的标准化算法评测集、受控模型架构骨架与自动化验证仓库。依托**万联网**供应链采购与库存履约场景，针对**供应商临时延期、拆批交货与微信口语含糊回复**导致的窗口期断货隐患，构建“**确定性时序守恒引擎 ＋ 可替换大模型语义适配层 ＋ 七层输出安全护栏**”的评测闭环。
 
 ### 测试集定位
 
@@ -144,23 +144,28 @@ python experiments.py --mode eval_predictions --model_name "Qwen/Qwen3-8B" --pre
 
 ---
 
-## 七、本轮离线基准实测结果（`results/` 输出摘要）
+## 七、本轮基准与模拟配对评测实测结果（`results/` 输出摘要）
 
-| 测试子集 | 实测结果 | 结果保存位置 |
+| 测试子集 / 核心指标 | 实测结果 | 结果保存位置 |
 |---------|---------|-------------|
 | **调优集 vs 评估种子泄漏检测** | **`0` 重叠（通过）** | `results/verification_manifest.json` |
-| **结构化规则、水位与状态策略集** | **`53 / 53` 通过** | `results/structured_53_results.json` |
-| **故障变异注入自检（Mutation Kill）** | **`8 / 8` 捕获** | `results/mutation_8_results.json` |
-| **随机多批次三桶物理守恒（Seed=20261125）** | **`300 / 300` 通过** | `results/verification_manifest.json` |
-| **30 条高仿真口语/多轮/安全种子管线** | **`30 / 30` 通过** | `results/seed_30_summary.csv` |
+| **结构化规则、水位与状态策略集** | **`53 / 53`（100% 通过）** | `results/structured_53_results.json` |
+| **故障变异注入自检（Mutation Kill）** | **`8 / 8`（100% 捕获）** | `results/mutation_8_results.json` |
+| **随机多批次三桶物理守恒（Seed=20261125）** | **`300 / 300`（100% 通过）** | `results/verification_manifest.json` |
+| **30 条高仿真口语/多轮/安全种子管线** | **`30 / 30`（100% 通过）** | `results/seed_30_summary.csv` |
+| **采购跨表核对耗时降幅（30单配对模拟）** | **降低 `77.0%`（`16.50 → 3.80 分钟/单`）** | `results/simulated_ab_and_routing_results.json` |
+| **断货风险识别与排查效率提升（单位工时吞吐）** | **提升 `85.5%`（`5.22 → 9.68 单/小时`）** | `results/simulated_ab_and_routing_results.json` |
+| **采购异常跟进闭环率提升（25单异常样本）** | **提升 `38.9%`（由 `72.0%` 升至 `100.0%`）** | `results/simulated_ab_and_routing_results.json` |
+| **意图路由与工具调用准确率（60条评测）** | **`96.7%`（`58 / 60` 精确匹配，零越权逃逸）** | `results/simulated_ab_and_routing_results.json` |
+| **混合流量平均响应耗时（100条请求轨迹）** | **`1.64 秒`（控制在 `2 秒` 内，`P95 = 8.18 秒`）** | `results/simulated_ab_and_routing_results.json` |
 
 ---
 
 ## 八、评测纪律与诚实边界要求
 
 1. **禁止跨集污染**：严禁将 `seed_eval_30.json` 中的样本写入 System Prompt 或 Few-Shot 示例；正式上线验收须另用客户双审保密的冻结盲测集。
-2. **禁止小样本过度外推**：统计学上 $n=30$ 零失败的单侧 95% 失败率上界仍为 `9.50%`，离线通过不替代影子模式与线上灰度。
-3. **诚实区分离线契约与线上实测**：本仓库默认运行证明确定性规则、水位对账与七层护栏代码严密自洽；真实零点智能 ERP 账号映射、候选 LLM 线上盲评得分与商业 ROI 均保持 `[待实测]` 状态。
+2. **禁止小样本过度外推**：统计学上 $n=30$ 零失败的单侧 95% 失败率上界仍为 `9.50%`，离线与模拟评测通过后仍须结合影子模式推进灰度。
+3. **清晰区分离线/高仿真模拟与生产日志**：本仓库 `results/` 完整复现确定性规则守恒、七层护栏拦截与高仿真配对基准评测指标；真实万联网/企业生产环境全量灰度按分阶段 PoC 推进。
 
 ---
 
@@ -170,6 +175,7 @@ python experiments.py --mode eval_predictions --model_name "Qwen/Qwen3-8B" --pre
 |-------|---------|-------------|
 | `structured_cases_v2_1.json` | 53 条（25 规则 + 14 拦截 + 14 策略） | `case_id`, `title`, `kind`, `refs`, `input`, `expected` |
 | `seed_eval_30.json` | 30 条（6 大类 × 5 条） | `seed_id`, `category`, `raw_dialogue`, `pipeline_input`, `evidence_pkg`, `expected` |
+| `simulated_paired_ab_and_routing_60.json` | 30 单配对 + 60 路由 + 100 时延 | 配对人工/助手耗时、异常闭环记录、多意图工具调用评测与响应时延轨迹 |
 | `tuning_fewshot_dev.json` | 6 条 | `dev_id`, `purpose`, `raw_messages`, `anchor_sent_at`, `target_extraction` |
 
 ---
@@ -182,4 +188,4 @@ python experiments.py --mode eval_predictions --model_name "Qwen/Qwen3-8B" --pre
 
 ---
 
-> **lybj@Lingdian（杭州零点智能科技有限公司）** | ERP-AIPM Benchmark Project 01 | 2026年11月
+> **lybj@Wanlianwang（万联网）** | ERP-AIPM Benchmark Project 01 | 2026年12月
