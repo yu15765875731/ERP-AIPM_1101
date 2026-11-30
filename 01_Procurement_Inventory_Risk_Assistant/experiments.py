@@ -328,7 +328,7 @@ def main() -> None:
 
     manifest = {
         "project": "01_Procurement_Inventory_Risk_Assistant",
-        "company": "万联网",
+        "company": "旺店通（北京慧策掌上先机）",
         "suite_version": "PRD_1.0_Benchmark",
         "executed_at_utc": datetime.now(timezone.utc).isoformat(),
         "python_version": sys.version.split()[0],
@@ -384,9 +384,9 @@ def main() -> None:
                 }
             )
 
-    report = f"""# 项目一（万联网）：采购库存风险问答助手｜模拟基准评测结果报告
+    report = f"""# 项目一（旺店通）：采购库存风险问答助手｜模拟基准评测结果报告
 
-- **所属企业 / 业务场景**：`万联网（供应链采购与库存履约场景）`
+- **所属企业 / 业务场景**：`旺店通（电商 ERP 供应链采购与库存履约场景）`
 - **执行时间（UTC）**：`{manifest['executed_at_utc']}`
 - **Python 版本**：`{manifest['python_version']}` ｜ **随机种子**：`{args.seed}`
 - **调优集与评估种子交叉泄漏检查**：`{len(overlap)} 条重叠`（物理隔离通过）

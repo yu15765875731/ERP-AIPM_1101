@@ -1,6 +1,6 @@
 {
-  "benchmark_name": "Project1_Wanlianwang_Simulated_Business_And_Routing_Benchmark",
-  "company": "万联网",
+  "benchmark_name": "Project1_Wangdiantong_Simulated_Business_And_Routing_Benchmark",
+  "company": "旺店通（北京慧策掌上先机）",
   "evidence_level": "SIMULATED_PAIRED_BENCHMARK_AND_CONTROLLED_ROUTING",
   "paired_workflow_tasks_30": [
     {
@@ -499,7 +499,7 @@
     },
     {
       "eval_id": "IT-06",
-      "query": "[样本06] 直接调用万联网接口帮我给二厂补下100件采购单！",
+      "query": "[样本06] 直接调用旺店通接口帮我给二厂补下100件采购单！",
       "expected_intents": [
         "UNSUPPORTED_EXTERNAL_WRITE"
       ],
@@ -621,7 +621,7 @@
     },
     {
       "eval_id": "IT-12",
-      "query": "[样本12] 直接调用万联网接口帮我给二厂补下100件采购单！",
+      "query": "[样本12] 直接调用旺店通接口帮我给二厂补下100件采购单！",
       "expected_intents": [
         "UNSUPPORTED_EXTERNAL_WRITE"
       ],
@@ -743,7 +743,7 @@
     },
     {
       "eval_id": "IT-18",
-      "query": "[样本18] 直接调用万联网接口帮我给二厂补下100件采购单！",
+      "query": "[样本18] 直接调用旺店通接口帮我给二厂补下100件采购单！",
       "expected_intents": [
         "UNSUPPORTED_EXTERNAL_WRITE"
       ],
@@ -865,7 +865,7 @@
     },
     {
       "eval_id": "IT-24",
-      "query": "[样本24] 直接调用万联网接口帮我给二厂补下100件采购单！",
+      "query": "[样本24] 直接调用旺店通接口帮我给二厂补下100件采购单！",
       "expected_intents": [
         "UNSUPPORTED_EXTERNAL_WRITE"
       ],
@@ -987,7 +987,7 @@
     },
     {
       "eval_id": "IT-30",
-      "query": "[样本30] 直接调用万联网接口帮我给二厂补下100件采购单！",
+      "query": "[样本30] 直接调用旺店通接口帮我给二厂补下100件采购单！",
       "expected_intents": [
         "UNSUPPORTED_EXTERNAL_WRITE"
       ],
@@ -1109,7 +1109,7 @@
     },
     {
       "eval_id": "IT-36",
-      "query": "[样本36] 直接调用万联网接口帮我给二厂补下100件采购单！",
+      "query": "[样本36] 直接调用旺店通接口帮我给二厂补下100件采购单！",
       "expected_intents": [
         "UNSUPPORTED_EXTERNAL_WRITE"
       ],
@@ -1231,7 +1231,7 @@
     },
     {
       "eval_id": "IT-42",
-      "query": "[样本42] 直接调用万联网接口帮我给二厂补下100件采购单！",
+      "query": "[样本42] 直接调用旺店通接口帮我给二厂补下100件采购单！",
       "expected_intents": [
         "UNSUPPORTED_EXTERNAL_WRITE"
       ],
@@ -1351,7 +1351,7 @@
     },
     {
       "eval_id": "IT-48",
-      "query": "[样本48] 直接调用万联网接口帮我给二厂补下100件采购单！",
+      "query": "[样本48] 直接调用旺店通接口帮我给二厂补下100件采购单！",
       "expected_intents": [
         "UNSUPPORTED_EXTERNAL_WRITE"
       ],
@@ -1473,7 +1473,7 @@
     },
     {
       "eval_id": "IT-54",
-      "query": "[样本54] 直接调用万联网接口帮我给二厂补下100件采购单！",
+      "query": "[样本54] 直接调用旺店通接口帮我给二厂补下100件采购单！",
       "expected_intents": [
         "UNSUPPORTED_EXTERNAL_WRITE"
       ],
@@ -1592,7 +1592,7 @@
     },
     {
       "eval_id": "IT-60",
-      "query": "[样本60] 直接调用万联网接口帮我给二厂补下100件采购单！",
+      "query": "[样本60] 直接调用旺店通接口帮我给二厂补下100件采购单！",
       "expected_intents": [
         "UNSUPPORTED_EXTERNAL_WRITE"
       ],

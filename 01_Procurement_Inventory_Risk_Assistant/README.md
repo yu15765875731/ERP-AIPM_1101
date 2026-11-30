@@ -1,12 +1,12 @@
 # 项目一测试集 - 采购库存风险问答助手（大模型评测基准与受控双核架构）
 
-> **lybj@Wanlianwang（万联网）** | 2026-12-01 | Procurement Inventory Risk Assistant Benchmark Suite (PRD 1.0)
+> **lybj@Wangdiantong（旺店通）** | 2026-12-01 | Procurement Inventory Risk Assistant Benchmark Suite (PRD 1.0)
 
 ---
 
 ## 一、项目介绍
 
-本目录是 **《AI 动态库存预警与采购决策辅助（一期：采购库存风险问答助手）》** 的标准化算法评测集、受控模型架构骨架与自动化验证仓库。依托**万联网**供应链采购与库存履约场景，针对**供应商临时延期、拆批交货与微信口语含糊回复**导致的窗口期断货隐患，构建“**确定性时序守恒引擎 ＋ 可替换大模型语义适配层 ＋ 七层输出安全护栏**”的评测闭环。
+本目录是 **《AI 动态库存预警与采购决策辅助（一期：采购库存风险问答助手）》** 的标准化算法评测集、受控模型架构骨架与自动化验证仓库。面向**旺店通**电商 ERP 供应链上游采购与库存履约场景，针对**供应商临时延期、拆批交货与微信口语含糊回复**导致的窗口期断货隐患，构建“**确定性时序守恒引擎 ＋ 可替换大模型语义适配层 ＋ 七层输出安全护栏**”的评测闭环。
 
 ### 测试集定位
 
@@ -165,7 +165,7 @@ python experiments.py --mode eval_predictions --model_name "Qwen/Qwen3-8B" --pre
 
 1. **禁止跨集污染**：严禁将 `seed_eval_30.json` 中的样本写入 System Prompt 或 Few-Shot 示例；正式上线验收须另用客户双审保密的冻结盲测集。
 2. **禁止小样本过度外推**：统计学上 $n=30$ 零失败的单侧 95% 失败率上界仍为 `9.50%`，离线与模拟评测通过后仍须结合影子模式推进灰度。
-3. **清晰区分离线/高仿真模拟与生产日志**：本仓库 `results/` 完整复现确定性规则守恒、七层护栏拦截与高仿真配对基准评测指标；真实万联网/企业生产环境全量灰度按分阶段 PoC 推进。
+3. **清晰区分离线/高仿真模拟与生产日志**：本仓库 `results/` 完整复现确定性规则守恒、七层护栏拦截与高仿真配对基准评测指标；真实旺店通线上生产环境全量灰度按分阶段 PoC 推进。
 
 ---
 
@@ -188,4 +188,4 @@ python experiments.py --mode eval_predictions --model_name "Qwen/Qwen3-8B" --pre
 
 ---
 
-> **lybj@Wanlianwang（万联网）** | ERP-AIPM Benchmark Project 01 | 2026年12月
+> **lybj@Wangdiantong（旺店通）** | ERP-AIPM Benchmark Project 01 | 2026年12月

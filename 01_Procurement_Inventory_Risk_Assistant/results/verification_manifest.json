@@ -1,8 +1,8 @@
 {
   "project": "01_Procurement_Inventory_Risk_Assistant",
-  "company": "万联网",
+  "company": "旺店通（北京慧策掌上先机）",
   "suite_version": "PRD_1.0_Benchmark",
-  "executed_at_utc": "2026-11-30T17:05:10.268165+00:00",
+  "executed_at_utc": "2026-11-30T17:39:49.875949+00:00",
   "python_version": "3.11.7",
   "platform": "Windows-10-10.0.26300-SP0",
   "adapter": {
@@ -85,8 +85,8 @@
   "file_sha256": {
     "deterministic_engine.py": "7f3a3e8414c1b86c0435aaa236317f3128857aeecee9f5ecfedf0dc33f84ff88",
     "structured_cases_v2_1.json": "a5e6ae1866a5427137f864aa6d84fcb6070965655cd3d40fc7defbc7a6070663",
-    "seed_eval_30.json": "a56ea1a64547418202d1ddd92a569c421f118d0af03ba6ce1c4712d3f8a62f2c",
+    "seed_eval_30.json": "45a87e0151b02154931b74abb6b0bbe4ab43752763e58aee73a3735f1a7b4682",
     "tuning_fewshot_dev.json": "8c4e8d86f80c9073995cebee84ec3d901d851184d4f901f93ef598f9ec82c59c",
-    "simulated_paired_ab_and_routing_60.json": "6dec087f5121f9db066276cddba3d1ba107cf7f4c4950793955d75dd806e45dd"
+    "simulated_paired_ab_and_routing_60.json": "57155c2fb2966c0aa11c155830d0d345dc12d8d721fdfc526d0ea1970208463d"
   }
 }

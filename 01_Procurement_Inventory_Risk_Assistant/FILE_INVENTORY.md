@@ -20,7 +20,7 @@
 | `results/seed_30_pipeline_results.json` | 结果 | 30 条种子端到端管线评测详细输出 |
 | `results/seed_30_summary.csv` | 结果 | 30 条种子评测结果 CSV 汇总表 |
 | `results/simulated_ab_and_routing_results.json` | 结果 | 配对耗时降幅、排查效率、跟进闭环率、意图工具准确率与平均时延汇总 |
-| `results/benchmark_evaluation_report.md` | 结果 | 自动生成的 Markdown 模拟基准实测报告（万联网） |
+| `results/benchmark_evaluation_report.md` | 结果 | 自动生成的 Markdown 模拟基准实测报告（旺店通） |
 | `scripts/export_blind_inputs.py` | 脚本 | 盲测无标签 JSONL 独立导出工具 |
 | `docs/项目一PRD_1.0.md` | 文档 | 项目一完整产品需求、架构契约与评测闭环主文档 |
 | `frontend/index.html` | 前端 | 全景三栏产品与技术白板交互式预览页 |
