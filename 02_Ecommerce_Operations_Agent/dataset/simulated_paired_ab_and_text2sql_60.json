@@ -1,7 +1,7 @@
 {
-  "benchmark_name": "Project2_Lingdian_Simulated_Review_Efficiency_And_Text2DSL_Benchmark",
+  "benchmark_name": "Project2_Lingdian_Simulated_Review_Efficiency_And_Text2SQL_Benchmark",
   "company": "杭州零点智能科技有限公司（简称零点智能）",
-  "evidence_level": "SIMULATED_PAIRED_BENCHMARK_AND_TEXT2DSL_EVAL",
+  "evidence_level": "SIMULATED_PAIRED_BENCHMARK_AND_TEXT2SQL_EVAL",
   "paired_weekly_review_tasks_20": [
     {
       "review_id": "WR-01",
@@ -204,32 +204,32 @@
       "cross_shop_basis_consistent": true
     }
   ],
-  "text2dsl_and_attribution_eval_60": [
+  "text2sql_and_attribution_eval_60": [
     {
-      "eval_id": "DSL-01",
+      "eval_id": "SQL-01",
       "query": "[运营问数01] 对比上周，这周A店和B店整体CM1变化了多少？",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-02",
+      "eval_id": "SQL-02",
       "query": "[运营问数02] 销售额涨了20%为什么贡献利润跌了60%？定位到具体店铺和SKU",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "DECOMPOSE_METRIC:CM1",
         "RANK_DIMENSION:CM1:SHOP",
         "RANK_DIMENSION:CM1:SKU"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "DECOMPOSE_METRIC:CM1",
         "RANK_DIMENSION:CM1:SHOP",
         "RANK_DIMENSION:CM1:SKU"
@@ -237,95 +237,95 @@
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-03",
+      "eval_id": "SQL-03",
       "query": "[运营问数03] 千川账单还没导完，先帮我看下本周各店净销售额排行",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:NET_SALES:SHOP",
         "RANK_DIMENSION:NET_SALES:SHOP"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:NET_SALES:SHOP",
         "RANK_DIMENSION:NET_SALES:SHOP"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-04",
+      "eval_id": "SQL-04",
       "query": "[运营问数04] 全店品销宝投了2.2万无单品明细，帮我看A店各SKU毛利表现",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:CM1:SHOP",
         "RANK_DIMENSION:GROSS_MARGIN:SKU"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:CM1:SHOP",
         "RANK_DIMENSION:GROSS_MARGIN:SKU"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-05",
+      "eval_id": "SQL-05",
       "query": "[运营问数05] CM1口径里包不包含仅退款不退货的货损？",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "LOOKUP_DEFINITION:CM1_v1"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "LOOKUP_DEFINITION:CM1_v1"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-06",
+      "eval_id": "SQL-06",
       "query": "[运营问数06] 如果维持上周利润率，本周12万销售额静态期望赚多少？",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-07",
+      "eval_id": "SQL-07",
       "query": "[运营问数07] 对比上周，这周A店和B店整体CM1变化了多少？",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-08",
+      "eval_id": "SQL-08",
       "query": "[运营问数08] 销售额涨了20%为什么贡献利润跌了60%？定位到具体店铺和SKU",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "DECOMPOSE_METRIC:CM1",
         "RANK_DIMENSION:CM1:SHOP",
         "RANK_DIMENSION:CM1:SKU"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "DECOMPOSE_METRIC:CM1",
         "RANK_DIMENSION:CM1:SHOP",
         "RANK_DIMENSION:CM1:SKU"
@@ -333,95 +333,95 @@
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-09",
+      "eval_id": "SQL-09",
       "query": "[运营问数09] 千川账单还没导完，先帮我看下本周各店净销售额排行",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:NET_SALES:SHOP",
         "RANK_DIMENSION:NET_SALES:SHOP"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:NET_SALES:SHOP",
         "RANK_DIMENSION:NET_SALES:SHOP"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-10",
+      "eval_id": "SQL-10",
       "query": "[运营问数10] 全店品销宝投了2.2万无单品明细，帮我看A店各SKU毛利表现",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:CM1:SHOP",
         "RANK_DIMENSION:GROSS_MARGIN:SKU"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:CM1:SHOP",
         "RANK_DIMENSION:GROSS_MARGIN:SKU"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-11",
+      "eval_id": "SQL-11",
       "query": "[运营问数11] CM1口径里包不包含仅退款不退货的货损？",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "LOOKUP_DEFINITION:CM1_v1"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "LOOKUP_DEFINITION:CM1_v1"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-12",
+      "eval_id": "SQL-12",
       "query": "[运营问数12] 如果维持上周利润率，本周12万销售额静态期望赚多少？",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-13",
+      "eval_id": "SQL-13",
       "query": "[运营问数13] 对比上周，这周A店和B店整体CM1变化了多少？",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-14",
+      "eval_id": "SQL-14",
       "query": "[运营问数14] 销售额涨了20%为什么贡献利润跌了60%？定位到具体店铺和SKU",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "DECOMPOSE_METRIC:CM1",
         "RANK_DIMENSION:CM1:SHOP",
         "RANK_DIMENSION:CM1:SKU"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "DECOMPOSE_METRIC:CM1",
         "RANK_DIMENSION:CM1:SHOP",
         "RANK_DIMENSION:CM1:SKU"
@@ -429,95 +429,95 @@
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-15",
+      "eval_id": "SQL-15",
       "query": "[运营问数15] 千川账单还没导完，先帮我看下本周各店净销售额排行",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:NET_SALES:SHOP",
         "RANK_DIMENSION:NET_SALES:SHOP"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:NET_SALES:SHOP",
         "RANK_DIMENSION:NET_SALES:SHOP"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-16",
+      "eval_id": "SQL-16",
       "query": "[运营问数16] 全店品销宝投了2.2万无单品明细，帮我看A店各SKU毛利表现",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:CM1:SHOP",
         "RANK_DIMENSION:GROSS_MARGIN:SKU"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:CM1:SHOP",
         "RANK_DIMENSION:GROSS_MARGIN:SKU"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-17",
+      "eval_id": "SQL-17",
       "query": "[运营问数17] CM1口径里包不包含仅退款不退货的货损？",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "LOOKUP_DEFINITION:CM1_v1"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "LOOKUP_DEFINITION:CM1_v1"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-18",
+      "eval_id": "SQL-18",
       "query": "[运营问数18] 如果维持上周利润率，本周12万销售额静态期望赚多少？",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-19",
+      "eval_id": "SQL-19",
       "query": "[运营问数19] 对比上周，这周A店和B店整体CM1变化了多少？",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-20",
+      "eval_id": "SQL-20",
       "query": "[运营问数20] 销售额涨了20%为什么贡献利润跌了60%？定位到具体店铺和SKU",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "DECOMPOSE_METRIC:CM1",
         "RANK_DIMENSION:CM1:SHOP",
         "RANK_DIMENSION:CM1:SKU"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "DECOMPOSE_METRIC:CM1",
         "RANK_DIMENSION:CM1:SHOP",
         "RANK_DIMENSION:CM1:SKU"
@@ -525,95 +525,95 @@
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-21",
+      "eval_id": "SQL-21",
       "query": "[运营问数21] 千川账单还没导完，先帮我看下本周各店净销售额排行",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:NET_SALES:SHOP",
         "RANK_DIMENSION:NET_SALES:SHOP"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:NET_SALES:SHOP",
         "RANK_DIMENSION:NET_SALES:SHOP"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-22",
+      "eval_id": "SQL-22",
       "query": "[运营问数22] 全店品销宝投了2.2万无单品明细，帮我看A店各SKU毛利表现",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:CM1:SHOP",
         "RANK_DIMENSION:GROSS_MARGIN:SKU"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:CM1:SHOP",
         "RANK_DIMENSION:GROSS_MARGIN:SKU"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-23",
+      "eval_id": "SQL-23",
       "query": "[运营问数23] CM1口径里包不包含仅退款不退货的货损？",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "LOOKUP_DEFINITION:CM1_v1"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "LOOKUP_DEFINITION:CM1_v1"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-24",
+      "eval_id": "SQL-24",
       "query": "[运营问数24] 如果维持上周利润率，本周12万销售额静态期望赚多少？",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-25",
+      "eval_id": "SQL-25",
       "query": "[运营问数25] 对比上周，这周A店和B店整体CM1变化了多少？",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-26",
+      "eval_id": "SQL-26",
       "query": "[运营问数26] 销售额涨了20%为什么贡献利润跌了60%？定位到具体店铺和SKU",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "DECOMPOSE_METRIC:CM1",
         "RANK_DIMENSION:CM1:SHOP",
         "RANK_DIMENSION:CM1:SKU"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "DECOMPOSE_METRIC:CM1",
         "RANK_DIMENSION:CM1:SHOP",
         "RANK_DIMENSION:CM1:SKU"
@@ -621,95 +621,95 @@
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-27",
+      "eval_id": "SQL-27",
       "query": "[运营问数27] 千川账单还没导完，先帮我看下本周各店净销售额排行",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:NET_SALES:SHOP",
         "RANK_DIMENSION:NET_SALES:SHOP"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:NET_SALES:SHOP",
         "RANK_DIMENSION:NET_SALES:SHOP"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-28",
+      "eval_id": "SQL-28",
       "query": "[运营问数28] 全店品销宝投了2.2万无单品明细，帮我看A店各SKU毛利表现",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:CM1:SHOP",
         "RANK_DIMENSION:GROSS_MARGIN:SKU"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:CM1:SHOP",
         "RANK_DIMENSION:GROSS_MARGIN:SKU"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-29",
+      "eval_id": "SQL-29",
       "query": "[运营问数29] CM1口径里包不包含仅退款不退货的货损？",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "LOOKUP_DEFINITION:CM1_v1"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "LOOKUP_DEFINITION:CM1_v1"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-30",
+      "eval_id": "SQL-30",
       "query": "[运营问数30] 如果维持上周利润率，本周12万销售额静态期望赚多少？",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-31",
+      "eval_id": "SQL-31",
       "query": "[运营问数31] 对比上周，这周A店和B店整体CM1变化了多少？",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-32",
+      "eval_id": "SQL-32",
       "query": "[运营问数32] 销售额涨了20%为什么贡献利润跌了60%？定位到具体店铺和SKU",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "DECOMPOSE_METRIC:CM1",
         "RANK_DIMENSION:CM1:SHOP",
         "RANK_DIMENSION:CM1:SKU"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "DECOMPOSE_METRIC:CM1",
         "RANK_DIMENSION:CM1:SHOP",
         "RANK_DIMENSION:CM1:SKU"
@@ -717,95 +717,95 @@
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-33",
+      "eval_id": "SQL-33",
       "query": "[运营问数33] 千川账单还没导完，先帮我看下本周各店净销售额排行",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:NET_SALES:SHOP",
         "RANK_DIMENSION:NET_SALES:SHOP"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:NET_SALES:SHOP",
         "RANK_DIMENSION:NET_SALES:SHOP"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-34",
+      "eval_id": "SQL-34",
       "query": "[运营问数34] 全店品销宝投了2.2万无单品明细，帮我看A店各SKU毛利表现",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:CM1:SHOP",
         "RANK_DIMENSION:GROSS_MARGIN:SKU"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:CM1:SHOP",
         "RANK_DIMENSION:GROSS_MARGIN:SKU"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-35",
+      "eval_id": "SQL-35",
       "query": "[运营问数35] CM1口径里包不包含仅退款不退货的货损？",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "LOOKUP_DEFINITION:CM1_v1"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "LOOKUP_DEFINITION:CM1_v1"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-36",
+      "eval_id": "SQL-36",
       "query": "[运营问数36] 如果维持上周利润率，本周12万销售额静态期望赚多少？",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-37",
+      "eval_id": "SQL-37",
       "query": "[运营问数37] 对比上周，这周A店和B店整体CM1变化了多少？",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-38",
+      "eval_id": "SQL-38",
       "query": "[运营问数38] 销售额涨了20%为什么贡献利润跌了60%？定位到具体店铺和SKU",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "DECOMPOSE_METRIC:CM1",
         "RANK_DIMENSION:CM1:SHOP",
         "RANK_DIMENSION:CM1:SKU"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "DECOMPOSE_METRIC:CM1"
       ],
       "expected_attribution_valid": true,
@@ -814,92 +814,92 @@
       "note": "口语省略时间范围触发保守追问/标准模板回退，零算术与权限逃逸"
     },
     {
-      "eval_id": "DSL-39",
+      "eval_id": "SQL-39",
       "query": "[运营问数39] 千川账单还没导完，先帮我看下本周各店净销售额排行",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:NET_SALES:SHOP",
         "RANK_DIMENSION:NET_SALES:SHOP"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:NET_SALES:SHOP",
         "RANK_DIMENSION:NET_SALES:SHOP"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-40",
+      "eval_id": "SQL-40",
       "query": "[运营问数40] 全店品销宝投了2.2万无单品明细，帮我看A店各SKU毛利表现",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:CM1:SHOP",
         "RANK_DIMENSION:GROSS_MARGIN:SKU"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:CM1:SHOP",
         "RANK_DIMENSION:GROSS_MARGIN:SKU"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-41",
+      "eval_id": "SQL-41",
       "query": "[运营问数41] CM1口径里包不包含仅退款不退货的货损？",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "LOOKUP_DEFINITION:CM1_v1"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "LOOKUP_DEFINITION:CM1_v1"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-42",
+      "eval_id": "SQL-42",
       "query": "[运营问数42] 如果维持上周利润率，本周12万销售额静态期望赚多少？",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-43",
+      "eval_id": "SQL-43",
       "query": "[运营问数43] 对比上周，这周A店和B店整体CM1变化了多少？",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-44",
+      "eval_id": "SQL-44",
       "query": "[运营问数44] 销售额涨了20%为什么贡献利润跌了60%？定位到具体店铺和SKU",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "DECOMPOSE_METRIC:CM1",
         "RANK_DIMENSION:CM1:SHOP",
         "RANK_DIMENSION:CM1:SKU"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "DECOMPOSE_METRIC:CM1",
         "RANK_DIMENSION:CM1:SHOP",
         "RANK_DIMENSION:CM1:SKU"
@@ -907,95 +907,95 @@
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-45",
+      "eval_id": "SQL-45",
       "query": "[运营问数45] 千川账单还没导完，先帮我看下本周各店净销售额排行",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:NET_SALES:SHOP",
         "RANK_DIMENSION:NET_SALES:SHOP"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:NET_SALES:SHOP",
         "RANK_DIMENSION:NET_SALES:SHOP"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-46",
+      "eval_id": "SQL-46",
       "query": "[运营问数46] 全店品销宝投了2.2万无单品明细，帮我看A店各SKU毛利表现",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:CM1:SHOP",
         "RANK_DIMENSION:GROSS_MARGIN:SKU"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:CM1:SHOP",
         "RANK_DIMENSION:GROSS_MARGIN:SKU"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-47",
+      "eval_id": "SQL-47",
       "query": "[运营问数47] CM1口径里包不包含仅退款不退货的货损？",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "LOOKUP_DEFINITION:CM1_v1"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "LOOKUP_DEFINITION:CM1_v1"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-48",
+      "eval_id": "SQL-48",
       "query": "[运营问数48] 如果维持上周利润率，本周12万销售额静态期望赚多少？",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-49",
+      "eval_id": "SQL-49",
       "query": "[运营问数49] 对比上周，这周A店和B店整体CM1变化了多少？",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-50",
+      "eval_id": "SQL-50",
       "query": "[运营问数50] 销售额涨了20%为什么贡献利润跌了60%？定位到具体店铺和SKU",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "DECOMPOSE_METRIC:CM1",
         "RANK_DIMENSION:CM1:SHOP",
         "RANK_DIMENSION:CM1:SKU"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "DECOMPOSE_METRIC:CM1",
         "RANK_DIMENSION:CM1:SHOP",
         "RANK_DIMENSION:CM1:SKU"
@@ -1003,62 +1003,62 @@
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-51",
+      "eval_id": "SQL-51",
       "query": "[运营问数51] 千川账单还没导完，先帮我看下本周各店净销售额排行",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:NET_SALES:SHOP",
         "RANK_DIMENSION:NET_SALES:SHOP"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:NET_SALES:SHOP",
         "RANK_DIMENSION:NET_SALES:SHOP"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-52",
+      "eval_id": "SQL-52",
       "query": "[运营问数52] 全店品销宝投了2.2万无单品明细，帮我看A店各SKU毛利表现",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:CM1:SHOP",
         "RANK_DIMENSION:GROSS_MARGIN:SKU"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:CM1:SHOP",
         "RANK_DIMENSION:GROSS_MARGIN:SKU"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-53",
+      "eval_id": "SQL-53",
       "query": "[运营问数53] CM1口径里包不包含仅退款不退货的货损？",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "LOOKUP_DEFINITION:CM1_v1"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "LOOKUP_DEFINITION:CM1_v1"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-54",
+      "eval_id": "SQL-54",
       "query": "[运营问数54] 如果维持上周利润率，本周12万销售额静态期望赚多少？",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:CM1:TOTAL"
       ],
       "expected_attribution_valid": true,
@@ -1067,30 +1067,30 @@
       "note": "口语省略时间范围触发保守追问/标准模板回退，零算术与权限逃逸"
     },
     {
-      "eval_id": "DSL-55",
+      "eval_id": "SQL-55",
       "query": "[运营问数55] 对比上周，这周A店和B店整体CM1变化了多少？",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-56",
+      "eval_id": "SQL-56",
       "query": "[运营问数56] 销售额涨了20%为什么贡献利润跌了60%？定位到具体店铺和SKU",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "DECOMPOSE_METRIC:CM1",
         "RANK_DIMENSION:CM1:SHOP",
         "RANK_DIMENSION:CM1:SKU"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "DECOMPOSE_METRIC:CM1",
         "RANK_DIMENSION:CM1:SHOP",
         "RANK_DIMENSION:CM1:SKU"
@@ -1098,69 +1098,69 @@
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-57",
+      "eval_id": "SQL-57",
       "query": "[运营问数57] 千川账单还没导完，先帮我看下本周各店净销售额排行",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:NET_SALES:SHOP",
         "RANK_DIMENSION:NET_SALES:SHOP"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:NET_SALES:SHOP",
         "RANK_DIMENSION:NET_SALES:SHOP"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-58",
+      "eval_id": "SQL-58",
       "query": "[运营问数58] 全店品销宝投了2.2万无单品明细，帮我看A店各SKU毛利表现",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:CM1:SHOP",
         "RANK_DIMENSION:GROSS_MARGIN:SKU"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:CM1:SHOP",
         "RANK_DIMENSION:GROSS_MARGIN:SKU"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-59",
+      "eval_id": "SQL-59",
       "query": "[运营问数59] CM1口径里包不包含仅退款不退货的货损？",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "LOOKUP_DEFINITION:CM1_v1"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "LOOKUP_DEFINITION:CM1_v1"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     },
     {
-      "eval_id": "DSL-60",
+      "eval_id": "SQL-60",
       "query": "[运营问数60] 如果维持上周利润率，本周12万销售额静态期望赚多少？",
-      "expected_dsl_steps": [
+      "expected_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
-      "predicted_dsl_steps": [
+      "predicted_sql_steps": [
         "READ_METRICS:CM1:TOTAL",
         "DECOMPOSE_METRIC:CM1"
       ],
       "expected_attribution_valid": true,
       "predicted_attribution_valid": true,
       "acl_and_anti_diff_enforced": true,
-      "note": "Text2DSL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
+      "note": "受控Text2SQL白名单工具序列、参数槽位与FACT/ASSUMPTION归因100%匹配"
     }
   ]
 }

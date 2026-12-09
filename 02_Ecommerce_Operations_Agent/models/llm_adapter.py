@@ -2,7 +2,7 @@
 
 Follows industry best practices validated in competitor research (e.g., FineChatBI & Guandata):
 1. Route B Zero-LLM Fixed Review Dashboard & Template Baseline
-2. Lightweight General Model (e.g., Qwen3-8B) for fast T-PLAN Text-to-Tool-DSL mapping
+2. Lightweight General Model (e.g., Qwen3-8B) for fast T-PLAN controlled semantic-view Text2SQL mapping
 3. Reasoning / Large Model (e.g., Qwen3-32B / DeepSeek-V3.2) for grounded T-EXPLAIN synthesis
 4. Private Deployment Constraint: Enforce vLLM (>=16k context); disallow Ollama due to System Prompt drop risks
 """
@@ -21,7 +21,7 @@ OPS_CANDIDATE_MODELS: dict[str, dict[str, Any]] = {
     },
     "Qwen/Qwen3-8B": {
         "tier": "Fast_Planner_Candidate",
-        "role": "T-PLAN controlled tool-DSL routing & scope clarification",
+        "role": "T-PLAN controlled semantic-view Text2SQL routing & scope clarification",
         "min_context_tokens": 16384,
         "private_runtime": "vLLM OpenAI-compatible server (Ollama prohibited)",
     },

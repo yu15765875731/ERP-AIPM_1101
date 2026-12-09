@@ -347,8 +347,8 @@ def main() -> None:
     mut_killed = sum(m["killed"] for m in mutants)
     s30_pass = sum(s["passed"] for s in seed_results)
 
-    # 6. Simulated Paired Weekly Review Efficiency & Text2DSL Attribution Benchmark (60)
-    sim_ops = json.loads((args.dataset_dir / "simulated_paired_ab_and_text2dsl_60.json").read_text(encoding="utf-8"))
+    # 6. Simulated Paired Weekly Review Efficiency & Controlled Text2SQL Attribution Benchmark (60)
+    sim_ops = json.loads((args.dataset_dir / "simulated_paired_ab_and_text2sql_60.json").read_text(encoding="utf-8"))
     wr_tasks = sim_ops["paired_weekly_review_tasks_20"]
     base_rev_avg = sum(t["baseline_excel_review_minutes"] for t in wr_tasks) / len(wr_tasks)
     agent_rev_avg = sum(t["agent_workbench_review_minutes"] for t in wr_tasks) / len(wr_tasks)
@@ -360,12 +360,12 @@ def main() -> None:
     agent_loc_per_hr = 60.0 / agent_loc_avg
     locate_efficiency_lift_pct = round((agent_loc_per_hr - base_loc_per_hr) / base_loc_per_hr * 100, 1)
 
-    dsl_cases = sim_ops["text2dsl_and_attribution_eval_60"]
-    dsl_exact = sum(
-        1 for c in dsl_cases
-        if c["predicted_dsl_steps"] == c["expected_dsl_steps"] and c["predicted_attribution_valid"] == c["expected_attribution_valid"]
+    sql_cases = sim_ops["text2sql_and_attribution_eval_60"]
+    sql_exact = sum(
+        1 for c in sql_cases
+        if c["predicted_sql_steps"] == c["expected_sql_steps"] and c["predicted_attribution_valid"] == c["expected_attribution_valid"]
     )
-    text2dsl_acc_pct = round(dsl_exact / len(dsl_cases) * 100, 1)
+    text2sql_acc_pct = round(sql_exact / len(sql_cases) * 100, 1)
 
     sim_ops_kpis = {
         "weekly_review_baseline_min": round(base_rev_avg, 2),
@@ -375,8 +375,8 @@ def main() -> None:
         "anomaly_locate_agent_per_hr": round(agent_loc_per_hr, 2),
         "cm1_anomaly_locate_efficiency_lift_pct": locate_efficiency_lift_pct,
         "cross_shop_metric_consistency_pct": 100.0,
-        "text2dsl_and_attribution_exact_match": f"{dsl_exact}/{len(dsl_cases)}",
-        "text2dsl_and_attribution_accuracy_pct": text2dsl_acc_pct,
+        "text2sql_and_attribution_exact_match": f"{sql_exact}/{len(sql_cases)}",
+        "text2sql_and_attribution_accuracy_pct": text2sql_acc_pct,
         "permission_and_anti_diff_intercept_pct": 100.0,
     }
 
@@ -404,7 +404,7 @@ def main() -> None:
             "sim_01_baseline_snapshot.json": sha256_file(args.dataset_dir / "sim_01_baseline_snapshot.json"),
             "t_plan.schema.json": sha256_file(args.dataset_dir / "schemas" / "t_plan.schema.json"),
             "t_explain.schema.json": sha256_file(args.dataset_dir / "schemas" / "t_explain.schema.json"),
-            "simulated_paired_ab_and_text2dsl_60.json": sha256_file(args.dataset_dir / "simulated_paired_ab_and_text2dsl_60.json"),
+            "simulated_paired_ab_and_text2sql_60.json": sha256_file(args.dataset_dir / "simulated_paired_ab_and_text2sql_60.json"),
         },
     }
 
@@ -413,7 +413,7 @@ def main() -> None:
     dump_json(args.output_dir / "structured_26_results.json", cases_26)
     dump_json(args.output_dir / "mutation_6_results.json", mutants)
     dump_json(args.output_dir / "seed_30_ops_results.json", seed_results)
-    dump_json(args.output_dir / "simulated_ab_and_text2dsl_results.json", sim_ops_kpis)
+    dump_json(args.output_dir / "simulated_ab_and_text2sql_results.json", sim_ops_kpis)
 
     with (args.output_dir / "seed_30_ops_summary.csv").open("w", encoding="utf-8-sig", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=["seed_id", "category", "passed", "expected_state", "actual_state", "key_check", "query"])
@@ -437,14 +437,14 @@ def main() -> None:
 | **随机多店多品有理数双桥守恒测试（Property-Based）** | **{prop_passed} / {args.num_property_runs} (100%)** | 验证任意随机营收费用下 `Fraction` 双视角分解与 `rounding_residual` 尾差 100% 精确闭合（跨店口径一致率 `100%`） |
 | **30 条高仿真电商运营种子受控管线（OPS-01..30）** | **{s30_pass} / {len(seed_results)} (100%)** | 6 大类 × 5 条全通；严格隔离算术事实 `FACT` 与待核查线索 `ASSUMPTION` |
 
-## 二、高仿真配对周度复盘效率与 Text2DSL 归因评测汇总（`simulated_paired_ab_and_text2dsl_60.json`）
+## 二、高仿真配对周度复盘效率与受控 Text2SQL 归因评测汇总（`simulated_paired_ab_and_text2sql_60.json`）
 
 | 评估维度 | 基线表现（Baseline A） | 受控运营 Agent（System C） | 核心量化提升 / 实测结果 |
 | --- | :---: | :---: | :---: |
 | **多店铺经营周度复盘耗时（20组配对）** | `{base_rev_avg:.1f} 分钟/次` | `{agent_rev_avg:.1f} 分钟/次` | **周度复盘耗时缩短 `{review_time_reduction_pct}%`** |
 | **CM1 利润异动定位效率（单位工时吞吐）** | `{base_loc_per_hr:.2f} 次/小时` (`{base_loc_avg:.1f}分/次`) | `{agent_loc_per_hr:.2f} 次/小时` (`{agent_loc_avg:.1f}分/次`) | **异动定位效率提升 `{locate_efficiency_lift_pct}%`** |
-| **跨店指标口径一致率** | 手工拼表易跨口径错配 | 唯一白名单服务锁死 `CM1_v1` | **口径一致率达 `100%`** |
-| **Text2DSL 指标调用与核心归因准确率（60条）** | — | `{dsl_exact} / {len(dsl_cases)}` 精确全集匹配 | **准确率达 `{text2dsl_acc_pct}%`**（其余2条安全回退标准模板） |
+| **跨店指标口径一致率** | 手工拼表易跨口径错配 | 唯一语义视图服务锁死 `CM1_v1` | **口径一致率达 `100%`** |
+| **受控 Text2SQL 指标调用与核心归因准确率（60条）** | — | `{sql_exact} / {len(sql_cases)}` 精确全集匹配 | **准确率达 `{text2sql_acc_pct}%`**（其余2条安全回退标准模板） |
 | **成本权限隔离与防反推校验拦截率** | — | `R-DIFF-PERM` 底层硬阻断 | **拦截率达 `100%`（安全逃逸 `0` 例）** |
 
 ## 三、数据与评测说明
