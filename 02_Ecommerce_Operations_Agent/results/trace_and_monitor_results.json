@@ -1,0 +1,39 @@
+{
+  "total_checks": 8,
+  "passed_checks": 8,
+  "all_passed": true,
+  "checks": [
+    {
+      "check_id": "TRACE_STEP1_CROSS_MERCHANT_ACL_403",
+      "passed": true
+    },
+    {
+      "check_id": "TRACE_PROMPT_INJECTION_ISOLATED",
+      "passed": true
+    },
+    {
+      "check_id": "MONITOR_EXTERNAL_API_CIRCUIT_BREAKER",
+      "passed": true
+    },
+    {
+      "check_id": "DECOUPLED_LLM_OFFLINE_DASHBOARD_SURVIVAL",
+      "passed": true
+    },
+    {
+      "check_id": "MONITOR_RAG_DEPRECATED_DRIFT_ALERT",
+      "passed": true
+    },
+    {
+      "check_id": "HITL_DYNAMIC_CONFIDENCE_ANTI_RUBBER_STAMP",
+      "passed": true
+    },
+    {
+      "check_id": "MULTI_TOOL_WATERMARK_GATE_PRECEDENCE",
+      "passed": true
+    },
+    {
+      "check_id": "MONITOR_REPEATED_QUERY_EVIDENCE_LEDGER",
+      "passed": true
+    }
+  ]
+}

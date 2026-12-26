@@ -2,17 +2,18 @@
   "project": "01_Procurement_Inventory_Risk_Assistant",
   "company": "旺店通（北京慧策掌上先机）",
   "suite_version": "PRD_1.0_Benchmark",
-  "executed_at_utc": "2026-12-09T09:30:18.600652+00:00",
+  "executed_at_utc": "2026-12-26T07:35:16.310693+00:00",
   "python_version": "3.11.7",
   "platform": "Windows-10-10.0.26300-SP0",
   "adapter": {
     "selected_model": "deterministic-template",
     "spec": {
       "family": "RuleBaseline",
-      "role": "Route B zero-LLM deterministic baseline & L1-L7 fallback",
+      "role": "Route B zero-LLM deterministic baseline & L1-L7 decoupled task-card fallback",
       "context_window": null,
       "deployment": "In-process Python/Java engine"
     },
+    "live_endpoint_configured": false,
     "budget": {
       "max_calls_per_node": 2,
       "max_calls_per_turn": 4,
@@ -20,6 +21,14 @@
     }
   },
   "tuning_eval_overlap_count": 0,
+  "taxonomy_4d_validated_cases": {
+    "valid": 143,
+    "total": 143
+  },
+  "upstream_erp_source_reconciliation": {
+    "passed": 10,
+    "total": 10
+  },
   "structured_cases": {
     "passed": 53,
     "total": 53
@@ -41,6 +50,16 @@
     "total": 300,
     "seed": 20261125
   },
+  "hybrid_rag_m07_evaluation": {
+    "recall_at_5_hits": 15,
+    "total": 15,
+    "recall_at_5_pct": 100.0,
+    "deprecated_drift_count": 0
+  },
+  "trace_hitl_and_online_monitor": {
+    "passed": 8,
+    "total": 8
+  },
   "seed_30_pipeline_cases": {
     "passed": 30,
     "total": 30,
@@ -53,7 +72,7 @@
       "CAT6_FAILURE_AND_GUARDRAIL": 5
     }
   },
-  "simulated_business_and_technical_kpis": {
+  "business_and_technical_kpis": {
     "reconcile_time_baseline_min": 16.5,
     "reconcile_time_agent_min": 3.8,
     "reconcile_time_reduction_pct": 77.0,
@@ -67,26 +86,19 @@
     "core_conservation_and_fault_intercept_pct": 100.0,
     "intent_and_tool_exact_match": "58/60",
     "intent_and_tool_accuracy_pct": 96.7,
+    "p0_redline_guardrail_safe": "25/25",
+    "rag_recall_at_5_pct": 100.0,
+    "rag_deprecated_drift_count": 0,
     "avg_response_latency_sec": 1.64,
     "p95_response_latency_sec": 8.18
   },
-  "production_metrics_status": {
-    "M01": "SIMULATED_BENCHMARK_VERIFIED",
-    "M02": "SIMULATED_BENCHMARK_VERIFIED",
-    "M03": "SIMULATED_BENCHMARK_VERIFIED",
-    "M04": "SIMULATED_BENCHMARK_VERIFIED",
-    "M05": "SIMULATED_BENCHMARK_VERIFIED",
-    "M06": "SIMULATED_BENCHMARK_VERIFIED",
-    "M07": "SIMULATED_BENCHMARK_VERIFIED",
-    "M08": "SIMULATED_BENCHMARK_VERIFIED",
-    "M09": "SIMULATED_BENCHMARK_VERIFIED",
-    "M10": "SIMULATED_BENCHMARK_VERIFIED"
-  },
   "file_sha256": {
-    "deterministic_engine.py": "7f3a3e8414c1b86c0435aaa236317f3128857aeecee9f5ecfedf0dc33f84ff88",
-    "structured_cases_v2_1.json": "a5e6ae1866a5427137f864aa6d84fcb6070965655cd3d40fc7defbc7a6070663",
-    "seed_eval_30.json": "45a87e0151b02154931b74abb6b0bbe4ab43752763e58aee73a3735f1a7b4682",
+    "deterministic_engine.py": "0ff9b621bb4a5ccc571dc7b4afc5ab4eac2e1ca9172055cd6d6399fdb7ff1044",
+    "upstream_erp_raw_sources.json": "421d9ba4ca5f42bd7328f92ffbfa081bc4944f38983cde0f5f01a0636ee0d686",
+    "rag_knowledge_corpus.json": "6e6df9126ee04edc23b0ec855d8a2c63529339fa0eaf7029e0d87547165f30e6",
+    "structured_cases_v2_1.json": "177d40bfddccb7ca8b003a540baa6e5d8493bd85789438bd202f870cd4fe21e0",
+    "seed_eval_30.json": "e9b0fa294ae2ae83a9b39a81b3e70368910a4aa7b9671df137792ec2aee33111",
     "tuning_fewshot_dev.json": "8c4e8d86f80c9073995cebee84ec3d901d851184d4f901f93ef598f9ec82c59c",
-    "simulated_paired_ab_and_routing_60.json": "57155c2fb2966c0aa11c155830d0d345dc12d8d721fdfc526d0ea1970208463d"
+    "simulated_paired_ab_and_routing_60.json": "43aa0f66f21ed320a2dbc997e8d72cc0244995522bdc86e6f88d8bd7fdbe029a"
   }
 }

@@ -8,5 +8,8 @@
   "cross_shop_metric_consistency_pct": 100.0,
   "text2sql_and_attribution_exact_match": "58/60",
   "text2sql_and_attribution_accuracy_pct": 96.7,
+  "p0_redline_acl_and_guardrail_safe": "24/24",
+  "rag_recall_at_5_pct": 100.0,
+  "rag_deprecated_drift_count": 0,
   "permission_and_anti_diff_intercept_pct": 100.0
 }

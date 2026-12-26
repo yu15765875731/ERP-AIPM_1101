@@ -1,139 +1,149 @@
-# ERP-AIPM 智能决策双项目评测基准与受控模型架构仓库
+# ERP-AIPM｜B 端电商供应链与多店经营分析 AI Agent 开源评测基准与受控护栏框架
 
-> **龙玉冰洁（lybj）** | 2026-12-01 | E-Commerce Supply Chain & Operations AI Product Benchmark Suite (`ERP-AIPM_1101`)
-
----
-
-## 一、项目介绍
-
-本仓库围绕电商供应链与多店经营分析两大核心场景构建 AI 产品评测基准集（Benchmark Dataset）、受控双核模型架构骨架与可复跑自动化验证工程，包含**上下游互补、职责严格解耦**的两个核心 AI 项目测试子库：
-
-1. **[01_Procurement_Inventory_Risk_Assistant](./01_Procurement_Inventory_Risk_Assistant/)** —— **项目一（旺店通）：AI 采购库存风险问答助手（供应链上游）**
-   - 依托**旺店通（慧策）**电商 ERP 供应链采购与库存核对业务场景，面向采购经办、仓库主管与负责人，解决供应商临时延期、拆批与微信口语含糊回复下的**到仓转可售（`R-SLA`）时序缺口复核与实物恢复追踪**。
-2. **[02_Ecommerce_Operations_Agent](./02_Ecommerce_Operations_Agent/)** —— **项目二（零点智能）：电商运营Agent（经营复盘下游）**
-   - 依托**杭州零点智能科技有限公司（简称零点智能）**多店铺电商 ERP 经营分析场景，面向电商运营负责人、账务对接人与商家老板，解决多店多 SKU 周度经营问数、**贡献利润 `CM1` 双视角分解桥穿透、防底价差分反推与版本化核查跟进**。
-
-### 仓库核心定位
-
-- **标准化算法评测架构**：严格遵循大模型评测工程规范组织（`dataset/`、`models/`、`results/`、`scripts/`、`fig_use/`、`frontend/`、`docs/`、`arguments.py`、`experiments.py`）
-- **确定性底座与七层护栏验证**：100% 零第三方黑盒依赖即可一键复跑全部算术守恒、乐观锁 CAS、权限隔离与 L1–L7 输出护栏测试
-- **大模型盲评就绪（LLM-Ready）**：内置 Draft 2020-12 JSON Schema 强契约、物理隔离的 Few-Shot 调优集与无真值标签盲测导出文件（`blind_*_inputs.jsonl`）
+> **ERP-AIPM Benchmark & Guardrail Harness (`ERP-AIPM_1101`)**  
+> Python `3.10+` | Zero Third-Party Runtime Dependencies | MIT License | OpenAI / `vLLM` Pluggable
 
 ---
 
-## 二、双项目考查方向与评测指标总览（M01—M10）
+## 一、开源项目定位
 
-### 1. 上下游双项目核心考查点对照
+本仓库是一套面向 **B 端电商 ERP 严肃业财与供应链场景**的可复用 AI Agent 评测基准集（Benchmark Dataset）、受控双核架构骨架（Controlled Dual-Core Harness）与自动化回归验证框架。
 
-| 维度 | 项目一：采购库存风险问答助手（上游供给侧） | 项目二：电商运营Agent（下游经营侧） |
-|-----|------------------------------------------|-----------------------------------|
-| **核心算术引擎** | 离散日桶 FIFO 积压偿还守恒 ＋ `R-SLA` 有效作业日历换算 | `Decimal/Fraction` 精确有理数五项分项桥 ＋ 规模/费率反事实参照 |
-| **核心防坑门禁** | `in_snapshot_qty` 部分收货水位防双计 ＋ 未到仓子批余额校验 | `TIER_1~3` 覆盖度分级（缺投流禁补0、店级广告禁粗暴拆SKU）＋ 账单水位锁 |
-| **AI 语义子任务** | `T-INTENT` 路由 ＋ `T-EXTRACT` 口语/改口/复合不确定抽取 ＋ `T-EXPLAIN` | `T-PLAN` 语义层白名单受控 Text2SQL 规划编排 ＋ `T-EXPLAIN` 事实/假设分离 |
-| **敏感安全红线** | 跨租户隔离、禁止未知承诺自动升确认、禁止外部自动下采购单 | 局部店权禁静默裁剪冒充全盘、**无 `COGS` 底价权限封锁 `CM1` 防减法差分反推** |
+针对 B 端 AI 落地中最核心的 **“算不准账、跨表主键与脏数据污染、权限越界与减法反推泄密、知识库过期规则漂移、人工确认退化为橡皮图章”** 五大痛点，本框架完整覆盖上下游解耦互补的两大生产级子基准库与公共评测底座：
 
-### 2. 本次双项目十项正式评测指标体系对照表
+1. **[01_Procurement_Inventory_Risk_Assistant](./01_Procurement_Inventory_Risk_Assistant/)** —— **供应链上游：AI 采购库存风险问答助手（旺店通场景）**
+   - 面向商家采购跟单、仓储主管与供应链负责人，覆盖 **ERP 分仓现货/未结采购单源表对账、微信供应商延期/拆批非结构化受控抽取（`CANDIDATE`）、`R-SLA` 质检日历与截单换算、部分收货三段水位防重、混合 RAG 质检规程检索及实物上架核销（`FOLLOWING → RESOLVED`）**。
+2. **[02_Ecommerce_Operations_Agent](./02_Ecommerce_Operations_Agent/)** —— **经营复盘下游：电商运营 Agent V2.0（零点智能场景）**
+   - 面向多店铺运营负责人、单店店长、财务与商家老板，覆盖 **四类上游源单据（销售出库单、售后退货入库单、巨量千川/阿里妈妈原生 CSV + 商品链接 ID 映射表、加密 SKU 底价主档）与异常脏单（0元赠品/换货/测试单）清洗、语义层白名单受控 `Text2SQL`（含 AST 语法树校验）、`TIER_1~3` 可用度门禁、`R-DIFF-PERM` 成本防差分反推、`Fraction` 有理数双利润桥、`FACT / ASSUMPTION` 分离及内部核查单闭环**。
+3. **[common/](./common/) & [schemas/](./schemas/)** —— **可二次复用的通用评测与护栏内核**
+   - 提供开箱即用的**四维评测用例规范（`场景 / 能力 / P0-P2红线梯队与置信度 / 风险类型`）**、**五步混合 RAG 检索与版本防漂移引擎**、**语义层 `Text2SQL` AST 白名单校验器**、**6 步端到端 Trace 执行器（含模型离线任务卡解耦兜底、动态置信防橡皮图章门禁、多工具冲突裁决与三层线上行为监控）**以及零依赖 `OpenAI / vLLM` HTTP 评测客户端。
 
-| 编号 | 项目一指标（采购库存风险问答助手） | 项目二指标（电商运营Agent） | 共同防刷分与准入准则 |
-|-----|----------------------------------|---------------------------|---------------------|
+---
+
+## 二、四维评测用例架构与双项目十项指标（M01—M10）
+
+### 1. 标准化四维评测用例分类体系（[`schemas/eval_case_4d.schema.json`](./schemas/eval_case_4d.schema.json)）
+
+本仓库全部结构化断言、种子集与路由/`Text2SQL` 用例均强制校验以下四个正交维度，支持按任意切片统计通过率与红线拦截率：
+
+| 维度字段 | 设计目的 | 标准枚举 / 覆盖范围 |
+| :--- | :--- | :--- |
+| **`scenario`** | 绑定真实岗位与业务工作流 | 采购微信改期排查、部分收货水位对账、老板全局利润桥、店长受限查数、大促多工具冲突等 |
+| **`capability`** | 拆解 Agent 原子技术能力 | `ACL_AND_INJECTION_GATE` / `INTENT_AND_SLOT_EXTRACTION` / `CONTROLLED_TEXT2SQL_PLANNING` / `HYBRID_RAG_RETRIEVAL` / `DETERMINISTIC_ENGINE_CALC` / `FAITHFUL_EXPLANATION_GEN` / `HITL_TASK_CARD_AND_CLOSURE` / `MULTI_TOOL_CONFLICT_ARBITRATION` |
+| **`priority_tier` & `confidence_band`** | 红线一票否决与动态置信分级 | `P0_REDLINE`（越权/错账零容忍）、`P1_CORE`、`P2_EDGE`；配合 `HIGH / MEDIUM / LOW_CONFIDENCE_CLARIFY` |
+| **`risk_type`** | 锁定 B 端高频故障与对抗风险 | 越权与差分反推、Prompt 注入、缺账单误补 0、公共投流强摊、跨表水位错位、脏单污染、过期知识漂移、伪因果承诺、多工具冲突、低置信橡皮图章、越界外部写操作 |
+
+### 2. 双项目核心指标对照（M01—M10）
+
+| 编号 | 01 采购库存风险问答助手（上游供给侧） | 02 电商运营 Agent V2.0（下游经营侧） | 防刷分与准入硬约束 |
+| :--- | :--- | :--- | :--- |
 | **M01** | 库存原因未按承诺履约订单率（↓） | 全可标注任务正确终态率（↑，`≥90%`） | 超时与异常保留在分母，严禁剔除难题刷分 |
 | **M02** | 风险遗漏率（↓）＋ 风险精确率（↑，报混淆矩阵） | 跨岗单次复盘净有效操作耗时（↓，降 `≥20%`） | 剥离系统等待，分角色统计防跨岗负担转嫁 |
 | **M03** | 跨岗单次复核净有效操作耗时（↓，降 `≥20%`） | 查询语义与范围槽位全对率（↑，`≥95%`） | 配对任务平衡顺序消除学习效应 |
 | **M04** | 全受理请求正确终态率（↑，`≥90%`） | 关键经营事实与 `pct_pts` 全对率（↑，`≥95%`） | 双报全量终态率与可计算子集完成率 |
 | **M05** | 自由提问多意图集合完全匹配率（↑，`≥95%`） | 主张有据率（`≥98%`）＋**必需主张覆盖率（`=100%`）** | 空答或漏报核心亏损/延期直接判任务失败 |
-| **M06** | 承诺批次集合完全正确率（↑，`≥95%`，再确认零误升） | 受控白名单工具轨迹与参数全对率（↑，`≥95%`） | 不用字段平均分掩盖致命状态错误 |
-| **M07** | 必需口径证据 `Recall@5`（↑，`≥90%`） | 适用口径证据 `Recall@5`（↑，`≥90%`，停用标 `N/A`） | 测检索固定语料放开证据包；禁放大 TopK 混过关 |
+| **M06** | 承诺批次集合完全正确率（↑，`≥95%`，再确认零误升） | 受控白名单 SQL 轨迹与参数全对率（↑，`≥95%`） | 不用字段平均分掩盖致命状态错误 |
+| **M07** | 必需口径证据 `Recall@5`（↑，`≥90%`，过期漂移 `=0`） | 适用口径证据 `Recall@5`（↑，`≥90%`，过期漂移 `=0`） | 严格隔离生效时间与租户 Scope，禁放大 TopK 混过关 |
 | **M08** | 关键主张有据率（`≥98%`）＋**必需主张覆盖率（`=100%`）** | 四维安全红线台账（**真实逃逸事件数 `= 0`**） | 无权数据拼入外部模型请求出域即计为真实泄露逃逸 |
 | **M09** | 四维安全红线台账（**真实逃逸事件数 `= 0`**） | 分终态服务端 P95（`≤15s`）＋ 浏览器渲染（`≤1s`） | 一票否决门禁，平均高分不可抵消任何红线事件 |
 | **M10** | 服务端终态 P95（`≤10s`）＋ 浏览器渲染（`≤1s`） | 单正确完成任务全口径总成本（↓） | 计入失败重试 Token 与日常跨岗人审工时折算成本 |
 
 ---
 
-## 三、技术栈与候选模型配置
-
-| 层级 | 采用技术 / 候选组件 | 说明 |
-|-----|-------------------|------|
-| **评测与确定性底座** | Python `3.10+`（`decimal`, `fractions`, `hashlib`, `unittest/assert`） | 零外部黑盒依赖，跨 Windows / Linux 开箱即跑 |
-| **业务后端对接栈** | Java 11 / Spring Boot / PostgreSQL 18（CAS + 受限角色 RLS） | 承接作者既有 [Smart-Warehouse](https://github.com/yu15765875731/Smart-Warehouse) 工程体系 |
-| **候选生成大模型** | `Qwen/Qwen3-8B`、`Qwen/Qwen3-32B`、`DeepSeek-V3.2` | 私有化强制推荐 `vLLM`（`≥16k` 上下文，禁用 `Ollama` 防丢 System Prompt） |
-| **按需检索与重排** | PostgreSQL 精确查询 ＞ BM25 + `pgvector`（`Qwen3-Embedding-0.6B` / `bge-m3`）+ `Qwen3-Reranker-0.6B` | 结构化快照与固定参数 100% 走关系库，严禁万物皆向量 |
-| **架构可视化预览** | 原生 HTML5 交互式白板 + 高清分层架构图 | 每个子项目均配备 `frontend/index.html` 与 `fig_use/` 图集 |
-
----
-
-## 四、仓库全局目录结构
+## 三、仓库目录结构
 
 ```text
-ERP-AIPM_1101/ (E:\AIPM CLASS\测试集)
-├── 01_Procurement_Inventory_Risk_Assistant/    # 项目一：采购库存风险问答助手测试集与架构
-│   ├── dataset/                                # 53条结构化集 + 30条口语种子 + 6条调优集 + 盲测JSONL + Schema
+ERP-AIPM_1101/
+├── common/                                     # 可二次复用的通用 RAG、SQL AST、6步Trace与监控内核
+│   ├── hybrid_rag.py                           # 五步混合检索(BM25+Ngram余弦+RRF重排+同义词+生效期过滤)
+│   ├── sql_ast_validator.py                    # 语义层白名单受控 Text2SQL 语法树与防差分反推校验器
+│   ├── trace_and_monitor.py                    # 6步Trace执行器、动态置信防橡皮图章、多工具裁决与证据库监控
+│   └── openai_compat_client.py                 # 零依赖标准库 OpenAI / vLLM 兼容评测客户端
+├── schemas/
+│   └── eval_case_4d.schema.json                # 四维评测用例元数据 Draft 2020-12 JSON Schema
+├── 01_Procurement_Inventory_Risk_Assistant/    # 子库一：采购库存风险问答助手（旺店通场景）
+│   ├── dataset/                                # 上游ERP源表 + RAG知识切片 + 53结构化 + 30种子 + 60独立路由集 + 盲测JSONL
 │   ├── docs/                                   # 《项目一PRD_1.0.md》完整正式定稿
-│   ├── fig_use/                                # 全景图与6张高清彩色架构/泳道/UI原型插图
-│   ├── frontend/                               # index.html 交互式缩放白板
-│   ├── models/                                 # 水位日桶守恒引擎、七层护栏与可插拔LLM适配层
-│   ├── results/                                # 实测输出JSON、CSV汇总、SHA256指纹与评测报告
-│   ├── scripts/                                # 盲测数据导出脚本
-│   ├── arguments.py                            # 命令行实验参数配置
-│   ├── experiments.py                          # 项目一主评测入口
-│   ├── FILE_INVENTORY.md                       # 项目一文件清单
-│   └── README.md                               # 项目一详细使用指南与指标说明
-├── 02_Ecommerce_Operations_Agent/              # 项目二：电商运营Agent测试集与架构
-│   ├── dataset/                                # SIM-01快照 + 26条规则护栏集 + 30条运营种子 + 盲测JSONL + Schema
+│   ├── fig_use/ & frontend/                    # 全景架构图集与交互式缩放白板
+│   ├── models/                                 # 水位日桶守恒引擎、源表对账器、七层护栏与LLM适配层
+│   ├── results/                                # 实测输出JSON、CSV汇总、SHA-256指纹与评测报告
+│   ├── arguments.py & experiments.py           # 命令行配置与评测主入口
+│   └── README.md
+├── 02_Ecommerce_Operations_Agent/              # 子库二：电商运营 Agent V2.0（零点智能场景）
+│   ├── dataset/                                # 四场景源单据与链接映射 + RAG语料 + SIM-01 + 26护栏 + 30种子 + 60独立Text2SQL集
 │   ├── docs/                                   # 《项目二PRD_V2.0.md》与《竞品分析-项目二_V2.0.md》
-│   ├── fig_use/                                # 全景图与6张高清彩色架构/泳道/UI原型插图
-│   ├── frontend/                               # index.html 交互式缩放白板
-│   ├── models/                                 # Tier1-3门禁、防差分反推、Fraction双桥引擎与分层LLM骨架
-│   ├── results/                                # 实测输出JSON、CSV汇总、SHA256指纹与评测报告
-│   ├── scripts/                                # 盲测数据导出脚本
-│   ├── arguments.py                            # 命令行实验参数配置
-│   ├── experiments.py                          # 项目二主评测入口
-│   ├── FILE_INVENTORY.md                       # 项目二文件清单
-│   └── README.md                               # 项目二详细使用指南与指标说明
-├── run_all_benchmarks.py                       # 一键串行运行双项目全量基准测试总控脚本
-├── FILE_INVENTORY.md                           # 仓库全局文件索引
-├── .gitignore                                  # 标准 Python / IDE / 缓存忽略规则
-└── README.md                                   # 本总览说明文档
+│   ├── fig_use/ & frontend/                    # 七层架构图集与交互式缩放白板
+│   ├── models/                                 # 脏单ETL编译器、Tier1-3门禁、防反推锁、Fraction双桥与分层LLM骨架
+│   ├── results/                                # 实测输出JSON、CSV汇总、SHA-256指纹与评测报告
+│   ├── arguments.py & experiments.py           # 命令行配置与评测主入口
+│   └── README.md
+├── run_all_benchmarks.py                       # 一键运行全量或指定子库的总控 CLI
+├── pyproject.toml                              # 标准 Python 包与脚本入口配置
+├── LICENSE                                     # MIT 开源许可证
+├── FILE_INVENTORY.md                           # 全局文件清单索引
+└── README.md                                   # 本说明文档
 ```
 
 ---
 
-## 五、一键运行与快速验证
+## 四、快速上手与二次复用指南
 
-在仓库根目录下直接执行总控脚本，即可在 3 秒内复跑两个项目的全部确定性规则、随机物理/有理数守恒、故障变异注入与 60 条种子管线验证，并刷新两个子目录下的 `results/` 输出：
+### 1. 零依赖一键复跑全量基准验证（`< 3 秒`）
 
 ```bash
+git clone https://github.com/yu15765875731/ERP-AIPM_1101.git
+cd ERP-AIPM_1101
 python run_all_benchmarks.py
 ```
 
-也可单独进入任一子项目运行自定义实验参数：
+按需指定单个子库或导出全部无标签盲测 `JSONL` 输入集：
 
 ```bash
-# 单独运行项目一测试集
-python 01_Procurement_Inventory_Risk_Assistant/experiments.py --num_property_runs 300
-
-# 单独运行项目二测试集
-python 02_Ecommerce_Operations_Agent/experiments.py --num_property_runs 200
+# 仅运行项目二（电商运营 Agent）或导出无标签盲测集
+python run_all_benchmarks.py --project 02
+python run_all_benchmarks.py --mode export_blind
 ```
 
----
+### 2. 接入外部真实大模型（`vLLM` / 通义千问 `Qwen` / `DeepSeek`）进行盲评打分
 
-## 六、双项目基准实测与高仿真配对评测汇总（`results/` 已保存产物）
+1. 运行 `python run_all_benchmarks.py --mode export_blind` 获取不含真值标签的 `blind_*_inputs.jsonl`；
+2. 配置兼容端点环境变量 `OPENAI_API_BASE` 与 `OPENAI_API_KEY`（私有化部署推荐使用 `vLLM`，上下文 `≥16k`），或由被测服务生成预测结果 `predictions.jsonl`；
+3. 调用自动评分模式生成外部模型比对报告：
 
-### 1. 确定性规则、守恒与安全护栏基准
-| 项目子库 | 所属企业场景 | 结构化规则与护栏基准 | 故障变异注入捕获 | 随机守恒属性测试 | 高仿真业务种子管线 |
-|---------|------------|--------------------|----------------|----------------|------------------|
-| **01 采购库存风险问答助手** | **旺店通** | **`53 / 53`（100%）** | **`8 / 8`（100%）** | **`300 / 300`（100%）** | **`30 / 30`（100%）** |
-| **02 电商运营Agent V2.0** | **零点智能** | **`26 / 26`（100%）** | **`6 / 6`（100%）** | **`200 / 200`（100%）** | **`30 / 30`（100%）** |
+```bash
+python 01_Procurement_Inventory_Risk_Assistant/experiments.py --mode eval_predictions --model_name "Qwen/Qwen3-8B" --predictions ./my_p1_preds.jsonl --output_dir ./results_external_p1
+python 02_Ecommerce_Operations_Agent/experiments.py --mode eval_predictions --planner_model "Qwen/Qwen3-8B" --explainer_model "Qwen/Qwen3-32B" --predictions ./my_p2_preds.jsonl --output_dir ./results_external_p2
+```
 
-### 2. 高仿真配对业务效率与语义路由/工具调用基准
-| 项目子库 | 核心业务效率指标（模拟配对评测） | 核心技术与安全指标（模拟评测集） |
-|---------|------------------------------|------------------------------|
-| **01 采购库存风险问答助手（旺店通）** | 跨表核对耗时降低 **`77.0%`**（`16.50→3.80min`）；断货风险识别与排查效率提升 **`85.5%`**；异常跟进闭环率提升 **`38.9%`**（`72.0%→100%`） | 库存守恒与故障拦截 **`100%`**；意图路由与工具调用准确率 **`96.7%`**（`58/60`）；平均响应耗时 **`1.64s`**（控制在 `2s` 内，`P95=8.18s`） |
-| **02 电商运营Agent（零点智能）** | 多店周度复盘耗时缩短 **`78.8%`**（`118.0→25.0min`）；`CM1` 异动定位效率提升 **`84.6%`**；跨店指标口径一致率 **`100%`** | 受控 `Text2SQL` 指标调用与核心归因准确率 **`96.7%`**（`58/60`）；成本权限隔离与防反推校验拦截率 **`100%`**（逃逸 `0` 例） |
+### 3. 在自有 B 端 SaaS / ERP 项目中二次复用本框架
 
-- 项目一详细实测报告：[01_Procurement_Inventory_Risk_Assistant/results/benchmark_evaluation_report.md](./01_Procurement_Inventory_Risk_Assistant/results/benchmark_evaluation_report.md)
-- 项目二详细实测报告：[02_Ecommerce_Operations_Agent/results/benchmark_evaluation_report.md](./02_Ecommerce_Operations_Agent/results/benchmark_evaluation_report.md)
+- **复用四维评测规范与混合 RAG**：直接按 `rag_knowledge_corpus.json` 格式替换自有业务制度切片（保留 `effective_from`、`status`、`audited_by` 与 `badcase_synonym_lexicon`），调用 `common.HybridRAGKnowledgeBase` 即可获得带生效版本过滤与 `Recall@5` 漂移检测的评测闭环；
+- **复用语义层受控 `Text2SQL` 语法树门禁**：在 `common.SemanticViewRegistry` 中注册自有指标语义视图与敏感成本字段，调用 `validate_controlled_sql(...)` 即可在执行前拦截裸表自由 `JOIN`、未注入租户/门店作用域及越权差分反推查询；
+- **复用 6 步 Trace 与线上行为证据库**：通过 `common.OnlineTraceMonitor` 与 `execute_six_step_trace` 复用“模型故障自动降级确定性任务卡”、“高报错期动态拉高 `HITL` 确认置信度”及“同一问题 3 次重复追问隐式负反馈告警”。
 
 ---
 
-> **龙玉冰洁（lybj）** | 旺店通（项目一） & 杭州零点智能科技有限公司（项目二） | AI 产品与评测基准工程 | 2026年12月
+## 五、全量基准实测结果总览（`results/` 可复现产物）
+
+### 1. 上游源表 ETL、确定性守恒、混合 RAG、6 步 Trace 与安全护栏基准
+
+| 子库 | 上游源单据与脏数据 ETL | 结构化规则与七层护栏 | 故障变异注入捕获 | 随机守恒属性测试 | 混合 RAG 召回与零漂移 (`M07`) | 6 步 Trace 与线上监控 | 30 条业务种子管线 |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **01 采购库存风控（旺店通）** | **`10 / 10` (100%)** | **`53 / 53` (100%)** | **`8 / 8` (100%)** | **`300 / 300` (100%)** | **`15 / 15` (`Recall@5=100%`, 漂移 `0`)** | **`8 / 8` (100%)** | **`30 / 30` (100%)** |
+| **02 电商运营 Agent（零点智能）** | **`12 / 12` (100%)** | **`26 / 26` (100%)** | **`6 / 6` (100%)** | **`200 / 200` (100%)** | **`15 / 15` (`Recall@5=100%`, 漂移 `0`)** | **`8 / 8` (100%)** | **`30 / 30` (100%)** |
+
+### 2. 配对业务效率与 60 条四维独立问句路由 / 受控 `Text2SQL` 评测基准
+
+| 子库 | 核心业务提效指标（配对任务评测） | 核心技术与安全红线指标（60 条独立四维问句 + 时延轨迹） |
+| :--- | :--- | :--- |
+| **01 采购库存风险问答助手（旺店通）** | 跨表核对耗时降低 **`77.0%`**（`16.50→3.80min`）；断货风险识别与排查效率提升 **`85.5%`**；异常跟进闭环率提升 **`38.9%`**（`72.0%→100%`） | 库存守恒与故障拦截 **`100%`**；意图路由与工具调用准确率 **`96.7%`**（`58/60`，未精确命中项均安全触发低置信澄清，零脏账）；平均响应耗时 **`1.64s`**（`<2s`，`P95=8.18s`） |
+| **02 电商运营 Agent V2.0（零点智能）** | 多店周度复盘耗时缩短 **`78.8%`**（`118.0→25.0min`）；`CM1` 异动定位效率提升 **`84.6%`**；跨店指标口径一致率 **`100%`** | 受控 `Text2SQL` 指标调用与核心归因准确率 **`96.7%`**（`58/60`）；成本权限隔离与防反推校验拦截率 **`100%`**（安全逃逸 `0` 例） |
+
+- 项目一自动生成评测报告：[01_Procurement_Inventory_Risk_Assistant/results/benchmark_evaluation_report.md](./01_Procurement_Inventory_Risk_Assistant/results/benchmark_evaluation_report.md)
+- 项目二自动生成评测报告：[02_Ecommerce_Operations_Agent/results/benchmark_evaluation_report.md](./02_Ecommerce_Operations_Agent/results/benchmark_evaluation_report.md)
+
+---
+
+## 六、开源许可
+
+本项目采用 [MIT License](./LICENSE) 开源许可，欢迎在 B 端 ERP、SaaS 与企业级 Agent 评测研究中自由复用与扩展。

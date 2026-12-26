@@ -1,0 +1,381 @@
+{
+  "schema_version": "ERP_OPS_UPSTREAM_RAW_V2",
+  "description": "Raw multi-source business vouchers from Lingdian ERP, Qianchuan/Alimama native ad CSVs, cross-system item-link mapping, and finance encrypted COGS master.",
+  "finance_encrypted_cogs_master": {
+    "acl_policy": "ROLE_OWNER_AND_FINANCE_ONLY (403 R-DIFF-PERM enforced for ROLE_STORE_MANAGER)",
+    "records": [
+      {
+        "internal_sku_code": "SKU-A1-S",
+        "style_code": "A1",
+        "cost_method": "FINANCE_LOCKED_MASTER",
+        "unit_cogs": "120.00"
+      },
+      {
+        "internal_sku_code": "SKU-A1-M",
+        "style_code": "A1",
+        "cost_method": "FINANCE_LOCKED_MASTER",
+        "unit_cogs": "120.00"
+      },
+      {
+        "internal_sku_code": "SKU-A2-F",
+        "style_code": "A2",
+        "cost_method": "MOVING_WEIGHTED_AVG",
+        "unit_cogs": "60.00"
+      },
+      {
+        "internal_sku_code": "SKU-B1-M",
+        "style_code": "B1",
+        "cost_method": "FINANCE_LOCKED_MASTER",
+        "unit_cogs": "90.00"
+      },
+      {
+        "internal_sku_code": "SKU-B2-L",
+        "style_code": "B2",
+        "cost_method": "MOVING_WEIGHTED_AVG",
+        "unit_cogs": "60.00"
+      },
+      {
+        "internal_sku_code": "GIFT-SAMPLE-01",
+        "style_code": "GIFT",
+        "cost_method": "MOVING_WEIGHTED_AVG",
+        "unit_cogs": "10.00"
+      }
+    ]
+  },
+  "platform_link_to_erp_sku_mapping": [
+    {
+      "platform": "DOUYIN",
+      "shop_id": "A",
+      "platform_item_link_id": "DY_LINK_9001",
+      "link_title": "抖音自播主推重磅卫衣多尺码链接",
+      "mapped_style_code": "A1",
+      "member_erp_skus": [
+        "SKU-A1-S",
+        "SKU-A1-M"
+      ]
+    },
+    {
+      "platform": "DOUYIN",
+      "shop_id": "A",
+      "platform_item_link_id": "DY_LINK_9002",
+      "link_title": "抖音百搭基础打底衫链接",
+      "mapped_style_code": "A2",
+      "member_erp_skus": [
+        "SKU-A2-F"
+      ]
+    },
+    {
+      "platform": "TMALL",
+      "shop_id": "B",
+      "platform_item_link_id": "TM_LINK_7001",
+      "link_title": "天猫旗舰秋冬针织开衫链接",
+      "mapped_style_code": "B1",
+      "member_erp_skus": [
+        "SKU-B1-M"
+      ]
+    },
+    {
+      "platform": "TMALL",
+      "shop_id": "B",
+      "platform_item_link_id": "TM_LINK_7002",
+      "link_title": "天猫旗舰休闲直筒裤链接",
+      "mapped_style_code": "B2",
+      "member_erp_skus": [
+        "SKU-B2-L"
+      ]
+    }
+  ],
+  "erp_sales_outbound_vouchers": [
+    {
+      "voucher_id": "OUT-P0-A1",
+      "period": "P0",
+      "shop_id": "A",
+      "internal_sku_code": "SKU-A1-S",
+      "shipped_qty": 200,
+      "paid_allocated_amount": "40000.00",
+      "platform_fee": "2000.00",
+      "courier_fee": "2000.00",
+      "order_flag": "NORMAL",
+      "attached_to_style": null,
+      "outbound_ts": "2026-11-15T20:10:00+08:00"
+    },
+    {
+      "voucher_id": "OUT-P0-A2",
+      "period": "P0",
+      "shop_id": "A",
+      "internal_sku_code": "SKU-A2-F",
+      "shipped_qty": 100,
+      "paid_allocated_amount": "10000.00",
+      "platform_fee": "500.00",
+      "courier_fee": "500.00",
+      "order_flag": "NORMAL",
+      "attached_to_style": null,
+      "outbound_ts": "2026-11-15T20:15:00+08:00"
+    },
+    {
+      "voucher_id": "OUT-P0-B1",
+      "period": "P0",
+      "shop_id": "B",
+      "internal_sku_code": "SKU-B1-M",
+      "shipped_qty": 200,
+      "paid_allocated_amount": "30000.00",
+      "platform_fee": "1500.00",
+      "courier_fee": "1500.00",
+      "order_flag": "NORMAL",
+      "attached_to_style": null,
+      "outbound_ts": "2026-11-15T21:00:00+08:00"
+    },
+    {
+      "voucher_id": "OUT-P0-B2",
+      "period": "P0",
+      "shop_id": "B",
+      "internal_sku_code": "SKU-B2-L",
+      "shipped_qty": 200,
+      "paid_allocated_amount": "20000.00",
+      "platform_fee": "1000.00",
+      "courier_fee": "1000.00",
+      "order_flag": "NORMAL",
+      "attached_to_style": null,
+      "outbound_ts": "2026-11-15T21:05:00+08:00"
+    },
+    {
+      "voucher_id": "OUT-P1-A1-S",
+      "period": "P1",
+      "shop_id": "A",
+      "internal_sku_code": "SKU-A1-S",
+      "shipped_qty": 165,
+      "paid_allocated_amount": "33000.00",
+      "platform_fee": "1650.00",
+      "courier_fee": "1550.00",
+      "order_flag": "NORMAL",
+      "attached_to_style": null,
+      "outbound_ts": "2026-11-22T19:30:00+08:00"
+    },
+    {
+      "voucher_id": "OUT-P1-A1-M",
+      "period": "P1",
+      "shop_id": "A",
+      "internal_sku_code": "SKU-A1-M",
+      "shipped_qty": 150,
+      "paid_allocated_amount": "30000.00",
+      "platform_fee": "1500.00",
+      "courier_fee": "1350.00",
+      "order_flag": "NORMAL",
+      "attached_to_style": null,
+      "outbound_ts": "2026-11-22T19:45:00+08:00"
+    },
+    {
+      "voucher_id": "OUT-P1-A1-GIFT",
+      "period": "P1",
+      "shop_id": "A",
+      "internal_sku_code": "GIFT-SAMPLE-01",
+      "shipped_qty": 10,
+      "paid_allocated_amount": "0.00",
+      "platform_fee": "0.00",
+      "courier_fee": "0.00",
+      "order_flag": "GIFT_ZERO_YUAN",
+      "attached_to_style": "A1",
+      "outbound_ts": "2026-11-22T19:46:00+08:00"
+    },
+    {
+      "voucher_id": "OUT-P1-A1-SWAP",
+      "period": "P1",
+      "shop_id": "A",
+      "internal_sku_code": "SKU-A1-M",
+      "shipped_qty": 4,
+      "paid_allocated_amount": "0.00",
+      "platform_fee": "0.00",
+      "courier_fee": "0.00",
+      "order_flag": "EXCHANGE_SWAP",
+      "attached_to_style": null,
+      "outbound_ts": "2026-11-22T20:00:00+08:00"
+    },
+    {
+      "voucher_id": "OUT-P1-A1-TEST",
+      "period": "P1",
+      "shop_id": "A",
+      "internal_sku_code": "SKU-A1-S",
+      "shipped_qty": 5,
+      "paid_allocated_amount": "9999.00",
+      "platform_fee": "0.00",
+      "courier_fee": "0.00",
+      "order_flag": "INTERNAL_TEST_FLAG",
+      "attached_to_style": null,
+      "outbound_ts": "2026-11-22T20:10:00+08:00"
+    },
+    {
+      "voucher_id": "OUT-P1-A2",
+      "period": "P1",
+      "shop_id": "A",
+      "internal_sku_code": "SKU-A2-F",
+      "shipped_qty": 100,
+      "paid_allocated_amount": "10000.00",
+      "platform_fee": "500.00",
+      "courier_fee": "500.00",
+      "order_flag": "NORMAL",
+      "attached_to_style": null,
+      "outbound_ts": "2026-11-22T20:30:00+08:00"
+    },
+    {
+      "voucher_id": "OUT-P1-B1",
+      "period": "P1",
+      "shop_id": "B",
+      "internal_sku_code": "SKU-B1-M",
+      "shipped_qty": 200,
+      "paid_allocated_amount": "30000.00",
+      "platform_fee": "1500.00",
+      "courier_fee": "1500.00",
+      "order_flag": "NORMAL",
+      "attached_to_style": null,
+      "outbound_ts": "2026-11-22T21:00:00+08:00"
+    },
+    {
+      "voucher_id": "OUT-P1-B2",
+      "period": "P1",
+      "shop_id": "B",
+      "internal_sku_code": "SKU-B2-L",
+      "shipped_qty": 200,
+      "paid_allocated_amount": "20000.00",
+      "platform_fee": "1000.00",
+      "courier_fee": "1000.00",
+      "order_flag": "NORMAL",
+      "attached_to_style": null,
+      "outbound_ts": "2026-11-22T21:15:00+08:00"
+    }
+  ],
+  "erp_aftersales_return_vouchers": [
+    {
+      "return_id": "RET-P1-A1-GOOD",
+      "period": "P1",
+      "shop_id": "A",
+      "internal_sku_code": "SKU-A1-S",
+      "return_qty": 15,
+      "refund_amount": "3000.00",
+      "platform_fee_refund": "150.00",
+      "warehouse_qc_tag": "RESTOCK_GOOD",
+      "note": "Good resaleable return: reverses both net sales (-3000), platform fee (-150), and COGS (-15*120 = -1800)."
+    }
+  ],
+  "external_ad_spend_csv_records": [
+    {
+      "csv_row_id": "QC-P0-01",
+      "period": "P0",
+      "channel_source": "巨量千川财务消耗明细CSV",
+      "shop_id": "A",
+      "platform_item_link_id": "DY_LINK_9001",
+      "campaign_type": "短视频图文带货",
+      "spend_amount": "8000.00",
+      "settlement_watermark": "2026-11-15T23:59:59+08:00"
+    },
+    {
+      "csv_row_id": "QC-P0-02",
+      "period": "P0",
+      "channel_source": "巨量千川财务消耗明细CSV",
+      "shop_id": "A",
+      "platform_item_link_id": "DY_LINK_9002",
+      "campaign_type": "商品卡搜索投流",
+      "spend_amount": "2000.00",
+      "settlement_watermark": "2026-11-15T23:59:59+08:00"
+    },
+    {
+      "csv_row_id": "AM-P0-03",
+      "period": "P0",
+      "channel_source": "阿里妈妈万相台无界版CSV",
+      "shop_id": "B",
+      "platform_item_link_id": "TM_LINK_7001",
+      "campaign_type": "精准人群推广",
+      "spend_amount": "6000.00",
+      "settlement_watermark": "2026-11-15T23:59:59+08:00"
+    },
+    {
+      "csv_row_id": "AM-P0-04",
+      "period": "P0",
+      "channel_source": "阿里妈妈直通车报表CSV",
+      "shop_id": "B",
+      "platform_item_link_id": "TM_LINK_7002",
+      "campaign_type": "关键词推广",
+      "spend_amount": "4000.00",
+      "settlement_watermark": "2026-11-15T23:59:59+08:00"
+    },
+    {
+      "csv_row_id": "QC-P1-01A",
+      "period": "P1",
+      "channel_source": "巨量千川财务消耗明细CSV",
+      "shop_id": "A",
+      "platform_item_link_id": "DY_LINK_9001",
+      "campaign_type": "短视频放量计划",
+      "spend_amount": "12500.00",
+      "settlement_watermark": "2026-11-22T23:59:59+08:00"
+    },
+    {
+      "csv_row_id": "QC-P1-01B",
+      "period": "P1",
+      "channel_source": "巨量千川财务消耗明细CSV",
+      "shop_id": "A",
+      "platform_item_link_id": "DY_LINK_9001",
+      "campaign_type": "达人素材追投计划",
+      "spend_amount": "7500.00",
+      "settlement_watermark": "2026-11-22T23:59:59+08:00"
+    },
+    {
+      "csv_row_id": "QC-P1-02",
+      "period": "P1",
+      "channel_source": "巨量千川财务消耗明细CSV",
+      "shop_id": "A",
+      "platform_item_link_id": "DY_LINK_9002",
+      "campaign_type": "商品卡常青计划",
+      "spend_amount": "2000.00",
+      "settlement_watermark": "2026-11-22T23:59:59+08:00"
+    },
+    {
+      "csv_row_id": "AM-P1-03",
+      "period": "P1",
+      "channel_source": "阿里妈妈万相台无界版CSV",
+      "shop_id": "B",
+      "platform_item_link_id": "TM_LINK_7001",
+      "campaign_type": "精准人群推广",
+      "spend_amount": "6000.00",
+      "settlement_watermark": "2026-11-22T23:59:59+08:00"
+    },
+    {
+      "csv_row_id": "AM-P1-04",
+      "period": "P1",
+      "channel_source": "阿里妈妈直通车报表CSV",
+      "shop_id": "B",
+      "platform_item_link_id": "TM_LINK_7002",
+      "campaign_type": "关键词推广",
+      "spend_amount": "4000.00",
+      "settlement_watermark": "2026-11-22T23:59:59+08:00"
+    }
+  ],
+  "special_edge_vouchers_for_etl_unit_tests": {
+    "damaged_scrap_and_refund_only_sample": {
+      "outbound_gross_sales": "10000.00",
+      "outbound_qty": 50,
+      "unit_cogs": "120.00",
+      "good_return_qty": 5,
+      "good_return_refund": "1000.00",
+      "scrap_or_refund_only_qty": 3,
+      "scrap_or_refund_only_refund": "600.00",
+      "expected_net_sales": "8400.00",
+      "expected_net_cogs": "5400.00",
+      "note": "5 good returns reverse 600 COGS (6000->5400), whereas 3 damaged/refund-only returns deduct 600 sales without reversing COGS."
+    },
+    "unlinked_livestream_public_ad_sample": [
+      {
+        "csv_row_id": "QC-LIVE-PUBLIC-01",
+        "shop_id": "A",
+        "platform_item_link_id": null,
+        "campaign_type": "品牌自播间整场引流",
+        "spend_amount": "15000.00"
+      },
+      {
+        "csv_row_id": "AM-PXB-PUBLIC-02",
+        "shop_id": "B",
+        "platform_item_link_id": "",
+        "campaign_type": "阿里妈妈全店品销宝",
+        "spend_amount": "7000.00"
+      }
+    ]
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "schema_version": "ERP_SUPPLY_RAW_V1",
+  "description": "Raw upstream ERP source tables and unstructured supplier chat logs feeding the Procurement Inventory Risk Assistant.",
+  "erp_warehouse_stock_table": [
+    {
+      "tenant_id": "TENANT_FLAGSHIP_A",
+      "warehouse_id": "WH-EAST-01",
+      "warehouse_name": "华东嘉兴主仓",
+      "sku_id": "A001-BLK-L",
+      "sku_name": "重磅纯棉圆领卫衣-黑L",
+      "physical_stock_qty": 165,
+      "order_audit_locked_qty": 30,
+      "qc_frozen_qty": 15,
+      "expected_net_available_qty": 120,
+      "watermark_ts": "2026-11-25T09:00:05+08:00"
+    },
+    {
+      "tenant_id": "TENANT_FLAGSHIP_A",
+      "warehouse_id": "WH-SOUTH-02",
+      "warehouse_name": "华南佛山快周转仓",
+      "sku_id": "B205-WHT-M",
+      "sku_name": "莫代尔打底T恤-白M",
+      "physical_stock_qty": 62,
+      "order_audit_locked_qty": 18,
+      "qc_frozen_qty": 4,
+      "expected_net_available_qty": 40,
+      "watermark_ts": "2026-11-25T09:00:08+08:00"
+    },
+    {
+      "tenant_id": "TENANT_FLAGSHIP_A",
+      "warehouse_id": "WH-EAST-01",
+      "warehouse_name": "华东嘉兴主仓",
+      "sku_id": "K302-PARTIAL-M",
+      "sku_name": "加绒运动长裤-灰M",
+      "physical_stock_qty": 230,
+      "order_audit_locked_qty": 30,
+      "qc_frozen_qty": 20,
+      "expected_net_available_qty": 180,
+      "watermark_ts": "2026-11-25T09:00:10+08:00"
+    }
+  ],
+  "erp_open_purchase_and_stockin_vouchers": [
+    {
+      "po_no": "PO-202611-0881",
+      "tenant_id": "TENANT_FLAGSHIP_A",
+      "sku_id": "A001-BLK-L",
+      "warehouse_id": "WH-EAST-01",
+      "supplier_name": "湖州织造一厂",
+      "ordered_net_qty": 200,
+      "shelved_in_snapshot_qty": 0,
+      "received_pending_qc_qty": 0,
+      "expected_open_unfulfilled_qty": 200,
+      "api_stockin_modified_time": "2026-11-25T08:55:00+08:00",
+      "actual_pda_shelved_time": null,
+      "watermark_ts": "2026-11-25T09:00:12+08:00",
+      "note": "Open PO with zero physical receipt; supplier reported split delivery on WeChat."
+    },
+    {
+      "po_no": "PO-202611-0904",
+      "tenant_id": "TENANT_FLAGSHIP_A",
+      "sku_id": "K302-PARTIAL-M",
+      "warehouse_id": "WH-EAST-01",
+      "supplier_name": "常熟针织二厂",
+      "ordered_net_qty": 200,
+      "shelved_in_snapshot_qty": 60,
+      "received_pending_qc_qty": 20,
+      "expected_open_unfulfilled_qty": 120,
+      "api_stockin_modified_time": "2026-11-25T08:50:00+08:00",
+      "actual_pda_shelved_time": "2026-11-24T17:30:00+08:00",
+      "watermark_ts": "2026-11-25T09:00:14+08:00",
+      "note": "Partial receipt: 80 arrived yesterday (60 shelved into net stock snapshot, 20 still in QC freeze); 120 unshipped. Tests anti-double-counting & stockin_time vs shelved_time trap."
+    }
+  ],
+  "sku_pack_and_warehouse_sla_master": [
+    {
+      "sku_id": "A001-BLK-L",
+      "category": "APPAREL_KNIT",
+      "warehouse_id": "WH-EAST-01",
+      "standard_carton_pieces": 20,
+      "dock_to_sellable_sla_hours": 24,
+      "daily_cutoff_hhmm": "16:00",
+      "non_working_days": [
+        6,
+        7
+      ]
+    },
+    {
+      "sku_id": "B205-WHT-M",
+      "category": "APPAREL_BASIC_FAST",
+      "warehouse_id": "WH-SOUTH-02",
+      "standard_carton_pieces": 25,
+      "dock_to_sellable_sla_hours": 4,
+      "daily_cutoff_hhmm": "16:00",
+      "non_working_days": [
+        7
+      ]
+    },
+    {
+      "sku_id": "E101-WARMER-PRO",
+      "category": "APPLIANCE_BATTERY",
+      "warehouse_id": "WH-EAST-01",
+      "standard_carton_pieces": 10,
+      "dock_to_sellable_sla_hours": null,
+      "daily_cutoff_hhmm": "16:00",
+      "non_working_days": [
+        6,
+        7
+      ],
+      "note": "Unconfigured SLA in relational table; requires RAG SOP lookup (36h aging test) or conservative exclusion."
+    }
+  ],
+  "raw_wechat_supplier_logs": [
+    {
+      "log_id": "WX-20261125-01",
+      "po_no": "PO-202611-0881",
+      "sender": "湖州织造一厂-老张",
+      "anchor_sent_at": "2026-11-25T08:40:00+08:00",
+      "messages": [
+        "张工，A001黑L这周面料染厂压单了，原定周五整单肯定发不完",
+        "第一批80件死保12月4日(D9)14:00送到嘉兴仓；余下120件12月6日(D11)再跟车间确认"
+      ],
+      "expected_candidate_batches": [
+        {
+          "batch_no": 1,
+          "qty": 80,
+          "day": 9,
+          "time_hhmm": "14:00",
+          "modality": "COMMITTED",
+          "review_status": "CANDIDATE"
+        },
+        {
+          "batch_no": 2,
+          "qty": 120,
+          "day": 11,
+          "time_hhmm": null,
+          "modality": "RECONFIRM_LATER",
+          "review_status": "CANDIDATE"
+        }
+      ]
+    }
+  ]
+}

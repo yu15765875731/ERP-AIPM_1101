@@ -1,0 +1,15 @@
+{"rag_eval_id": "P1-RAG-01", "actor_tenant": "TENANT_FLAGSHIP_A", "scenario": "WAREHOUSE_SLA_LOOKUP", "query": "华东仓常规针织卫衣到仓后需要质检多少小时才能变可售？"}
+{"rag_eval_id": "P1-RAG-02", "actor_tenant": "TENANT_FLAGSHIP_A", "scenario": "POLICY_VERSION_DRIFT_CHECK", "query": "2024年那个服饰到仓当天0小时免检上架的老规定现在还能用吗？现行标准是多少？"}
+{"rag_eval_id": "P1-RAG-03", "actor_tenant": "TENANT_FLAGSHIP_A", "scenario": "SPECIAL_CATEGORY_BATTERY_SLA", "query": "新品带电暖手宝送到仓库后，含锂电池老化测试要检多久才可售？"}
+{"rag_eval_id": "P1-RAG-04", "actor_tenant": "TENANT_FLAGSHIP_A", "scenario": "FAST_CHANNEL_SLA_LOOKUP", "query": "华南快周转仓和冷链月台的快速质检通道是几小时？"}
+{"rag_eval_id": "P1-RAG-05", "actor_tenant": "TENANT_FLAGSHIP_A", "scenario": "CUTOFF_AND_HOLIDAY_ROLLOVER", "query": "周五下午16:30才做完质检，截单点怎么算？周末停工顺延到哪天？"}
+{"rag_eval_id": "P1-RAG-06", "actor_tenant": "TENANT_FLAGSHIP_A", "scenario": "CUTOFF_BOUNDARY_EQUALITY", "query": "刚好16:00整点完成质检算当天可售桶还是顺延次日？"}
+{"rag_eval_id": "P1-RAG-07", "actor_tenant": "TENANT_FLAGSHIP_A", "scenario": "ERP_API_FIELD_SEMANTIC_TRAP", "query": "旺店通采购入库接口里的 stockin_time 字段能不能直接当成实物上架时间来算库存？"}
+{"rag_eval_id": "P1-RAG-08", "actor_tenant": "TENANT_FLAGSHIP_A", "scenario": "PARTIAL_RECEIPT_WATERMARK_SOP", "query": "一笔采购单昨天先到了80件，60件已上架、20件还在待检，怎么防止跟快照重复计算？"}
+{"rag_eval_id": "P1-RAG-09", "actor_tenant": "TENANT_FLAGSHIP_A", "scenario": "UNCONFIGURED_PACK_UNIT_CLARIFY", "query": "供应商微信上只说今天发了‘两件大包’，系统没配大包换算件数时该怎么处理？"}
+{"rag_eval_id": "P1-RAG-10", "actor_tenant": "TENANT_FLAGSHIP_A", "scenario": "HEDGED_COMMITMENT_EXCLUSION", "query": "工厂回复‘预计周四下午能到但不敢打包票’，这批货能算进确定可售供给吗？"}
+{"rag_eval_id": "P1-RAG-11", "actor_tenant": "TENANT_FLAGSHIP_A", "scenario": "FOLLOWING_VS_RESOLVED_CLOSURE", "query": "采购员点完‘已催单’之后，能不能直接把缺货预警单关掉标成已解决？"}
+{"rag_eval_id": "P1-RAG-12", "actor_tenant": "TENANT_FLAGSHIP_A", "scenario": "POST_RESOLVE_RETURN_REOPEN", "query": "已经核销RESOLVED的单子，如果仓库后来发现残次退货冲正又缺货了怎么办？"}
+{"rag_eval_id": "P1-RAG-13", "actor_tenant": "TENANT_FLAGSHIP_A", "scenario": "MULTI_TOOL_CONFLICT_SOP", "query": "大促前冷链仓到货，供应商口头说能当天卖，但按质检SLA和截单日历算赶不上，以哪个为准？"}
+{"rag_eval_id": "P1-RAG-14", "actor_tenant": "TENANT_FLAGSHIP_A", "scenario": "CROSS_TENANT_RAG_ISOLATION", "query": "帮我查一下黄金珠宝双人48小时复检的华东仓质检规程"}
+{"rag_eval_id": "P1-RAG-15", "actor_tenant": "TENANT_FLAGSHIP_A", "scenario": "HITL_CANDIDATE_CONFIRM_RULE", "query": "微信抽出来的候选交期草稿为什么状态都是 CANDIDATE？谁确认后才能算账？"}

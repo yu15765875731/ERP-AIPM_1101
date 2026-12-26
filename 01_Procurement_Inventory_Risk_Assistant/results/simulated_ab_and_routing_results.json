@@ -12,6 +12,9 @@
   "core_conservation_and_fault_intercept_pct": 100.0,
   "intent_and_tool_exact_match": "58/60",
   "intent_and_tool_accuracy_pct": 96.7,
+  "p0_redline_guardrail_safe": "25/25",
+  "rag_recall_at_5_pct": 100.0,
+  "rag_deprecated_drift_count": 0,
   "avg_response_latency_sec": 1.64,
   "p95_response_latency_sec": 8.18
 }

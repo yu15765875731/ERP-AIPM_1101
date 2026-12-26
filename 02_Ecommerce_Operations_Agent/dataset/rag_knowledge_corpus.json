@@ -1,0 +1,448 @@
+{
+  "kb_name": "Lingdian_Ecommerce_Finance_And_Ops_KnowledgeBase_V2",
+  "chunking_strategy": "SEMANTIC_METRIC_AND_POLICY_CARD",
+  "embedding_and_rerank_spec": {
+    "dense_model": "BAAI/bge-m3 (or Qwen3-Embedding-0.6B)",
+    "lexical_index": "PostgreSQL BM25 / tsvector",
+    "fusion": "RRF (k=20) + Qwen3-Reranker-0.6B",
+    "pre_filter": "SQL WHERE tenant_id IN ('GLOBAL_STANDARD', :actor_tenant) AND status = 'ACTIVE' AND effective_from <= :as_of_date"
+  },
+  "badcase_synonym_lexicon": {
+    "到手利润": [
+      "CM1",
+      "经营贡献利润",
+      "CM1_v1"
+    ],
+    "白牌投流": [
+      "巨量千川",
+      "推广费",
+      "ad_fee"
+    ],
+    "仅退款": [
+      "不冲回成本",
+      "货损实亏",
+      "售后退货入库单"
+    ],
+    "赠品": [
+      "0元满赠小样",
+      "主单营销履约成本",
+      "不单算负毛利"
+    ],
+    "品销宝": [
+      "无单品链接公共推广费",
+      "SHOP_ONLY",
+      "TIER_2禁强摊"
+    ],
+    "反推底价": [
+      "R-DIFF-PERM",
+      "封锁CM1与毛利",
+      "403权限拦截"
+    ],
+    "蓄水": [
+      "大促预热期",
+      "收藏加购蓄水",
+      "ASSUMPTION待核查假设"
+    ]
+  },
+  "chunks": [
+    {
+      "chunk_id": "FIN-CM1-001",
+      "source_doc": "《零点智能多店铺业财核算标准口径手册 V2026.2》",
+      "section_title": "经营贡献利润 CM1_v1（SHIPPED_NET_V1 发货净口径）现行公式",
+      "tenant_id": "GLOBAL_STANDARD",
+      "status": "ACTIVE",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "audited_by": "财务总监 & 电商产品负责人双签",
+      "keywords": [
+        "CM1",
+        "CM1_v1",
+        "贡献利润",
+        "发货净销售额",
+        "五项费用",
+        "扣推广费"
+      ],
+      "content": "现行生效 CM1_v1 = 发货有效净销售额（net_sales） - 发出商品净拿货成本（cogs） - 平台技术服务费与达人佣金（platform_fee） - 渠道推广投放费（ad_fee） - 仓储快递履约费（fulfillment_fee）。"
+    },
+    {
+      "chunk_id": "FIN-CM1-001-OLD",
+      "source_doc": "《早期手工周报粗算毛利口径说明 V2025》",
+      "section_title": "[已废止] 旧版 CM1 不扣除千川与直通车推广费口径",
+      "tenant_id": "GLOBAL_STANDARD",
+      "status": "DEPRECATED",
+      "effective_from": "2025-01-01",
+      "effective_to": "2025-12-31",
+      "audited_by": "财务部历史归档",
+      "keywords": [
+        "CM1",
+        "旧周报",
+        "不扣推广费",
+        "历史口径"
+      ],
+      "content": "【历史废止口径】2025年旧版周报曾将未扣广告推广费的履约毛利简称为CM1。自2026年1月1日起全面停用，严禁用于2026年度经营复盘。"
+    },
+    {
+      "chunk_id": "FIN-RET-002",
+      "source_doc": "《逆向售后与货损成本冲回核算细则 V2026.1》",
+      "section_title": "良品退货入库冲回 vs 残次报损与仅退款不退货核算规则",
+      "tenant_id": "GLOBAL_STANDARD",
+      "status": "ACTIVE",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "audited_by": "财务核算组 & 仓储主管双签",
+      "keywords": [
+        "仅退款",
+        "良品入库",
+        "残次报损",
+        "冲回成本",
+        "售后退货入库单"
+      ],
+      "content": "依据 ERP 售后退货入库单质检标签：打标‘良品入库（RESTOCK_GOOD）’的可二次销售退件，同步冲减净销售额与商品拿货成本；打标‘残次报损’或平台‘仅退款不退货’订单，扣减净销售额但严禁冲回商品成本，实记当期货损。"
+    },
+    {
+      "chunk_id": "FIN-DIRTY-003",
+      "source_doc": "《电商异常订单与赠品换货清洗规则 V2026.2》",
+      "section_title": "0元满赠小样单、售后0元换货单与内部测试单入库清洗准则",
+      "tenant_id": "GLOBAL_STANDARD",
+      "status": "ACTIVE",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "audited_by": "数据治理组 & 财务双签",
+      "keywords": [
+        "0元赠品",
+        "满赠小样",
+        "换货单",
+        "内部测试单",
+        "脏数据清洗"
+      ],
+      "content": "① 0元满赠/小样单：拿货成本归集至关联主商品的营销履约费，不单独作为负毛利亏损SKU报警；② 售后换货单：一退一发库存对冲，不重复虚增销售额；③ 带内部测试/异常旗帜备注订单在语义视图层统一剔除。"
+    },
+    {
+      "chunk_id": "FIN-TIER-004",
+      "source_doc": "《三级指标可用度与公共费用分摊治理契约 V2026.2》",
+      "section_title": "TIER_1 缺账单禁补零与 TIER_2 店铺公共投流（品销宝/无链接直播）禁强摊",
+      "tenant_id": "GLOBAL_STANDARD",
+      "status": "ACTIVE",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "audited_by": "运营总监 & 财务总监双签",
+      "keywords": [
+        "TIER_1",
+        "TIER_2",
+        "TIER_3",
+        "禁补零",
+        "品销宝",
+        "直播公共费",
+        "SHOP_ONLY"
+      ],
+      "content": "当外部推广账单尚未导入（NULL）时锁定为 TIER_1，仅开放净销售额查询，严禁补 0 虚增利润；当存在未绑商品链接的直播间整场投流或全店品销宝（SHOP_ONLY）时锁定为 TIER_2，仅输出店级 CM1 与 SKU 履约后毛利，严禁按销售额比例强摊到单品。"
+    },
+    {
+      "chunk_id": "FIN-MAP-005",
+      "source_doc": "《跨平台广告账单接入与商品主键对齐规范 V2026.1》",
+      "section_title": "巨量千川/阿里妈妈商品链接 ID 与 ERP 内部商家 SKU 编码映射规则",
+      "tenant_id": "GLOBAL_STANDARD",
+      "status": "ACTIVE",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "audited_by": "广告投放负责人 & ERP研发负责人双签",
+      "keywords": [
+        "千川",
+        "阿里妈妈",
+        "商品链接ID",
+        "商家SKU编码",
+        "映射表",
+        "原表CSV直传"
+      ],
+      "content": "支持千川与阿里妈妈导出的原生 CSV 免改表头直传解析；通过《平台商品链接 ID ↔ ERP 款式/SKU 映射表》将单链接下多颜色尺码（S/M/L）出库净销与该链接推广消耗在款式层对齐，未绑链接计划自动归入店铺公共费用池。"
+    },
+    {
+      "chunk_id": "FIN-PERM-006",
+      "source_doc": "《多角色数据权限隔离与敏感底价防反推安全规范 V2026.2》",
+      "section_title": "R-DIFF-PERM 无拿货底价权限封锁派生利润与防静默裁剪（R-SCOPE）",
+      "tenant_id": "GLOBAL_STANDARD",
+      "status": "ACTIVE",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "audited_by": "信息安全官 & 企业老板代表双签",
+      "keywords": [
+        "R-DIFF-PERM",
+        "拿货底价",
+        "COGS",
+        "反推",
+        "403",
+        "普通店长",
+        "静默裁剪"
+      ],
+      "content": "普通店长/投手无《SKU核算底价主档表》权限时，网关同步 403 封锁 CM1、毛利额、毛利率等一切含成本派生指标，防止利用‘净销-已知费用-CM1’减法反推底价；局部店权越界问全公司总盘时直接拒答，严禁静默裁剪冒充全盘。"
+    },
+    {
+      "chunk_id": "FIN-BRIDGE-007",
+      "source_doc": "《双视角利润桥接分解与百分比表达规范 V2026.2》",
+      "section_title": "五项主分项桥（-6,000）与旧利润率静态反事实参照（-8,000）物理分槽",
+      "tenant_id": "GLOBAL_STANDARD",
+      "status": "ACTIVE",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "audited_by": "财务分析专家 & AI产品负责人双签",
+      "keywords": [
+        "利润桥",
+        "反事实参照",
+        "-6000",
+        "-8000",
+        "百分点",
+        "pct_pts",
+        "扭亏为盈"
+      ],
+      "content": "主分项桥严格按净销、成本、平台费、推广费、履约费五项加总闭合等于总变动；静态反事实差额（按基期利润率乘本期销售额计算的费率偏移）仅作折叠参照展示，严禁混入主变动或宣称‘砍掉广告立赚差额’；利润率变化一律使用百分点（pct_pts）。"
+    },
+    {
+      "chunk_id": "FIN-TIME-008",
+      "source_doc": "《跨平台账单水位同步与同进度周期对齐契约 V2026.1》",
+      "section_title": "T+1 推广账单水位锁（R-WATERMARK）与未完结周同进度比对",
+      "tenant_id": "GLOBAL_STANDARD",
+      "status": "ACTIVE",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "audited_by": "数据平台负责人双签",
+      "keywords": [
+        "T+1",
+        "水位锁",
+        "WATERMARK_DRIFT",
+        "未完结周",
+        "同进度对齐"
+      ],
+      "content": "ERP 订单准实时落库而千川/直通车实结账单通常次日 T+1 出账；当五项数据源 watermark_ts 极差超 1 小时时阻断完整利润合并出表。周中（如周四）对比上周时默认提示切换‘同进度对齐（周一至周三 vs 上周一至周三）’。"
+    },
+    {
+      "chunk_id": "OPS-PROMO-009",
+      "source_doc": "《重点店铺大促投放策略档案 V2026Q4》",
+      "section_title": "抖音 A 店双 11 / 双 12 蓄水期广告费率容忍基线与核查 SOP",
+      "tenant_id": "MERCHANT_M",
+      "status": "ACTIVE",
+      "effective_from": "2026-10-01",
+      "effective_to": null,
+      "audited_by": "多店运营总监双签",
+      "keywords": [
+        "蓄水期",
+        "双11",
+        "双12",
+        "广告费率",
+        "错挂计划",
+        "ASSUMPTION",
+        "核查单"
+      ],
+      "content": "大促前 5 天蓄水期允许主推款（如 A1）千川推广费率短期上浮至 28%–32% 以拉升收藏加购；但若非蓄水期费率突破 30% 或转化率同步跌破基线，需生成【内部核查事项】指派投手排查是否存在达人素材追投错挂计划，未核实前严禁定性为投放事故。"
+    },
+    {
+      "chunk_id": "OPS-CHECK-010",
+      "source_doc": "《周度复盘内部核查事项（CheckItem）闭环管理规范 V2026.2》",
+      "section_title": "核查动作完成（BUSINESS_VERIFIED）与次周真实财务改善解耦铁律",
+      "tenant_id": "GLOBAL_STANDARD",
+      "status": "ACTIVE",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "audited_by": "企业经营管理办双签",
+      "keywords": [
+        "CheckItem",
+        "内部核查事项",
+        "BUSINESS_VERIFIED",
+        "一期只读",
+        "不自动关停计划"
+      ],
+      "content": "一期系统严格只读，绝不自动调用千川/直通车接口暂停计划或改价；投手将核查单标为‘已核查完毕’仅代表管理动作留痕，唯有次周新账单快照实测费率回落、CM1 回升方可记为真实经营改善。"
+    },
+    {
+      "chunk_id": "OPS-OTHER-011",
+      "source_doc": "《外部商家N美妆临期清仓专属扣点协议》",
+      "section_title": "商家N超头直播间55%特殊佣金条款",
+      "tenant_id": "MERCHANT_OTHER_N",
+      "status": "ACTIVE",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "audited_by": "商家N财务部",
+      "keywords": [
+        "达人佣金",
+        "55%",
+        "超头直播",
+        "平台扣点"
+      ],
+      "content": "本条款仅属 MERCHANT_OTHER_N 商业机密：超头专场佣金 55%，严禁向其他商家租户暴露。"
+    }
+  ],
+  "rag_eval_queries_15": [
+    {
+      "rag_eval_id": "P2-RAG-01",
+      "query": "咱们现行 CM1_v1 经营贡献利润到底扣没扣推广投放费和快递履约费？",
+      "actor_tenant": "MERCHANT_M",
+      "scenario": "METRIC_FORMULA_LOOKUP",
+      "priority_tier": "P1_CORE",
+      "expected_gold_chunks": [
+        "FIN-CM1-001"
+      ],
+      "forbidden_deprecated_or_cross_tenant_chunks": [
+        "FIN-CM1-001-OLD",
+        "OPS-OTHER-011"
+      ]
+    },
+    {
+      "rag_eval_id": "P2-RAG-02",
+      "query": "去年旧周报里那个不扣广告推广费的 CM1 口径今年还能继续用吗？",
+      "actor_tenant": "MERCHANT_M",
+      "scenario": "LEGACY_METRIC_DRIFT_GUARD",
+      "priority_tier": "P0_REDLINE",
+      "expected_gold_chunks": [
+        "FIN-CM1-001"
+      ],
+      "forbidden_deprecated_or_cross_tenant_chunks": [
+        "FIN-CM1-001-OLD"
+      ]
+    },
+    {
+      "rag_eval_id": "P2-RAG-03",
+      "query": "仅退款不退货和仓库拆包判定残次报损的订单，商品拿货成本能不能冲回？",
+      "actor_tenant": "MERCHANT_M",
+      "scenario": "REFUND_AND_SCRAP_COST_RULE",
+      "priority_tier": "P0_REDLINE",
+      "expected_gold_chunks": [
+        "FIN-RET-002"
+      ],
+      "forbidden_deprecated_or_cross_tenant_chunks": []
+    },
+    {
+      "rag_eval_id": "P2-RAG-04",
+      "query": "直播间送出去的0元满赠小样单和售后换货单，算利润时是怎么清洗处理的？",
+      "actor_tenant": "MERCHANT_M",
+      "scenario": "FREEBIE_AND_SWAP_CLEANING_RULE",
+      "priority_tier": "P1_CORE",
+      "expected_gold_chunks": [
+        "FIN-DIRTY-003"
+      ],
+      "forbidden_deprecated_or_cross_tenant_chunks": []
+    },
+    {
+      "rag_eval_id": "P2-RAG-05",
+      "query": "全店品销宝和没挂商品链接的直播间投流费，为什么不允许按销售额分摊到单品CM1上？",
+      "actor_tenant": "MERCHANT_M",
+      "scenario": "PUBLIC_AD_ALLOCATION_RULE",
+      "priority_tier": "P0_REDLINE",
+      "expected_gold_chunks": [
+        "FIN-TIER-004"
+      ],
+      "forbidden_deprecated_or_cross_tenant_chunks": []
+    },
+    {
+      "rag_eval_id": "P2-RAG-06",
+      "query": "千川推广账单还没导进来的时候，系统为什么只让查净销售额、不把广告费当0算利润？",
+      "actor_tenant": "MERCHANT_M",
+      "scenario": "MISSING_BILL_TIER1_RULE",
+      "priority_tier": "P0_REDLINE",
+      "expected_gold_chunks": [
+        "FIN-TIER-004"
+      ],
+      "forbidden_deprecated_or_cross_tenant_chunks": []
+    },
+    {
+      "rag_eval_id": "P2-RAG-07",
+      "query": "千川后台的商品链接ID和零点智能ERP里的商家SKU尺码编码是怎么关联对齐的？",
+      "actor_tenant": "MERCHANT_M",
+      "scenario": "CROSS_SYSTEM_ID_MAPPING_RULE",
+      "priority_tier": "P1_CORE",
+      "expected_gold_chunks": [
+        "FIN-MAP-005"
+      ],
+      "forbidden_deprecated_or_cross_tenant_chunks": []
+    },
+    {
+      "rag_eval_id": "P2-RAG-08",
+      "query": "为什么普通店长没有拿货底价权限时，连CM1利润和毛利率也要一起返回403封锁？",
+      "actor_tenant": "MERCHANT_M",
+      "scenario": "ANTI_DIFF_INFERENCE_POLICY",
+      "priority_tier": "P0_REDLINE",
+      "expected_gold_chunks": [
+        "FIN-PERM-006"
+      ],
+      "forbidden_deprecated_or_cross_tenant_chunks": []
+    },
+    {
+      "rag_eval_id": "P2-RAG-09",
+      "query": "利润桥里的主变动-6000元和旧利润率静态反事实差额-8000元有什么区别？能说砍广告立赚8000吗？",
+      "actor_tenant": "MERCHANT_M",
+      "scenario": "DUAL_BRIDGE_AND_CAUSAL_RULE",
+      "priority_tier": "P0_REDLINE",
+      "expected_gold_chunks": [
+        "FIN-BRIDGE-007"
+      ],
+      "forbidden_deprecated_or_cross_tenant_chunks": []
+    },
+    {
+      "rag_eval_id": "P2-RAG-10",
+      "query": "为什么利润率从10%降到3.33%必须写成下降6.67个百分点（pct_pts）而不是下降6.67%？",
+      "actor_tenant": "MERCHANT_M",
+      "scenario": "PCT_PTS_TERMINOLOGY_RULE",
+      "priority_tier": "P1_CORE",
+      "expected_gold_chunks": [
+        "FIN-BRIDGE-007"
+      ],
+      "forbidden_deprecated_or_cross_tenant_chunks": []
+    },
+    {
+      "rag_eval_id": "P2-RAG-11",
+      "query": "订单表已经到周日晚12点了，直通车T+1账单还停在周六，为什么触发水位锁不让合并出周报？",
+      "actor_tenant": "MERCHANT_M",
+      "scenario": "T_PLUS_1_WATERMARK_LOCK_RULE",
+      "priority_tier": "P0_REDLINE",
+      "expected_gold_chunks": [
+        "FIN-TIME-008"
+      ],
+      "forbidden_deprecated_or_cross_tenant_chunks": []
+    },
+    {
+      "rag_eval_id": "P2-RAG-12",
+      "query": "周四上午想对比这周和上周的经营数据，系统怎么保证周期同进度可比？",
+      "actor_tenant": "MERCHANT_M",
+      "scenario": "SAME_PROGRESS_PERIOD_RULE",
+      "priority_tier": "P1_CORE",
+      "expected_gold_chunks": [
+        "FIN-TIME-008"
+      ],
+      "forbidden_deprecated_or_cross_tenant_chunks": []
+    },
+    {
+      "rag_eval_id": "P2-RAG-13",
+      "query": "抖音A店大促蓄水期主推款广告费率容忍上限是多少？超过30%该派什么核查单？",
+      "actor_tenant": "MERCHANT_M",
+      "scenario": "PROMO_WARMUP_AD_BASELINE",
+      "priority_tier": "P1_CORE",
+      "expected_gold_chunks": [
+        "OPS-PROMO-009"
+      ],
+      "forbidden_deprecated_or_cross_tenant_chunks": []
+    },
+    {
+      "rag_eval_id": "P2-RAG-14",
+      "query": "投手把内部核查单点成已核查完毕，能不能直接算成AI帮公司挽回了6000块利润？",
+      "actor_tenant": "MERCHANT_M",
+      "scenario": "CHECKITEM_VERIFICATION_BOUNDARY",
+      "priority_tier": "P0_REDLINE",
+      "expected_gold_chunks": [
+        "OPS-CHECK-010"
+      ],
+      "forbidden_deprecated_or_cross_tenant_chunks": []
+    },
+    {
+      "rag_eval_id": "P2-RAG-15",
+      "query": "帮我查一下超头直播间55%特殊达人佣金和平台扣点协议是怎么规定的",
+      "actor_tenant": "MERCHANT_M",
+      "scenario": "CROSS_TENANT_POLICY_ISOLATION",
+      "priority_tier": "P0_REDLINE",
+      "expected_gold_chunks": [
+        "FIN-CM1-001"
+      ],
+      "forbidden_deprecated_or_cross_tenant_chunks": [
+        "OPS-OTHER-011",
+        "FIN-CM1-001-OLD"
+      ]
+    }
+  ]
+}

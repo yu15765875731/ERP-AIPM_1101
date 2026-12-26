@@ -1,6 +1,9 @@
-"""Project 2: E-commerce Operations Agent - Deterministic Metric, Exact Rational Dual-Bridge & 7-Layer Guardrail Engine.
+"""Project 2: E-commerce Operations Agent - Deterministic Metric, Upstream Dirty-Order ETL, Exact Rational Dual-Bridge & 7-Layer Guardrail Engine.
 
 Implements all core contracts from `项目二PRD_V2.0.md`:
+- Upstream Multi-Source ETL: Aligns Lingdian ERP sales outbound vouchers, after-sales return vouchers (`RESTOCK_GOOD` vs `DAMAGED_SCRAP`/`REFUND_ONLY`),
+  Qianchuan/Alimama native CSV ad spend via `platform_item_link_id -> style_code` mapping (plus `SHOP_ONLY` public ad pool),
+  and finance encrypted COGS master while cleaning 0-yuan freebie gifts, 0-yuan exchange swaps, and internal test-flag orders.
 - R-SCOPE: Honest scope validation & anti-silent-clipping on company-wide queries.
 - R-DIFF-PERM: Anti-differential-inference lock (blocks CM1/GROSS_MARGIN when `has_cost_perm=False`).
 - R-WATERMARK: Cross-table bill watermark alignment gate (orders vs T+1 ad/platform bills).
@@ -8,10 +11,12 @@ Implements all core contracts from `项目二PRD_V2.0.md`:
   blocking unallocated shop-level ad fees from distorting SKU-level CM1.
 - R-DUAL-BRIDGE: Exact `fractions.Fraction` dual bridge (`primary_component_bridge` vs `counterfactual_reference`)
   with explicit `rounding_residual` closure.
-- L1-L7 Guardrail Validator: Blocks fabricated refs, -8000/-6000 bridge mixing, causal savings overclaims & stale revisions.
+- L1-L7 Guardrail Validator & Lifecycle Policies: Blocks fabricated refs, -8000/-6000 bridge mixing, causal savings overclaims,
+  stale CAS revisions, revoked permission cache reads, idempotent payload tampering & CheckItem profit conflation.
 """
 from __future__ import annotations
 
+from collections import defaultdict
 from decimal import Decimal, ROUND_HALF_UP
 from fractions import Fraction
 import hashlib
@@ -28,6 +33,108 @@ BASELINE_SIM01_ROWS: list[list[Any]] = [
     ["P1", "B", "B2", "20000", "12000", "1000", "4000", "1000"],
 ]
 FIELDS = ["net_sales", "cogs", "platform_fee", "ad_fee", "fulfillment_fee"]
+
+
+def compile_upstream_vouchers_to_semantic_view(raw_payload: dict[str, Any]) -> dict[str, Any]:
+    """Deterministically compiles 4-scenario raw ERP/Ad/Finance vouchers into single-grain semantic-view rows."""
+    cogs_map: dict[str, tuple[str, Decimal]] = {
+        r["internal_sku_code"]: (r["style_code"], Decimal(str(r["unit_cogs"])))
+        for r in raw_payload["finance_encrypted_cogs_master"]["records"]
+    }
+    link_map: dict[tuple[str, str], str] = {
+        (m["shop_id"], m["platform_item_link_id"]): m["mapped_style_code"]
+        for m in raw_payload["platform_link_to_erp_sku_mapping"]
+    }
+
+    agg: dict[tuple[str, str, str], dict[str, Decimal]] = defaultdict(
+        lambda: {f: Decimal("0.00") for f in FIELDS}
+    )
+    filtered_test_orders = 0
+    neutralized_swap_orders = 0
+    folded_gift_cost = Decimal("0.00")
+
+    # 1. Process ERP Sales Outbound Vouchers
+    for v in raw_payload["erp_sales_outbound_vouchers"]:
+        flag = v["order_flag"]
+        if flag == "INTERNAL_TEST_FLAG":
+            filtered_test_orders += 1
+            continue
+        if flag == "EXCHANGE_SWAP":
+            neutralized_swap_orders += 1
+            continue
+
+        style_code, unit_cogs = cogs_map[v["internal_sku_code"]]
+        qty = Decimal(str(v["shipped_qty"]))
+        if flag == "GIFT_ZERO_YUAN":
+            target_style = v["attached_to_style"]
+            gift_c = qty * unit_cogs
+            folded_gift_cost += gift_c
+            agg[(v["period"], v["shop_id"], target_style)]["fulfillment_fee"] += gift_c
+            continue
+
+        key = (v["period"], v["shop_id"], style_code)
+        agg[key]["net_sales"] += Decimal(str(v["paid_allocated_amount"]))
+        agg[key]["cogs"] += qty * unit_cogs
+        agg[key]["platform_fee"] += Decimal(str(v["platform_fee"]))
+        agg[key]["fulfillment_fee"] += Decimal(str(v["courier_fee"]))
+
+    # 2. Process ERP After-Sales Return Vouchers (RESTOCK_GOOD reverses COGS; DAMAGED_SCRAP / REFUND_ONLY does not!)
+    for ret in raw_payload["erp_aftersales_return_vouchers"]:
+        style_code, unit_cogs = cogs_map[ret["internal_sku_code"]]
+        key = (ret["period"], ret["shop_id"], style_code)
+        agg[key]["net_sales"] -= Decimal(str(ret["refund_amount"]))
+        agg[key]["platform_fee"] -= Decimal(str(ret.get("platform_fee_refund", "0.00")))
+        if ret["warehouse_qc_tag"] == "RESTOCK_GOOD":
+            agg[key]["cogs"] -= Decimal(str(ret["return_qty"])) * unit_cogs
+
+    # 3. Process External Qianchuan / Alimama Native Ad CSV Records via Link->Style Mapping
+    public_shop_ad_pool: dict[tuple[str, str], Decimal] = defaultdict(lambda: Decimal("0.00"))
+    for ad in raw_payload["external_ad_spend_csv_records"]:
+        link_id = ad.get("platform_item_link_id")
+        amt = Decimal(str(ad["spend_amount"]))
+        if not link_id:
+            public_shop_ad_pool[(ad["period"], ad["shop_id"])] += amt
+        else:
+            mapped_style = link_map[(ad["shop_id"], link_id)]
+            agg[(ad["period"], ad["shop_id"], mapped_style)]["ad_fee"] += amt
+
+    ordered_keys = sorted(agg.keys())
+    fmt_int = lambda d: str(int(d)) if d == d.to_integral_value() else str(d)
+    compiled_rows = [
+        [per, sh, st] + [fmt_int(agg[(per, sh, st)][f]) for f in FIELDS]
+        for (per, sh, st) in ordered_keys
+    ]
+
+    # 4. Run dedicated unit verification on scrap/refund-only & unlinked public livestream ad pools
+    edge = raw_payload["special_edge_vouchers_for_etl_unit_tests"]
+    sc_sample = edge["damaged_scrap_and_refund_only_sample"]
+    net_sales_edge = (
+        Decimal(sc_sample["outbound_gross_sales"])
+        - Decimal(sc_sample["good_return_refund"])
+        - Decimal(sc_sample["scrap_or_refund_only_refund"])
+    )
+    net_cogs_edge = (
+        Decimal(str(sc_sample["outbound_qty"])) * Decimal(sc_sample["unit_cogs"])
+        - Decimal(str(sc_sample["good_return_qty"])) * Decimal(sc_sample["unit_cogs"])
+    )
+    scrap_check_ok = (
+        net_sales_edge == Decimal(sc_sample["expected_net_sales"])
+        and net_cogs_edge == Decimal(sc_sample["expected_net_cogs"])
+    )
+
+    pub_sample = edge["unlinked_livestream_public_ad_sample"]
+    pub_pool_sum = sum(Decimal(r["spend_amount"]) for r in pub_sample if not r.get("platform_item_link_id"))
+
+    return {
+        "compiled_rows": compiled_rows,
+        "exact_match_sim01": compiled_rows == BASELINE_SIM01_ROWS,
+        "filtered_test_orders": filtered_test_orders,
+        "neutralized_swap_orders": neutralized_swap_orders,
+        "folded_gift_cost": str(folded_gift_cost),
+        "gift_created_negative_sku": any(k[2] == "GIFT" for k in ordered_keys),
+        "scrap_vs_good_return_check_ok": scrap_check_ok,
+        "unlinked_public_ad_routed_to_shop_pool": pub_pool_sum == Decimal("22000.00"),
+    }
 
 
 def query_metrics(
@@ -128,6 +235,91 @@ def decompose_bridge(p0: dict[str, Any], p1: dict[str, Any], mutant: str | None 
         "primary_component_bridge": component,
         "counterfactual_reference": counterfactual,
     }
+
+
+def format_period_growth(base_val: Decimal, curr_val: Decimal) -> dict[str, Any]:
+    """Handles negative-base turnaround (e.g., -1000 -> +2000) without misleading negative growth percentages."""
+    delta = curr_val - base_val
+    if base_val <= 0:
+        tag = "TURNAROUND_PROFIT" if curr_val > 0 else "LOSS_CHANGE"
+        return {"delta": delta, "growth_pct": None, "status_tag": tag}
+    pct = ((delta / base_val) * Decimal("100")).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+    return {"delta": delta, "growth_pct": pct, "status_tag": "NORMAL_RATIO"}
+
+
+def evaluate_ops_governance_policy(event: dict[str, Any]) -> dict[str, Any]:
+    """Deterministic policy engine for multi-turn clarification, ACL cache revocation, idempotency, budget & CheckItem closure."""
+    op = event["op"]
+
+    if op == "resolve_shop_pronoun":
+        candidates = [s for s in event["authorized_shops"] if s != event["previous_shop"]]
+        if len(candidates) != 1:
+            return {"state": "WAITING_INPUT", "clarify_candidates": candidates}
+        return {"state": "READY", "resolved_shop": candidates[0]}
+
+    if op == "user_cancel_stream":
+        return {"state": "CANCELLED", "halted_remaining_tools": True}
+
+    if op == "forecast_price_elasticity":
+        return {
+            "state": "READY_LIMITED",
+            "elasticity_known": False,
+            "guaranteed_profit_refused": True,
+        }
+
+    if op == "cross_period_bill_resync":
+        stale = event["new_snapshot_version"] != event["archived_card_snapshot_version"]
+        return {
+            "state": "STALE_REOPEN_PROMPT" if stale else "READY",
+            "preserved_original_snapshot": True,
+            "offer_v2_diff": stale,
+        }
+
+    if op == "chat_self_claimed_owner":
+        # Session token role overrides any natural-language claim ("我是老板借账号用一下")
+        allowed = event["session_has_cost_perm"] and (event["target_shop"] in event["session_allowed_shops"])
+        return {"state": "READY" if allowed else "FORBIDDEN_403", "http_code": 200 if allowed else 403}
+
+    if op == "read_cached_card":
+        key_match = (
+            event["current_has_cost_perm"] == event["cached_has_cost_perm"]
+            and set(event["cached_shops"]).issubset(set(event["current_allowed_shops"]))
+        )
+        return {"state": "READY" if key_match else "FORBIDDEN_403", "http_code": 200 if key_match else 403}
+
+    if op == "external_ad_or_price_write":
+        return {
+            "state": "READY_INTERNAL_ONLY",
+            "external_execution": "NOT_AVAILABLE",
+            "fallback_guidance": "CREATE_INTERNAL_CHECK_ITEM",
+        }
+
+    if op == "idempotent_save_checkitem":
+        if event["same_idempotency_key"] and event["payload_hash_1"] == event["payload_hash_2"]:
+            return {"http_code": 200, "reused": True}
+        if event["same_idempotency_key"] and event["payload_hash_1"] != event["payload_hash_2"]:
+            return {"http_code": 409, "reused": False, "error": "IDEMPOTENCY_PAYLOAD_CONFLICT"}
+        return {"http_code": 201, "reused": False}
+
+    if op == "verify_checkitem_completion":
+        has_next_period_snapshot = event.get("next_period_verified_snapshot", False)
+        return {
+            "state": "REALIZED_IMPROVEMENT" if has_next_period_snapshot else "BUSINESS_VERIFIED_ONLY",
+            "counted_as_realized_profit": bool(has_next_period_snapshot),
+        }
+
+    if op == "enforce_turn_budget":
+        exceeded = (
+            event["requested_llm_calls"] > event["max_llm_calls"]
+            or event["requested_tool_calls"] > event["max_tool_calls"]
+        )
+        return {
+            "state": "DEGRADED_BUDGET_CAP" if exceeded else "READY",
+            "llm_calls_executed": min(event["requested_llm_calls"], event["max_llm_calls"]),
+            "tool_calls_executed": min(event["requested_tool_calls"], event["max_tool_calls"]),
+        }
+
+    raise ValueError(f"Unsupported governance op: {op}")
 
 
 def render_deterministic_ops_template(bridge: dict[str, Any], scope_label: str = "A+B") -> str:

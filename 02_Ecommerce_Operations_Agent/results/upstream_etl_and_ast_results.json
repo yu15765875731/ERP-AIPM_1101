@@ -1,0 +1,55 @@
+{
+  "total_checks": 12,
+  "passed_checks": 12,
+  "all_passed": true,
+  "checks": [
+    {
+      "check_id": "ETL_01_EXACT_ROLLUP_TO_SIM01_SEMANTIC_VIEW",
+      "passed": true
+    },
+    {
+      "check_id": "ETL_02_FILTER_INTERNAL_TEST_FLAG_ORDERS",
+      "passed": true
+    },
+    {
+      "check_id": "ETL_03_NEUTRALIZE_ZERO_YUAN_EXCHANGE_SWAPS",
+      "passed": true
+    },
+    {
+      "check_id": "ETL_04_FOLD_FREEBIE_COST_NO_NEGATIVE_SKU",
+      "passed": true
+    },
+    {
+      "check_id": "ETL_05_GOOD_RETURN_REVERSES_COGS_SCRAP_DOES_NOT",
+      "passed": true
+    },
+    {
+      "check_id": "ETL_06_UNLINKED_LIVESTREAM_ROUTED_TO_SHOP_POOL",
+      "passed": true
+    },
+    {
+      "check_id": "AST_07_VALID_SEMANTIC_VIEW_SQL_PASSES",
+      "passed": true
+    },
+    {
+      "check_id": "AST_08_BLOCK_RAW_DETAIL_TABLE_CARTESIAN_JOIN",
+      "passed": true
+    },
+    {
+      "check_id": "AST_09_BLOCK_DML_AND_UNION_EXFILTRATION",
+      "passed": true
+    },
+    {
+      "check_id": "AST_10_BLOCK_STORE_MANAGER_COST_DIFF_INFERENCE",
+      "passed": true
+    },
+    {
+      "check_id": "AST_11_BLOCK_UNAUTHORIZED_SHOP_SCOPE",
+      "passed": true
+    },
+    {
+      "check_id": "AST_12_BLOCK_UNREGISTERED_COLD_COLUMN",
+      "passed": true
+    }
+  ]
+}

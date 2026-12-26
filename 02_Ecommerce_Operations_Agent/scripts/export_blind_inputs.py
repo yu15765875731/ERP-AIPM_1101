@@ -1,9 +1,7 @@
-"""Helper script to export label-free JSONL blind inputs for Project 2 external LLM evaluation."""
+"""Exports all label-free blind evaluation JSONL suites for Project 2."""
 import subprocess
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
-
-if __name__ == "__main__":
-    sys.exit(subprocess.call([sys.executable, str(ROOT / "experiments.py"), "--mode", "export_blind"]))
+ROOT = Path(__file__).resolve().parents[1]
+sys.exit(subprocess.call([sys.executable, str(ROOT / "experiments.py"), "--mode", "export_blind"]))

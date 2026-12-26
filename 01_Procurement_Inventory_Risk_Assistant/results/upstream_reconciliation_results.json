@@ -1,0 +1,88 @@
+{
+  "total_checks": 10,
+  "passed_checks": 10,
+  "all_passed": true,
+  "checks": [
+    {
+      "check_id": "STOCK_NET_A001-BLK-L",
+      "passed": true
+    },
+    {
+      "check_id": "STOCK_NET_B205-WHT-M",
+      "passed": true
+    },
+    {
+      "check_id": "STOCK_NET_K302-PARTIAL-M",
+      "passed": true
+    },
+    {
+      "check_id": "PO_THREE_SEGMENT_PO-202611-0881",
+      "passed": true
+    },
+    {
+      "check_id": "STOCKIN_TIME_GUARD_PO-202611-0881",
+      "passed": true
+    },
+    {
+      "check_id": "PO_THREE_SEGMENT_PO-202611-0904",
+      "passed": true
+    },
+    {
+      "check_id": "STOCKIN_TIME_GUARD_PO-202611-0904",
+      "passed": true
+    },
+    {
+      "check_id": "STANDARD_CARTON_CONVERSION",
+      "passed": true
+    },
+    {
+      "check_id": "MISSING_SLA_CONSERVATIVE_FLAG",
+      "passed": true
+    },
+    {
+      "check_id": "WECHAT_EXTRACT_LOCKED_CANDIDATE",
+      "passed": true
+    }
+  ],
+  "compiled_stocks": {
+    "A001-BLK-L@WH-EAST-01": {
+      "tenant_id": "TENANT_FLAGSHIP_A",
+      "warehouse_id": "WH-EAST-01",
+      "warehouse_name": "华东嘉兴主仓",
+      "sku_id": "A001-BLK-L",
+      "sku_name": "重磅纯棉圆领卫衣-黑L",
+      "physical_stock_qty": 165,
+      "order_audit_locked_qty": 30,
+      "qc_frozen_qty": 15,
+      "expected_net_available_qty": 120,
+      "watermark_ts": "2026-11-25T09:00:05+08:00",
+      "computed_net_available_qty": 120
+    },
+    "B205-WHT-M@WH-SOUTH-02": {
+      "tenant_id": "TENANT_FLAGSHIP_A",
+      "warehouse_id": "WH-SOUTH-02",
+      "warehouse_name": "华南佛山快周转仓",
+      "sku_id": "B205-WHT-M",
+      "sku_name": "莫代尔打底T恤-白M",
+      "physical_stock_qty": 62,
+      "order_audit_locked_qty": 18,
+      "qc_frozen_qty": 4,
+      "expected_net_available_qty": 40,
+      "watermark_ts": "2026-11-25T09:00:08+08:00",
+      "computed_net_available_qty": 40
+    },
+    "K302-PARTIAL-M@WH-EAST-01": {
+      "tenant_id": "TENANT_FLAGSHIP_A",
+      "warehouse_id": "WH-EAST-01",
+      "warehouse_name": "华东嘉兴主仓",
+      "sku_id": "K302-PARTIAL-M",
+      "sku_name": "加绒运动长裤-灰M",
+      "physical_stock_qty": 230,
+      "order_audit_locked_qty": 30,
+      "qc_frozen_qty": 20,
+      "expected_net_available_qty": 180,
+      "watermark_ts": "2026-11-25T09:00:10+08:00",
+      "computed_net_available_qty": 180
+    }
+  }
+}

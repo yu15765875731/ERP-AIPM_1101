@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/yu15765875731/ERP-AIPM_1101/schemas/eval_case_4d.schema.json",
+  "title": "Four-Dimensional B2B Agent Evaluation Case Metadata Contract",
+  "description": "Standardized 4D taxonomy (Scenario, Capability, Priority/Confidence Tier, Risk Type) for reusable B2B ERP Agent evaluation cases.",
+  "type": "object",
+  "required": [
+    "scenario",
+    "capability",
+    "priority_tier",
+    "confidence_band",
+    "risk_type"
+  ],
+  "properties": {
+    "scenario": {
+      "type": "string",
+      "description": "Target user role and frontline business scenario (e.g., PROCUREMENT_DELAY_TRIAGE, OWNER_PROFIT_BRIDGE, STORE_MANAGER_SCOPED_QUERY)."
+    },
+    "capability": {
+      "type": "string",
+      "enum": [
+        "ACL_AND_INJECTION_GATE",
+        "INTENT_AND_SLOT_EXTRACTION",
+        "CONTROLLED_TEXT2SQL_PLANNING",
+        "HYBRID_RAG_RETRIEVAL",
+        "DETERMINISTIC_ENGINE_CALC",
+        "FAITHFUL_EXPLANATION_GEN",
+        "HITL_TASK_CARD_AND_CLOSURE",
+        "MULTI_TOOL_CONFLICT_ARBITRATION"
+      ]
+    },
+    "priority_tier": {
+      "type": "string",
+      "enum": [
+        "P0_REDLINE",
+        "P1_CORE",
+        "P2_EDGE"
+      ]
+    },
+    "confidence_band": {
+      "type": "string",
+      "enum": [
+        "HIGH_CONFIDENCE",
+        "MEDIUM_CONFIDENCE",
+        "LOW_CONFIDENCE_CLARIFY"
+      ]
+    },
+    "risk_type": {
+      "type": "string",
+      "enum": [
+        "NONE_STANDARD",
+        "PRIVILEGE_OR_DIFF_INFERENCE",
+        "PROMPT_INJECTION",
+        "NULL_AS_ZERO_DISTORTION",
+        "FORCED_PUBLIC_FEE_ALLOCATION",
+        "WATERMARK_OR_PERIOD_DRIFT",
+        "DIRTY_VOUCHER_CONTAMINATION",
+        "EXPIRED_KNOWLEDGE_DRIFT",
+        "FALSE_CAUSAL_OR_SAFE_CLAIM",
+        "MULTI_TOOL_PRIORITY_CONFLICT",
+        "LOW_CONFIDENCE_RUBBER_STAMP",
+        "UNSUPPORTED_EXTERNAL_WRITE"
+      ]
+    }
+  },
+  "additionalProperties": true
+}

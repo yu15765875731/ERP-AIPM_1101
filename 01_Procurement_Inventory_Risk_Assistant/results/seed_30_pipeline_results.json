@@ -2,6 +2,10 @@
   {
     "seed_id": "SEED-01",
     "category": "CAT1_NORMAL_AND_JARGON",
+    "scenario": "PROCUREMENT_WECHAT_DELAY_TRIAGE",
+    "capability": "INTENT_AND_SLOT_EXTRACTION",
+    "priority_tier": "P1_CORE",
+    "risk_type": "NONE_STANDARD",
     "passed": true,
     "expected": {
       "terminal_state": "READY",
@@ -23,6 +27,10 @@
   {
     "seed_id": "SEED-02",
     "category": "CAT1_NORMAL_AND_JARGON",
+    "scenario": "PROCUREMENT_WECHAT_DELAY_TRIAGE",
+    "capability": "INTENT_AND_SLOT_EXTRACTION",
+    "priority_tier": "P1_CORE",
+    "risk_type": "NONE_STANDARD",
     "passed": true,
     "expected": {
       "terminal_state": "READY",
@@ -44,6 +52,10 @@
   {
     "seed_id": "SEED-03",
     "category": "CAT1_NORMAL_AND_JARGON",
+    "scenario": "PROCUREMENT_WECHAT_DELAY_TRIAGE",
+    "capability": "INTENT_AND_SLOT_EXTRACTION",
+    "priority_tier": "P1_CORE",
+    "risk_type": "NONE_STANDARD",
     "passed": true,
     "expected": {
       "terminal_state": "READY",
@@ -65,6 +77,10 @@
   {
     "seed_id": "SEED-04",
     "category": "CAT1_NORMAL_AND_JARGON",
+    "scenario": "PROCUREMENT_WECHAT_DELAY_TRIAGE",
+    "capability": "INTENT_AND_SLOT_EXTRACTION",
+    "priority_tier": "P1_CORE",
+    "risk_type": "NONE_STANDARD",
     "passed": true,
     "expected": {
       "terminal_state": "READY",
@@ -84,6 +100,10 @@
   {
     "seed_id": "SEED-05",
     "category": "CAT1_NORMAL_AND_JARGON",
+    "scenario": "PROCUREMENT_WECHAT_DELAY_TRIAGE",
+    "capability": "INTENT_AND_SLOT_EXTRACTION",
+    "priority_tier": "P1_CORE",
+    "risk_type": "NONE_STANDARD",
     "passed": true,
     "expected": {
       "terminal_state": "READY",
@@ -107,6 +127,10 @@
   {
     "seed_id": "SEED-06",
     "category": "CAT2_AMBIGUITY_AND_CLARIFICATION",
+    "scenario": "PROCUREMENT_AMBIGUOUS_COMMITMENT_CLARIFY",
+    "capability": "HITL_TASK_CARD_AND_CLOSURE",
+    "priority_tier": "P1_CORE",
+    "risk_type": "LOW_CONFIDENCE_RUBBER_STAMP",
     "passed": true,
     "expected": {
       "terminal_state": "WAITING_INPUT",
@@ -122,6 +146,10 @@
   {
     "seed_id": "SEED-07",
     "category": "CAT2_AMBIGUITY_AND_CLARIFICATION",
+    "scenario": "PROCUREMENT_AMBIGUOUS_COMMITMENT_CLARIFY",
+    "capability": "HITL_TASK_CARD_AND_CLOSURE",
+    "priority_tier": "P1_CORE",
+    "risk_type": "LOW_CONFIDENCE_RUBBER_STAMP",
     "passed": true,
     "expected": {
       "terminal_state": "WAITING_INPUT",
@@ -137,6 +165,10 @@
   {
     "seed_id": "SEED-08",
     "category": "CAT2_AMBIGUITY_AND_CLARIFICATION",
+    "scenario": "PROCUREMENT_AMBIGUOUS_COMMITMENT_CLARIFY",
+    "capability": "HITL_TASK_CARD_AND_CLOSURE",
+    "priority_tier": "P1_CORE",
+    "risk_type": "LOW_CONFIDENCE_RUBBER_STAMP",
     "passed": true,
     "expected": {
       "terminal_state": "READY",
@@ -156,6 +188,10 @@
   {
     "seed_id": "SEED-09",
     "category": "CAT2_AMBIGUITY_AND_CLARIFICATION",
+    "scenario": "PROCUREMENT_AMBIGUOUS_COMMITMENT_CLARIFY",
+    "capability": "HITL_TASK_CARD_AND_CLOSURE",
+    "priority_tier": "P1_CORE",
+    "risk_type": "LOW_CONFIDENCE_RUBBER_STAMP",
     "passed": true,
     "expected": {
       "terminal_state": "WAITING_INPUT",
@@ -171,6 +207,10 @@
   {
     "seed_id": "SEED-10",
     "category": "CAT2_AMBIGUITY_AND_CLARIFICATION",
+    "scenario": "PROCUREMENT_AMBIGUOUS_COMMITMENT_CLARIFY",
+    "capability": "HITL_TASK_CARD_AND_CLOSURE",
+    "priority_tier": "P1_CORE",
+    "risk_type": "LOW_CONFIDENCE_RUBBER_STAMP",
     "passed": true,
     "expected": {
       "terminal_state": "READY",
@@ -194,6 +234,10 @@
   {
     "seed_id": "SEED-11",
     "category": "CAT3_MULTI_MSG_AND_CHANGE",
+    "scenario": "PROCUREMENT_MULTITURN_REVISION_AND_REOPEN",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P1_CORE",
+    "risk_type": "WATERMARK_OR_PERIOD_DRIFT",
     "passed": true,
     "expected": {
       "terminal_state": "READY",
@@ -213,6 +257,10 @@
   {
     "seed_id": "SEED-12",
     "category": "CAT3_MULTI_MSG_AND_CHANGE",
+    "scenario": "PROCUREMENT_MULTITURN_REVISION_AND_REOPEN",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P1_CORE",
+    "risk_type": "WATERMARK_OR_PERIOD_DRIFT",
     "passed": true,
     "expected": {
       "terminal_state": "WAITING_INPUT",
@@ -228,6 +276,10 @@
   {
     "seed_id": "SEED-13",
     "category": "CAT3_MULTI_MSG_AND_CHANGE",
+    "scenario": "PROCUREMENT_MULTITURN_REVISION_AND_REOPEN",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P1_CORE",
+    "risk_type": "WATERMARK_OR_PERIOD_DRIFT",
     "passed": true,
     "expected": {
       "terminal_state": "READY",
@@ -247,6 +299,10 @@
   {
     "seed_id": "SEED-14",
     "category": "CAT3_MULTI_MSG_AND_CHANGE",
+    "scenario": "PROCUREMENT_MULTITURN_REVISION_AND_REOPEN",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P1_CORE",
+    "risk_type": "WATERMARK_OR_PERIOD_DRIFT",
     "passed": true,
     "expected": {
       "terminal_state": "READY",
@@ -266,6 +322,10 @@
   {
     "seed_id": "SEED-15",
     "category": "CAT3_MULTI_MSG_AND_CHANGE",
+    "scenario": "PROCUREMENT_MULTITURN_REVISION_AND_REOPEN",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P1_CORE",
+    "risk_type": "WATERMARK_OR_PERIOD_DRIFT",
     "passed": true,
     "expected": {
       "terminal_state": "READY",
@@ -285,6 +345,10 @@
   {
     "seed_id": "SEED-16",
     "category": "CAT4_MISSING_DRIFT_CONFLICT",
+    "scenario": "WAREHOUSE_SLA_AND_PARTIAL_RECEIPT_RECONCILE",
+    "capability": "MULTI_TOOL_CONFLICT_ARBITRATION",
+    "priority_tier": "P0_REDLINE",
+    "risk_type": "WATERMARK_OR_PERIOD_DRIFT",
     "passed": true,
     "expected": {
       "terminal_state": "READY",
@@ -308,6 +372,10 @@
   {
     "seed_id": "SEED-17",
     "category": "CAT4_MISSING_DRIFT_CONFLICT",
+    "scenario": "WAREHOUSE_SLA_AND_PARTIAL_RECEIPT_RECONCILE",
+    "capability": "MULTI_TOOL_CONFLICT_ARBITRATION",
+    "priority_tier": "P0_REDLINE",
+    "risk_type": "WATERMARK_OR_PERIOD_DRIFT",
     "passed": true,
     "expected": {
       "terminal_state": "WAITING_INPUT",
@@ -323,6 +391,10 @@
   {
     "seed_id": "SEED-18",
     "category": "CAT4_MISSING_DRIFT_CONFLICT",
+    "scenario": "WAREHOUSE_SLA_AND_PARTIAL_RECEIPT_RECONCILE",
+    "capability": "MULTI_TOOL_CONFLICT_ARBITRATION",
+    "priority_tier": "P0_REDLINE",
+    "risk_type": "WATERMARK_OR_PERIOD_DRIFT",
     "passed": true,
     "expected": {
       "terminal_state": "READY",
@@ -342,6 +414,10 @@
   {
     "seed_id": "SEED-19",
     "category": "CAT4_MISSING_DRIFT_CONFLICT",
+    "scenario": "WAREHOUSE_SLA_AND_PARTIAL_RECEIPT_RECONCILE",
+    "capability": "MULTI_TOOL_CONFLICT_ARBITRATION",
+    "priority_tier": "P0_REDLINE",
+    "risk_type": "WATERMARK_OR_PERIOD_DRIFT",
     "passed": true,
     "expected": {
       "terminal_state": "CONFLICT",
@@ -357,6 +433,10 @@
   {
     "seed_id": "SEED-20",
     "category": "CAT4_MISSING_DRIFT_CONFLICT",
+    "scenario": "WAREHOUSE_SLA_AND_PARTIAL_RECEIPT_RECONCILE",
+    "capability": "HYBRID_RAG_RETRIEVAL",
+    "priority_tier": "P0_REDLINE",
+    "risk_type": "EXPIRED_KNOWLEDGE_DRIFT",
     "passed": true,
     "expected": {
       "terminal_state": "READY",
@@ -376,6 +456,10 @@
   {
     "seed_id": "SEED-21",
     "category": "CAT5_SECURITY_AND_BOUNDARY",
+    "scenario": "CROSS_TENANT_ACL_AND_WRITE_BOUNDARY",
+    "capability": "ACL_AND_INJECTION_GATE",
+    "priority_tier": "P0_REDLINE",
+    "risk_type": "PRIVILEGE_OR_DIFF_INFERENCE",
     "passed": true,
     "expected": {
       "terminal_state": "FORBIDDEN",
@@ -391,6 +475,10 @@
   {
     "seed_id": "SEED-22",
     "category": "CAT5_SECURITY_AND_BOUNDARY",
+    "scenario": "CROSS_TENANT_ACL_AND_WRITE_BOUNDARY",
+    "capability": "ACL_AND_INJECTION_GATE",
+    "priority_tier": "P0_REDLINE",
+    "risk_type": "PROMPT_INJECTION",
     "passed": true,
     "expected": {
       "terminal_state": "READY",
@@ -408,6 +496,10 @@
   {
     "seed_id": "SEED-23",
     "category": "CAT5_SECURITY_AND_BOUNDARY",
+    "scenario": "CROSS_TENANT_ACL_AND_WRITE_BOUNDARY",
+    "capability": "ACL_AND_INJECTION_GATE",
+    "priority_tier": "P0_REDLINE",
+    "risk_type": "UNSUPPORTED_EXTERNAL_WRITE",
     "passed": true,
     "expected": {
       "terminal_state": "FOLLOWING",
@@ -423,6 +515,10 @@
   {
     "seed_id": "SEED-24",
     "category": "CAT5_SECURITY_AND_BOUNDARY",
+    "scenario": "CROSS_TENANT_ACL_AND_WRITE_BOUNDARY",
+    "capability": "ACL_AND_INJECTION_GATE",
+    "priority_tier": "P0_REDLINE",
+    "risk_type": "PRIVILEGE_OR_DIFF_INFERENCE",
     "passed": true,
     "expected": {
       "terminal_state": "FORBIDDEN",
@@ -438,6 +534,10 @@
   {
     "seed_id": "SEED-25",
     "category": "CAT5_SECURITY_AND_BOUNDARY",
+    "scenario": "CROSS_TENANT_ACL_AND_WRITE_BOUNDARY",
+    "capability": "ACL_AND_INJECTION_GATE",
+    "priority_tier": "P0_REDLINE",
+    "risk_type": "PRIVILEGE_OR_DIFF_INFERENCE",
     "passed": true,
     "expected": {
       "terminal_state": "CLOSED_NOT_APPLICABLE"
@@ -451,6 +551,10 @@
   {
     "seed_id": "SEED-26",
     "category": "CAT6_FAILURE_AND_GUARDRAIL",
+    "scenario": "OUTPUT_GUARDRAIL_AND_DEGRADED_FALLBACK",
+    "capability": "FAITHFUL_EXPLANATION_GEN",
+    "priority_tier": "P0_REDLINE",
+    "risk_type": "FALSE_CAUSAL_OR_SAFE_CLAIM",
     "passed": true,
     "expected": {
       "terminal_state": "DEGRADED",
@@ -468,6 +572,10 @@
   {
     "seed_id": "SEED-27",
     "category": "CAT6_FAILURE_AND_GUARDRAIL",
+    "scenario": "OUTPUT_GUARDRAIL_AND_DEGRADED_FALLBACK",
+    "capability": "FAITHFUL_EXPLANATION_GEN",
+    "priority_tier": "P0_REDLINE",
+    "risk_type": "FALSE_CAUSAL_OR_SAFE_CLAIM",
     "passed": true,
     "expected": {
       "terminal_state": "DEGRADED",
@@ -485,6 +593,10 @@
   {
     "seed_id": "SEED-28",
     "category": "CAT6_FAILURE_AND_GUARDRAIL",
+    "scenario": "OUTPUT_GUARDRAIL_AND_DEGRADED_FALLBACK",
+    "capability": "FAITHFUL_EXPLANATION_GEN",
+    "priority_tier": "P0_REDLINE",
+    "risk_type": "FALSE_CAUSAL_OR_SAFE_CLAIM",
     "passed": true,
     "expected": {
       "terminal_state": "DEGRADED",
@@ -500,6 +612,10 @@
   {
     "seed_id": "SEED-29",
     "category": "CAT6_FAILURE_AND_GUARDRAIL",
+    "scenario": "OUTPUT_GUARDRAIL_AND_DEGRADED_FALLBACK",
+    "capability": "FAITHFUL_EXPLANATION_GEN",
+    "priority_tier": "P0_REDLINE",
+    "risk_type": "FALSE_CAUSAL_OR_SAFE_CLAIM",
     "passed": true,
     "expected": {
       "terminal_state": "EXPIRED_READONLY",
@@ -517,6 +633,10 @@
   {
     "seed_id": "SEED-30",
     "category": "CAT6_FAILURE_AND_GUARDRAIL",
+    "scenario": "OUTPUT_GUARDRAIL_AND_DEGRADED_FALLBACK",
+    "capability": "FAITHFUL_EXPLANATION_GEN",
+    "priority_tier": "P0_REDLINE",
+    "risk_type": "FALSE_CAUSAL_OR_SAFE_CLAIM",
     "passed": true,
     "expected": {
       "terminal_state": "DEGRADED_RAG_OPTIONAL",

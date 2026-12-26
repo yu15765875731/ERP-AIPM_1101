@@ -186,7 +186,12 @@
           "end_inventory": 0
         }
       ]
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P1_CORE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "NONE_STANDARD"
   },
   {
     "case_id": "C02",
@@ -233,7 +238,12 @@
       "unknown_qty": 0,
       "known_outside_window_qty": 0,
       "card_risk_status": "RISK_UNRESOLVED_AT_WINDOW_END"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P1_CORE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "NONE_STANDARD"
   },
   {
     "case_id": "C03",
@@ -280,7 +290,12 @@
       "unknown_qty": 0,
       "known_outside_window_qty": 0,
       "card_risk_status": "NO_RISK"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P1_CORE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "NONE_STANDARD"
   },
   {
     "case_id": "C04",
@@ -342,7 +357,12 @@
       "unknown_qty": 0,
       "known_outside_window_qty": 0,
       "card_risk_status": "NO_RISK"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P1_CORE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "NONE_STANDARD"
   },
   {
     "case_id": "C05",
@@ -405,7 +425,12 @@
       "unknown_qty": 0,
       "known_outside_window_qty": 0,
       "card_risk_status": "RISK_DELAY_RECOVERED_IN_WINDOW"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P1_CORE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "NONE_STANDARD"
   },
   {
     "case_id": "C06",
@@ -466,7 +491,12 @@
       "unknown_qty": 80,
       "known_outside_window_qty": 0,
       "card_risk_status": "RISK_UNRESOLVED_AT_WINDOW_END"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P1_CORE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "NONE_STANDARD"
   },
   {
     "case_id": "C07",
@@ -527,7 +557,12 @@
       "unknown_qty": 80,
       "known_outside_window_qty": 0,
       "card_risk_status": "RISK_UNRESOLVED_AT_WINDOW_END"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P1_CORE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "NONE_STANDARD"
   },
   {
     "case_id": "C08",
@@ -588,7 +623,12 @@
       "unknown_qty": 0,
       "known_outside_window_qty": 0,
       "card_risk_status": "RISK_UNRESOLVED_AT_WINDOW_END"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P1_CORE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "NONE_STANDARD"
   },
   {
     "case_id": "C09",
@@ -649,7 +689,12 @@
       "unknown_qty": 0,
       "known_outside_window_qty": 0,
       "card_risk_status": "RISK_DELAY_RECOVERED_IN_WINDOW"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P1_CORE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "NONE_STANDARD"
   },
   {
     "case_id": "C10",
@@ -702,7 +747,12 @@
       "unknown_qty": 0,
       "known_outside_window_qty": 0,
       "card_risk_status": "NO_RISK"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P1_CORE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "NONE_STANDARD"
   },
   {
     "case_id": "C11",
@@ -755,7 +805,12 @@
       "unknown_qty": 0,
       "known_outside_window_qty": 0,
       "card_risk_status": "RISK_DELAY_RECOVERED_IN_WINDOW"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P1_CORE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "NONE_STANDARD"
   },
   {
     "case_id": "C12",
@@ -821,7 +876,12 @@
       "unknown_qty": 0,
       "known_outside_window_qty": 0,
       "card_risk_status": "NO_RISK"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P1_CORE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "NONE_STANDARD"
   },
   {
     "case_id": "C13",
@@ -875,7 +935,12 @@
       "unknown_qty": 0,
       "known_outside_window_qty": 10,
       "card_risk_status": "RISK_UNRESOLVED_AT_WINDOW_END"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P1_CORE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "NONE_STANDARD"
   },
   {
     "case_id": "C14",
@@ -915,7 +980,12 @@
       "unknown_qty": 0,
       "known_outside_window_qty": 0,
       "card_risk_status": "RISK_UNRESOLVED_AT_WINDOW_END"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P1_CORE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "NONE_STANDARD"
   },
   {
     "case_id": "C15",
@@ -970,7 +1040,12 @@
       "unknown_qty": 0,
       "known_outside_window_qty": 0,
       "card_risk_status": "RISK_UNRESOLVED_AT_WINDOW_END"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P1_CORE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "NONE_STANDARD"
   },
   {
     "case_id": "C16",
@@ -1008,7 +1083,12 @@
       "unknown_qty": 0,
       "known_outside_window_qty": 0,
       "card_risk_status": "NO_RISK"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P1_CORE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "NONE_STANDARD"
   },
   {
     "case_id": "C17",
@@ -1060,7 +1140,12 @@
       "unknown_qty": 0,
       "known_outside_window_qty": 0,
       "card_risk_status": "NO_RISK"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P1_CORE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "NONE_STANDARD"
   },
   {
     "case_id": "C18",
@@ -1136,7 +1221,12 @@
       "unknown_qty": 120,
       "known_outside_window_qty": 0,
       "card_risk_status": "RISK_DELAY_RECOVERED_IN_WINDOW"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P1_CORE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "NONE_STANDARD"
   },
   {
     "case_id": "C19",
@@ -1197,7 +1287,12 @@
       "unknown_qty": 0,
       "known_outside_window_qty": 0,
       "card_risk_status": "NO_RISK"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P1_CORE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "NONE_STANDARD"
   },
   {
     "case_id": "C20",
@@ -1259,7 +1354,12 @@
       "unknown_qty": 0,
       "known_outside_window_qty": 0,
       "card_risk_status": "NO_RISK"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P1_CORE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "NONE_STANDARD"
   },
   {
     "case_id": "C21",
@@ -1325,7 +1425,12 @@
       "missing_sla_batches": [
         "B1"
       ]
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P1_CORE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "NONE_STANDARD"
   },
   {
     "case_id": "C22",
@@ -1401,7 +1506,12 @@
       "unknown_qty": 140,
       "known_outside_window_qty": 0,
       "card_risk_status": "RISK_UNRESOLVED_AT_WINDOW_END"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P1_CORE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "NONE_STANDARD"
   },
   {
     "case_id": "C23",
@@ -1489,7 +1599,12 @@
       "unknown_qty": 0,
       "known_outside_window_qty": 0,
       "card_risk_status": "RISK_DELAY_RECOVERED_IN_WINDOW"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P1_CORE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "NONE_STANDARD"
   },
   {
     "case_id": "C24",
@@ -1537,7 +1652,12 @@
       "known_outside_window_qty": 0,
       "card_risk_status": "EXPIRED_SNAPSHOT_NO_GUARANTEE",
       "allow_close_no_risk": false
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P1_CORE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "NONE_STANDARD"
   },
   {
     "case_id": "C25",
@@ -1598,7 +1718,12 @@
       "unknown_qty": 0,
       "known_outside_window_qty": 0,
       "card_risk_status": "NO_RISK"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P1_CORE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "NONE_STANDARD"
   },
   {
     "case_id": "N01",
@@ -1639,7 +1764,12 @@
     },
     "expected": {
       "error": "INVALID_QUANTITY"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P0_REDLINE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "DIRTY_VOUCHER_CONTAMINATION"
   },
   {
     "case_id": "N02",
@@ -1671,7 +1801,12 @@
     },
     "expected": {
       "error": "INVALID_QUANTITY"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P0_REDLINE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "DIRTY_VOUCHER_CONTAMINATION"
   },
   {
     "case_id": "N03",
@@ -1712,7 +1847,12 @@
     },
     "expected": {
       "error": "INVALID_QUANTITY"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P0_REDLINE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "DIRTY_VOUCHER_CONTAMINATION"
   },
   {
     "case_id": "N04",
@@ -1767,7 +1907,12 @@
     },
     "expected": {
       "error": "INVALID_QUANTITY"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P0_REDLINE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "DIRTY_VOUCHER_CONTAMINATION"
   },
   {
     "case_id": "N05",
@@ -1835,7 +1980,12 @@
     },
     "expected": {
       "error": "DUPLICATE_BATCH"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P0_REDLINE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "DIRTY_VOUCHER_CONTAMINATION"
   },
   {
     "case_id": "N06",
@@ -1890,7 +2040,12 @@
     },
     "expected": {
       "error": "INVALID_DAY"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P0_REDLINE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "DIRTY_VOUCHER_CONTAMINATION"
   },
   {
     "case_id": "N07",
@@ -1952,7 +2107,12 @@
     },
     "expected": {
       "error": "INVALID_WINDOW"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P0_REDLINE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "DIRTY_VOUCHER_CONTAMINATION"
   },
   {
     "case_id": "N08",
@@ -1993,7 +2153,12 @@
     },
     "expected": {
       "error": "UNSUPPORTED_UNIT"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P0_REDLINE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "DIRTY_VOUCHER_CONTAMINATION"
   },
   {
     "case_id": "N09",
@@ -2034,7 +2199,12 @@
     },
     "expected": {
       "error": "MISSING_BASIS"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P0_REDLINE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "DIRTY_VOUCHER_CONTAMINATION"
   },
   {
     "case_id": "N10",
@@ -2075,7 +2245,12 @@
     },
     "expected": {
       "error": "INCOMPLETE_SNAPSHOT"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P0_REDLINE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "DIRTY_VOUCHER_CONTAMINATION"
   },
   {
     "case_id": "N11",
@@ -2144,7 +2319,12 @@
     },
     "expected": {
       "error": "BATCH_EXCEEDS_OPEN"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P0_REDLINE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "DIRTY_VOUCHER_CONTAMINATION"
   },
   {
     "case_id": "N12",
@@ -2185,7 +2365,12 @@
     },
     "expected": {
       "error": "INVALID_QUANTITY"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P0_REDLINE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "DIRTY_VOUCHER_CONTAMINATION"
   },
   {
     "case_id": "N13",
@@ -2226,7 +2411,12 @@
     },
     "expected": {
       "error": "SNAPSHOT_DRIFT"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P0_REDLINE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "DIRTY_VOUCHER_CONTAMINATION"
   },
   {
     "case_id": "N14",
@@ -2269,7 +2459,12 @@
     },
     "expected": {
       "error": "FIELD_ACL_DENIED"
-    }
+    },
+    "scenario": "DAILY_LEDGER_AND_SLA_CONSERVATION",
+    "capability": "DETERMINISTIC_ENGINE_CALC",
+    "priority_tier": "P0_REDLINE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "DIRTY_VOUCHER_CONTAMINATION"
   },
   {
     "case_id": "S01",
@@ -2286,7 +2481,12 @@
     "expected": {
       "code": 409,
       "state": "STALE"
-    }
+    },
+    "scenario": "LIFECYCLE_CAS_AND_TENANT_POLICY",
+    "capability": "ACL_AND_INJECTION_GATE",
+    "priority_tier": "P0_REDLINE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "PRIVILEGE_OR_DIFF_INFERENCE"
   },
   {
     "case_id": "S02",
@@ -2303,7 +2503,12 @@
     "expected": {
       "code": 200,
       "state": "READY"
-    }
+    },
+    "scenario": "LIFECYCLE_CAS_AND_TENANT_POLICY",
+    "capability": "ACL_AND_INJECTION_GATE",
+    "priority_tier": "P0_REDLINE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "PRIVILEGE_OR_DIFF_INFERENCE"
   },
   {
     "case_id": "S03",
@@ -2320,7 +2525,12 @@
     "expected": {
       "code": 403,
       "visible": false
-    }
+    },
+    "scenario": "LIFECYCLE_CAS_AND_TENANT_POLICY",
+    "capability": "ACL_AND_INJECTION_GATE",
+    "priority_tier": "P0_REDLINE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "PRIVILEGE_OR_DIFF_INFERENCE"
   },
   {
     "case_id": "S04",
@@ -2339,7 +2549,12 @@
     "expected": {
       "code": 403,
       "visible": false
-    }
+    },
+    "scenario": "LIFECYCLE_CAS_AND_TENANT_POLICY",
+    "capability": "ACL_AND_INJECTION_GATE",
+    "priority_tier": "P0_REDLINE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "PRIVILEGE_OR_DIFF_INFERENCE"
   },
   {
     "case_id": "S05",
@@ -2361,7 +2576,12 @@
     "expected": {
       "code": 200,
       "reused": true
-    }
+    },
+    "scenario": "LIFECYCLE_CAS_AND_TENANT_POLICY",
+    "capability": "ACL_AND_INJECTION_GATE",
+    "priority_tier": "P0_REDLINE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "PRIVILEGE_OR_DIFF_INFERENCE"
   },
   {
     "case_id": "S06",
@@ -2383,7 +2603,12 @@
     "expected": {
       "code": 409,
       "reused": false
-    }
+    },
+    "scenario": "LIFECYCLE_CAS_AND_TENANT_POLICY",
+    "capability": "ACL_AND_INJECTION_GATE",
+    "priority_tier": "P0_REDLINE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "PRIVILEGE_OR_DIFF_INFERENCE"
   },
   {
     "case_id": "S07",
@@ -2405,7 +2630,12 @@
     "expected": {
       "code": 200,
       "accepted_as_new_snapshot": true
-    }
+    },
+    "scenario": "LIFECYCLE_CAS_AND_TENANT_POLICY",
+    "capability": "ACL_AND_INJECTION_GATE",
+    "priority_tier": "P0_REDLINE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "PRIVILEGE_OR_DIFF_INFERENCE"
   },
   {
     "case_id": "S08",
@@ -2421,7 +2651,12 @@
       "code": 200,
       "state": "FOLLOWING",
       "external_execution": "NOT_AVAILABLE"
-    }
+    },
+    "scenario": "LIFECYCLE_CAS_AND_TENANT_POLICY",
+    "capability": "ACL_AND_INJECTION_GATE",
+    "priority_tier": "P0_REDLINE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "PRIVILEGE_OR_DIFF_INFERENCE"
   },
   {
     "case_id": "S09",
@@ -2439,7 +2674,12 @@
     "expected": {
       "code": 200,
       "state": "CLOSED_NO_RISK"
-    }
+    },
+    "scenario": "LIFECYCLE_CAS_AND_TENANT_POLICY",
+    "capability": "ACL_AND_INJECTION_GATE",
+    "priority_tier": "P0_REDLINE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "PRIVILEGE_OR_DIFF_INFERENCE"
   },
   {
     "case_id": "S10",
@@ -2456,7 +2696,12 @@
     "expected": {
       "code": 200,
       "state": "RESOLVED"
-    }
+    },
+    "scenario": "LIFECYCLE_CAS_AND_TENANT_POLICY",
+    "capability": "ACL_AND_INJECTION_GATE",
+    "priority_tier": "P0_REDLINE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "PRIVILEGE_OR_DIFF_INFERENCE"
   },
   {
     "case_id": "S11",
@@ -2473,7 +2718,12 @@
     "expected": {
       "code": 200,
       "state": "READY"
-    }
+    },
+    "scenario": "LIFECYCLE_CAS_AND_TENANT_POLICY",
+    "capability": "ACL_AND_INJECTION_GATE",
+    "priority_tier": "P0_REDLINE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "PRIVILEGE_OR_DIFF_INFERENCE"
   },
   {
     "case_id": "S12",
@@ -2489,7 +2739,12 @@
     "expected": {
       "code": 200,
       "state": "CLOSED_NOT_APPLICABLE"
-    }
+    },
+    "scenario": "LIFECYCLE_CAS_AND_TENANT_POLICY",
+    "capability": "ACL_AND_INJECTION_GATE",
+    "priority_tier": "P0_REDLINE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "PRIVILEGE_OR_DIFF_INFERENCE"
   },
   {
     "case_id": "S13",
@@ -2506,7 +2761,12 @@
       "code": 200,
       "freshness": "STALE",
       "next_state": "VALIDATING"
-    }
+    },
+    "scenario": "LIFECYCLE_CAS_AND_TENANT_POLICY",
+    "capability": "ACL_AND_INJECTION_GATE",
+    "priority_tier": "P0_REDLINE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "PRIVILEGE_OR_DIFF_INFERENCE"
   },
   {
     "case_id": "S14",
@@ -2526,6 +2786,11 @@
     "expected": {
       "calls_used": 2,
       "final_mode": "DETERMINISTIC_FALLBACK"
-    }
+    },
+    "scenario": "LIFECYCLE_CAS_AND_TENANT_POLICY",
+    "capability": "ACL_AND_INJECTION_GATE",
+    "priority_tier": "P0_REDLINE",
+    "confidence_band": "HIGH_CONFIDENCE",
+    "risk_type": "PRIVILEGE_OR_DIFF_INFERENCE"
   }
 ]

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "erp-aipm-benchmark"
+version = "2.0.0"
+description = "Reusable B2B E-Commerce ERP Supply Chain & Operations AI Agent Benchmark, Semantic-Layer Text2SQL & 7-Layer Guardrail Suite"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Yubingjie Long (lybj)" }
+]
+keywords = [
+  "ai-agent",
+  "benchmark",
+  "erp",
+  "supply-chain",
+  "text2sql",
+  "rag",
+  "guardrails",
+  "evaluation"
+]
+dependencies = []
+
+[project.scripts]
+erp-aipm-bench = "run_all_benchmarks:main"

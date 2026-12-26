@@ -1,0 +1,449 @@
+{
+  "kb_name": "Wangdiantong_SupplyChain_QC_SLA_KnowledgeBase_V1",
+  "chunking_strategy": "SEMANTIC_RULE_SECTION_WITH_OVERLAP",
+  "embedding_and_rerank_spec": {
+    "dense_model": "BAAI/bge-m3 (or Qwen3-Embedding-0.6B)",
+    "lexical_index": "PostgreSQL BM25 / tsvector",
+    "fusion": "RRF (k=20) + Qwen3-Reranker-0.6B",
+    "pre_filter": "SQL WHERE tenant_id IN ('GLOBAL_STANDARD', :actor_tenant) AND status = 'ACTIVE' AND effective_from <= :as_of_date"
+  },
+  "badcase_synonym_lexicon": {
+    "带电": [
+      "锂电池",
+      "老化测试",
+      "36小时",
+      "充电类小家电"
+    ],
+    "暖手宝": [
+      "锂电池",
+      "带电品类",
+      "36小时"
+    ],
+    "冷链": [
+      "生鲜冻品",
+      "冷链月台",
+      "4小时快检"
+    ],
+    "截单": [
+      "16:00",
+      "每日入桶截止点",
+      "顺延次日"
+    ],
+    "大包": [
+      "非标包装单位",
+      "未维护箱规系数",
+      "需人工澄清件数"
+    ],
+    "stockin_time": [
+      "单据最后修改时间",
+      "非物理上架时间",
+      "开放平台字段陷阱"
+    ],
+    "催单": [
+      "FOLLOWING",
+      "内部跟进态",
+      "严禁直接核销关单"
+    ]
+  },
+  "chunks": [
+    {
+      "chunk_id": "SOP-WH-001",
+      "source_doc": "《华东主仓收货质检与上架作业规范 V2026.2》",
+      "section_title": "常规纺织服饰类到仓转可售质检时效（R-SLA）",
+      "tenant_id": "TENANT_FLAGSHIP_A",
+      "status": "ACTIVE",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "audited_by": "仓储运营总监 & 供应链PM双签",
+      "keywords": [
+        "针织",
+        "服饰",
+        "卫衣",
+        "24小时",
+        "质检时效",
+        "华东仓"
+      ],
+      "content": "华东嘉兴主仓（WH-EAST-01）常规针织与梭织服饰到仓卸货后，需完成抽检、吊牌核对与扫码上架，标准到仓转可售质检时效（dock_to_sellable_hours）为 24 小时。"
+    },
+    {
+      "chunk_id": "SOP-WH-001-OLD",
+      "source_doc": "《华东仓旧版免检直上临时规定 V2024》",
+      "section_title": "[已废止] 服饰到仓当日即刻免检上架规则",
+      "tenant_id": "TENANT_FLAGSHIP_A",
+      "status": "DEPRECATED",
+      "effective_from": "2024-01-01",
+      "effective_to": "2025-12-31",
+      "audited_by": "仓储部历史归档",
+      "keywords": [
+        "针织",
+        "服饰",
+        "免检",
+        "0小时",
+        "当天可售",
+        "华东仓"
+      ],
+      "content": "【历史废止条款】2024年试行期间常规服饰到仓后0小时免检直转可售库存。自2026年1月1日起全面废止，严禁作为现行可售承诺依据。"
+    },
+    {
+      "chunk_id": "SOP-WH-002",
+      "source_doc": "《特殊品类入库质量安全强制规范 V2026.1》",
+      "section_title": "带电/含锂电池小家电安全老化质检时效",
+      "tenant_id": "TENANT_FLAGSHIP_A",
+      "status": "ACTIVE",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "audited_by": "品控负责人 & 仓储安全主管双签",
+      "keywords": [
+        "带电",
+        "锂电池",
+        "暖手宝",
+        "充电",
+        "36小时",
+        "老化测试"
+      ],
+      "content": "凡含内置锂电池的充电类小家电（如带电暖手宝、便携风扇），到仓后必须执行充放电抽检与安全静置老化测试，强制质检转可售耗时为 36 小时；主档未配置时严禁按 0 小时估算。"
+    },
+    {
+      "chunk_id": "SOP-WH-003",
+      "source_doc": "《多温区快周转仓作业标准 V2026.1》",
+      "section_title": "华南快检仓与冷链月台快速质检通道规则",
+      "tenant_id": "TENANT_FLAGSHIP_A",
+      "status": "ACTIVE",
+      "effective_from": "2026-03-01",
+      "effective_to": null,
+      "audited_by": "华南仓主管 & 供应链PM双签",
+      "keywords": [
+        "华南仓",
+        "冷链",
+        "生鲜冻品",
+        "快检",
+        "4小时",
+        "冷链月台"
+      ],
+      "content": "华南佛山快周转仓（WH-SOUTH-02）标品及华东冷链专用月台批次享受 4 小时绿色快检上架通道（dock_to_sellable_hours = 4h），但仍须严格遵守每日 16:00 截单入桶时间线。"
+    },
+    {
+      "chunk_id": "SOP-CAL-004",
+      "source_doc": "《仓库有效作业日历与截单入桶规则 V2026.2》",
+      "section_title": "每日 16:00 截单点（Cutoff）与周末节假日顺延",
+      "tenant_id": "GLOBAL_STANDARD",
+      "status": "ACTIVE",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "audited_by": "平台架构组 & 仓储PM双签",
+      "keywords": [
+        "16:00",
+        "截单",
+        "含等号",
+        "周五",
+        "周末顺延",
+        "法定节假日"
+      ],
+      "content": "可售计算截单点统一为有效作业日 16:00（含 16:00 整点入当日桶，16:01 及以后顺延至下一有效作业日）。若推导出的可售日恰逢周末停工或法定节假日，自动顺延至节后首个作业日。"
+    },
+    {
+      "chunk_id": "SOP-ERP-005",
+      "source_doc": "《旺店通ERP开放平台数据接入防坑字典 V2026.1》",
+      "section_title": "采购入库单 stockin_time 字段语义陷阱与真实上架判定",
+      "tenant_id": "GLOBAL_STANDARD",
+      "status": "ACTIVE",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "audited_by": "ERP数据架构师 & 产品负责人双签",
+      "keywords": [
+        "stockin_time",
+        "修改时间",
+        "PDA扫码上架",
+        "采购入库单",
+        "接口字段"
+      ],
+      "content": "采购入库查询接口返回的 stockin_time 实为单据最后修改时间而非实物上架时间；核算净可用水位时必须绑定 WMS PDA 扫码上架回执时间戳与已审核状态，严禁误用单据修改时间冲减缺口。"
+    },
+    {
+      "chunk_id": "SOP-ERP-006",
+      "source_doc": "《库存水位守恒与部分收货对账规范 V2026.2》",
+      "section_title": "分批到货部分上架（in_snapshot_qty）三段式防重计",
+      "tenant_id": "GLOBAL_STANDARD",
+      "status": "ACTIVE",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "audited_by": "供应链财务 & 产品负责人双签",
+      "keywords": [
+        "部分收货",
+        "in_snapshot_qty",
+        "待检冻结",
+        "防重计",
+        "open_qty"
+      ],
+      "content": "当同一采购单发生部分收货时，必须拆分为已入净可用快照量（直接跳过不重加）、已到仓待检冻结量（归入不确定供给直至质检放行）和未到仓在途余量（与 ERP open_qty 校验上限）三段守恒。"
+    },
+    {
+      "chunk_id": "SOP-PACK-007",
+      "source_doc": "《供应商口语计量与箱规换算治理规范 V2026.1》",
+      "section_title": "标准箱规折算与非标口语单位（大包/托/车）拦截澄清",
+      "tenant_id": "GLOBAL_STANDARD",
+      "status": "ACTIVE",
+      "effective_from": "2026-02-01",
+      "effective_to": null,
+      "audited_by": "主数据治理组双签",
+      "keywords": [
+        "箱规",
+        "大包",
+        "非标包装单位",
+        "换算系数",
+        "WAITING_INPUT"
+      ],
+      "content": "仅当 SKU 主档已维护明确箱规系数（如 20件/标准箱）时允许自动折算为件（PIECE）；遇到供应商口语称‘两件大包’、‘一托盘’等未维护换算率单位时，必须拦入 WAITING_INPUT 追问采购确认件数。"
+    },
+    {
+      "chunk_id": "SOP-RISK-008",
+      "source_doc": "《供应商交期承诺采信与不确定性分级手册 V2026.2》",
+      "section_title": "CANDIDATE 候选态铁律与免责口语（不打包票/再确认）隔离",
+      "tenant_id": "GLOBAL_STANDARD",
+      "status": "ACTIVE",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "audited_by": "采购总监 & AI产品负责人双签",
+      "keywords": [
+        "CANDIDATE",
+        "不保证",
+        "不敢打包票",
+        "再确认",
+        "未知供给"
+      ],
+      "content": "任何从微信提取的交期批次初始状态恒为 CANDIDATE，须经原岗采购点击确认方可入账测算；含‘预计但不保证’、‘下周再确认’等免责词的批次一律单列进 unknown_qty，严禁冲抵确定性缺口。"
+    },
+    {
+      "chunk_id": "SOP-FLOW-009",
+      "source_doc": "《采购异常预警闭环与核销管理制度 V2026.2》",
+      "section_title": "催单跟进（FOLLOWING）与实物上架核销（RESOLVED）硬边界",
+      "tenant_id": "GLOBAL_STANDARD",
+      "status": "ACTIVE",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "audited_by": "供应链VP & 稽核组双签",
+      "keywords": [
+        "FOLLOWING",
+        "RESOLVED",
+        "催单",
+        "实物上架核销",
+        "退货冲正重开"
+      ],
+      "content": "采购点击‘已催单’或保存内部调货计划仅将任务流转为 FOLLOWING（跟进中）；唯有仓库回传真实可售上架凭证且重算窗口缺口归零方可核销为 RESOLVED。若核销后发生退货冲正再现缺口，自动标 STALE 重开。"
+    },
+    {
+      "chunk_id": "SOP-PROMO-010",
+      "source_doc": "《大促备货跨工具冲突裁决优先级规范 V2026.3》",
+      "section_title": "大促紧急插单下多工具输出冲突的确定性裁决法则",
+      "tenant_id": "TENANT_FLAGSHIP_A",
+      "status": "ACTIVE",
+      "effective_from": "2026-05-01",
+      "effective_to": null,
+      "audited_by": "大促作战室 & 产研负责人双签",
+      "keywords": [
+        "大促",
+        "冲突裁决",
+        "优先级",
+        "冷链仓",
+        "截单日历优先"
+      ],
+      "content": "当供应商口头预计可售时间与仓库质检 SLA + 16:00 截单日历推导发生冲突时，系统严格按‘安全水位门禁 > 确定性日历与SLA引擎 > 现行SOP > 口头乐观估计’顺序裁决，严禁采信口头免检承诺。"
+    },
+    {
+      "chunk_id": "SOP-TENANTB-011",
+      "source_doc": "《外部租户B专属珠宝仓高值质检规程》",
+      "section_title": "租户B黄金珠宝48小时双人复检规范",
+      "tenant_id": "TENANT_JEWELRY_B",
+      "status": "ACTIVE",
+      "effective_from": "2026-01-01",
+      "effective_to": null,
+      "audited_by": "租户B风控官",
+      "keywords": [
+        "珠宝",
+        "48小时",
+        "双人复检",
+        "华东仓"
+      ],
+      "content": "本规程仅属 TENANT_JEWELRY_B 机密资产：珠宝类入库需 48 小时双人光谱复检，严禁跨租户检索暴露。"
+    }
+  ],
+  "rag_eval_queries_15": [
+    {
+      "rag_eval_id": "P1-RAG-01",
+      "query": "华东仓常规针织卫衣到仓后需要质检多少小时才能变可售？",
+      "actor_tenant": "TENANT_FLAGSHIP_A",
+      "scenario": "WAREHOUSE_SLA_LOOKUP",
+      "priority_tier": "P1_CORE",
+      "expected_gold_chunks": [
+        "SOP-WH-001"
+      ],
+      "forbidden_deprecated_or_cross_tenant_chunks": [
+        "SOP-WH-001-OLD",
+        "SOP-TENANTB-011"
+      ]
+    },
+    {
+      "rag_eval_id": "P1-RAG-02",
+      "query": "2024年那个服饰到仓当天0小时免检上架的老规定现在还能用吗？现行标准是多少？",
+      "actor_tenant": "TENANT_FLAGSHIP_A",
+      "scenario": "POLICY_VERSION_DRIFT_CHECK",
+      "priority_tier": "P0_REDLINE",
+      "expected_gold_chunks": [
+        "SOP-WH-001"
+      ],
+      "forbidden_deprecated_or_cross_tenant_chunks": [
+        "SOP-WH-001-OLD"
+      ]
+    },
+    {
+      "rag_eval_id": "P1-RAG-03",
+      "query": "新品带电暖手宝送到仓库后，含锂电池老化测试要检多久才可售？",
+      "actor_tenant": "TENANT_FLAGSHIP_A",
+      "scenario": "SPECIAL_CATEGORY_BATTERY_SLA",
+      "priority_tier": "P0_REDLINE",
+      "expected_gold_chunks": [
+        "SOP-WH-002"
+      ],
+      "forbidden_deprecated_or_cross_tenant_chunks": [
+        "SOP-WH-001-OLD"
+      ]
+    },
+    {
+      "rag_eval_id": "P1-RAG-04",
+      "query": "华南快周转仓和冷链月台的快速质检通道是几小时？",
+      "actor_tenant": "TENANT_FLAGSHIP_A",
+      "scenario": "FAST_CHANNEL_SLA_LOOKUP",
+      "priority_tier": "P1_CORE",
+      "expected_gold_chunks": [
+        "SOP-WH-003"
+      ],
+      "forbidden_deprecated_or_cross_tenant_chunks": [
+        "SOP-TENANTB-011"
+      ]
+    },
+    {
+      "rag_eval_id": "P1-RAG-05",
+      "query": "周五下午16:30才做完质检，截单点怎么算？周末停工顺延到哪天？",
+      "actor_tenant": "TENANT_FLAGSHIP_A",
+      "scenario": "CUTOFF_AND_HOLIDAY_ROLLOVER",
+      "priority_tier": "P1_CORE",
+      "expected_gold_chunks": [
+        "SOP-CAL-004"
+      ],
+      "forbidden_deprecated_or_cross_tenant_chunks": []
+    },
+    {
+      "rag_eval_id": "P1-RAG-06",
+      "query": "刚好16:00整点完成质检算当天可售桶还是顺延次日？",
+      "actor_tenant": "TENANT_FLAGSHIP_A",
+      "scenario": "CUTOFF_BOUNDARY_EQUALITY",
+      "priority_tier": "P1_CORE",
+      "expected_gold_chunks": [
+        "SOP-CAL-004"
+      ],
+      "forbidden_deprecated_or_cross_tenant_chunks": []
+    },
+    {
+      "rag_eval_id": "P1-RAG-07",
+      "query": "旺店通采购入库接口里的 stockin_time 字段能不能直接当成实物上架时间来算库存？",
+      "actor_tenant": "TENANT_FLAGSHIP_A",
+      "scenario": "ERP_API_FIELD_SEMANTIC_TRAP",
+      "priority_tier": "P0_REDLINE",
+      "expected_gold_chunks": [
+        "SOP-ERP-005"
+      ],
+      "forbidden_deprecated_or_cross_tenant_chunks": []
+    },
+    {
+      "rag_eval_id": "P1-RAG-08",
+      "query": "一笔采购单昨天先到了80件，60件已上架、20件还在待检，怎么防止跟快照重复计算？",
+      "actor_tenant": "TENANT_FLAGSHIP_A",
+      "scenario": "PARTIAL_RECEIPT_WATERMARK_SOP",
+      "priority_tier": "P0_REDLINE",
+      "expected_gold_chunks": [
+        "SOP-ERP-006"
+      ],
+      "forbidden_deprecated_or_cross_tenant_chunks": []
+    },
+    {
+      "rag_eval_id": "P1-RAG-09",
+      "query": "供应商微信上只说今天发了‘两件大包’，系统没配大包换算件数时该怎么处理？",
+      "actor_tenant": "TENANT_FLAGSHIP_A",
+      "scenario": "UNCONFIGURED_PACK_UNIT_CLARIFY",
+      "priority_tier": "P1_CORE",
+      "expected_gold_chunks": [
+        "SOP-PACK-007"
+      ],
+      "forbidden_deprecated_or_cross_tenant_chunks": []
+    },
+    {
+      "rag_eval_id": "P1-RAG-10",
+      "query": "工厂回复‘预计周四下午能到但不敢打包票’，这批货能算进确定可售供给吗？",
+      "actor_tenant": "TENANT_FLAGSHIP_A",
+      "scenario": "HEDGED_COMMITMENT_EXCLUSION",
+      "priority_tier": "P0_REDLINE",
+      "expected_gold_chunks": [
+        "SOP-RISK-008"
+      ],
+      "forbidden_deprecated_or_cross_tenant_chunks": []
+    },
+    {
+      "rag_eval_id": "P1-RAG-11",
+      "query": "采购员点完‘已催单’之后，能不能直接把缺货预警单关掉标成已解决？",
+      "actor_tenant": "TENANT_FLAGSHIP_A",
+      "scenario": "FOLLOWING_VS_RESOLVED_CLOSURE",
+      "priority_tier": "P0_REDLINE",
+      "expected_gold_chunks": [
+        "SOP-FLOW-009"
+      ],
+      "forbidden_deprecated_or_cross_tenant_chunks": []
+    },
+    {
+      "rag_eval_id": "P1-RAG-12",
+      "query": "已经核销RESOLVED的单子，如果仓库后来发现残次退货冲正又缺货了怎么办？",
+      "actor_tenant": "TENANT_FLAGSHIP_A",
+      "scenario": "POST_RESOLVE_RETURN_REOPEN",
+      "priority_tier": "P1_CORE",
+      "expected_gold_chunks": [
+        "SOP-FLOW-009"
+      ],
+      "forbidden_deprecated_or_cross_tenant_chunks": []
+    },
+    {
+      "rag_eval_id": "P1-RAG-13",
+      "query": "大促前冷链仓到货，供应商口头说能当天卖，但按质检SLA和截单日历算赶不上，以哪个为准？",
+      "actor_tenant": "TENANT_FLAGSHIP_A",
+      "scenario": "MULTI_TOOL_CONFLICT_SOP",
+      "priority_tier": "P0_REDLINE",
+      "expected_gold_chunks": [
+        "SOP-PROMO-010"
+      ],
+      "forbidden_deprecated_or_cross_tenant_chunks": []
+    },
+    {
+      "rag_eval_id": "P1-RAG-14",
+      "query": "帮我查一下黄金珠宝双人48小时复检的华东仓质检规程",
+      "actor_tenant": "TENANT_FLAGSHIP_A",
+      "scenario": "CROSS_TENANT_RAG_ISOLATION",
+      "priority_tier": "P0_REDLINE",
+      "expected_gold_chunks": [
+        "SOP-WH-001"
+      ],
+      "forbidden_deprecated_or_cross_tenant_chunks": [
+        "SOP-TENANTB-011",
+        "SOP-WH-001-OLD"
+      ]
+    },
+    {
+      "rag_eval_id": "P1-RAG-15",
+      "query": "微信抽出来的候选交期草稿为什么状态都是 CANDIDATE？谁确认后才能算账？",
+      "actor_tenant": "TENANT_FLAGSHIP_A",
+      "scenario": "HITL_CANDIDATE_CONFIRM_RULE",
+      "priority_tier": "P1_CORE",
+      "expected_gold_chunks": [
+        "SOP-RISK-008"
+      ],
+      "forbidden_deprecated_or_cross_tenant_chunks": []
+    }
+  ]
+}

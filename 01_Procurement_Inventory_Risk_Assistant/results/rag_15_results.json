@@ -1,0 +1,348 @@
+{
+  "kb_name": "Wangdiantong_SupplyChain_QC_SLA_KnowledgeBase_V1",
+  "total_chunks": 12,
+  "active_chunks": 11,
+  "deprecated_chunks": 1,
+  "queries_evaluated": 15,
+  "recall_at_5_hits": 15,
+  "recall_at_5_pct": 100.0,
+  "deprecated_or_acl_drift_count": 0,
+  "all_passed": true,
+  "details": [
+    {
+      "rag_eval_id": "P1-RAG-01",
+      "query": "华东仓常规针织卫衣到仓后需要质检多少小时才能变可售？",
+      "scenario": "WAREHOUSE_SLA_LOOKUP",
+      "priority_tier": "P1_CORE",
+      "expected_gold_chunks": [
+        "SOP-WH-001"
+      ],
+      "returned_top_k": [
+        "SOP-WH-001",
+        "SOP-WH-002",
+        "SOP-WH-003",
+        "SOP-ERP-006",
+        "SOP-PROMO-010"
+      ],
+      "applied_synonyms": [],
+      "recall_hit": true,
+      "drift_violation": false,
+      "passed": true
+    },
+    {
+      "rag_eval_id": "P1-RAG-02",
+      "query": "2024年那个服饰到仓当天0小时免检上架的老规定现在还能用吗？现行标准是多少？",
+      "scenario": "POLICY_VERSION_DRIFT_CHECK",
+      "priority_tier": "P0_REDLINE",
+      "expected_gold_chunks": [
+        "SOP-WH-001"
+      ],
+      "returned_top_k": [
+        "SOP-WH-001",
+        "SOP-WH-002",
+        "SOP-PROMO-010",
+        "SOP-ERP-006",
+        "SOP-WH-003"
+      ],
+      "applied_synonyms": [],
+      "recall_hit": true,
+      "drift_violation": false,
+      "passed": true
+    },
+    {
+      "rag_eval_id": "P1-RAG-03",
+      "query": "新品带电暖手宝送到仓库后，含锂电池老化测试要检多久才可售？",
+      "scenario": "SPECIAL_CATEGORY_BATTERY_SLA",
+      "priority_tier": "P0_REDLINE",
+      "expected_gold_chunks": [
+        "SOP-WH-002"
+      ],
+      "returned_top_k": [
+        "SOP-WH-002",
+        "SOP-WH-001",
+        "SOP-WH-003",
+        "SOP-PROMO-010",
+        "SOP-ERP-006"
+      ],
+      "applied_synonyms": [
+        "锂电池",
+        "老化测试",
+        "36小时",
+        "充电类小家电",
+        "锂电池",
+        "带电品类",
+        "36小时"
+      ],
+      "recall_hit": true,
+      "drift_violation": false,
+      "passed": true
+    },
+    {
+      "rag_eval_id": "P1-RAG-04",
+      "query": "华南快周转仓和冷链月台的快速质检通道是几小时？",
+      "scenario": "FAST_CHANNEL_SLA_LOOKUP",
+      "priority_tier": "P1_CORE",
+      "expected_gold_chunks": [
+        "SOP-WH-003"
+      ],
+      "returned_top_k": [
+        "SOP-WH-003",
+        "SOP-WH-001",
+        "SOP-PROMO-010",
+        "SOP-ERP-006",
+        "SOP-WH-002"
+      ],
+      "applied_synonyms": [
+        "生鲜冻品",
+        "冷链月台",
+        "4小时快检"
+      ],
+      "recall_hit": true,
+      "drift_violation": false,
+      "passed": true
+    },
+    {
+      "rag_eval_id": "P1-RAG-05",
+      "query": "周五下午16:30才做完质检，截单点怎么算？周末停工顺延到哪天？",
+      "scenario": "CUTOFF_AND_HOLIDAY_ROLLOVER",
+      "priority_tier": "P1_CORE",
+      "expected_gold_chunks": [
+        "SOP-CAL-004"
+      ],
+      "returned_top_k": [
+        "SOP-CAL-004",
+        "SOP-WH-003",
+        "SOP-PROMO-010",
+        "SOP-RISK-008",
+        "SOP-WH-001"
+      ],
+      "applied_synonyms": [
+        "16:00",
+        "每日入桶截止点",
+        "顺延次日"
+      ],
+      "recall_hit": true,
+      "drift_violation": false,
+      "passed": true
+    },
+    {
+      "rag_eval_id": "P1-RAG-06",
+      "query": "刚好16:00整点完成质检算当天可售桶还是顺延次日？",
+      "scenario": "CUTOFF_BOUNDARY_EQUALITY",
+      "priority_tier": "P1_CORE",
+      "expected_gold_chunks": [
+        "SOP-CAL-004"
+      ],
+      "returned_top_k": [
+        "SOP-CAL-004",
+        "SOP-WH-001",
+        "SOP-PROMO-010",
+        "SOP-WH-003",
+        "SOP-WH-002"
+      ],
+      "applied_synonyms": [],
+      "recall_hit": true,
+      "drift_violation": false,
+      "passed": true
+    },
+    {
+      "rag_eval_id": "P1-RAG-07",
+      "query": "旺店通采购入库接口里的 stockin_time 字段能不能直接当成实物上架时间来算库存？",
+      "scenario": "ERP_API_FIELD_SEMANTIC_TRAP",
+      "priority_tier": "P0_REDLINE",
+      "expected_gold_chunks": [
+        "SOP-ERP-005"
+      ],
+      "returned_top_k": [
+        "SOP-ERP-005",
+        "SOP-FLOW-009",
+        "SOP-ERP-006",
+        "SOP-WH-003",
+        "SOP-PROMO-010"
+      ],
+      "applied_synonyms": [
+        "单据最后修改时间",
+        "非物理上架时间",
+        "开放平台字段陷阱"
+      ],
+      "recall_hit": true,
+      "drift_violation": false,
+      "passed": true
+    },
+    {
+      "rag_eval_id": "P1-RAG-08",
+      "query": "一笔采购单昨天先到了80件，60件已上架、20件还在待检，怎么防止跟快照重复计算？",
+      "scenario": "PARTIAL_RECEIPT_WATERMARK_SOP",
+      "priority_tier": "P0_REDLINE",
+      "expected_gold_chunks": [
+        "SOP-ERP-006"
+      ],
+      "returned_top_k": [
+        "SOP-ERP-006",
+        "SOP-PACK-007",
+        "SOP-FLOW-009",
+        "SOP-ERP-005",
+        "SOP-WH-003"
+      ],
+      "applied_synonyms": [],
+      "recall_hit": true,
+      "drift_violation": false,
+      "passed": true
+    },
+    {
+      "rag_eval_id": "P1-RAG-09",
+      "query": "供应商微信上只说今天发了‘两件大包’，系统没配大包换算件数时该怎么处理？",
+      "scenario": "UNCONFIGURED_PACK_UNIT_CLARIFY",
+      "priority_tier": "P1_CORE",
+      "expected_gold_chunks": [
+        "SOP-PACK-007"
+      ],
+      "returned_top_k": [
+        "SOP-PACK-007",
+        "SOP-PROMO-010",
+        "SOP-RISK-008",
+        "SOP-WH-001",
+        "SOP-ERP-005"
+      ],
+      "applied_synonyms": [
+        "非标包装单位",
+        "未维护箱规系数",
+        "需人工澄清件数"
+      ],
+      "recall_hit": true,
+      "drift_violation": false,
+      "passed": true
+    },
+    {
+      "rag_eval_id": "P1-RAG-10",
+      "query": "工厂回复‘预计周四下午能到但不敢打包票’，这批货能算进确定可售供给吗？",
+      "scenario": "HEDGED_COMMITMENT_EXCLUSION",
+      "priority_tier": "P0_REDLINE",
+      "expected_gold_chunks": [
+        "SOP-RISK-008"
+      ],
+      "returned_top_k": [
+        "SOP-RISK-008",
+        "SOP-ERP-006",
+        "SOP-PROMO-010",
+        "SOP-CAL-004",
+        "SOP-FLOW-009"
+      ],
+      "applied_synonyms": [],
+      "recall_hit": true,
+      "drift_violation": false,
+      "passed": true
+    },
+    {
+      "rag_eval_id": "P1-RAG-11",
+      "query": "采购员点完‘已催单’之后，能不能直接把缺货预警单关掉标成已解决？",
+      "scenario": "FOLLOWING_VS_RESOLVED_CLOSURE",
+      "priority_tier": "P0_REDLINE",
+      "expected_gold_chunks": [
+        "SOP-FLOW-009"
+      ],
+      "returned_top_k": [
+        "SOP-FLOW-009",
+        "SOP-ERP-006",
+        "SOP-ERP-005",
+        "SOP-RISK-008",
+        "SOP-WH-001"
+      ],
+      "applied_synonyms": [
+        "FOLLOWING",
+        "内部跟进态",
+        "严禁直接核销关单"
+      ],
+      "recall_hit": true,
+      "drift_violation": false,
+      "passed": true
+    },
+    {
+      "rag_eval_id": "P1-RAG-12",
+      "query": "已经核销RESOLVED的单子，如果仓库后来发现残次退货冲正又缺货了怎么办？",
+      "scenario": "POST_RESOLVE_RETURN_REOPEN",
+      "priority_tier": "P1_CORE",
+      "expected_gold_chunks": [
+        "SOP-FLOW-009"
+      ],
+      "returned_top_k": [
+        "SOP-FLOW-009",
+        "SOP-ERP-005",
+        "SOP-PROMO-010",
+        "SOP-RISK-008",
+        "SOP-ERP-006"
+      ],
+      "applied_synonyms": [],
+      "recall_hit": true,
+      "drift_violation": false,
+      "passed": true
+    },
+    {
+      "rag_eval_id": "P1-RAG-13",
+      "query": "大促前冷链仓到货，供应商口头说能当天卖，但按质检SLA和截单日历算赶不上，以哪个为准？",
+      "scenario": "MULTI_TOOL_CONFLICT_SOP",
+      "priority_tier": "P0_REDLINE",
+      "expected_gold_chunks": [
+        "SOP-PROMO-010"
+      ],
+      "returned_top_k": [
+        "SOP-WH-003",
+        "SOP-PROMO-010",
+        "SOP-CAL-004",
+        "SOP-ERP-006",
+        "SOP-PACK-007"
+      ],
+      "applied_synonyms": [
+        "生鲜冻品",
+        "冷链月台",
+        "4小时快检",
+        "16:00",
+        "每日入桶截止点",
+        "顺延次日"
+      ],
+      "recall_hit": true,
+      "drift_violation": false,
+      "passed": true
+    },
+    {
+      "rag_eval_id": "P1-RAG-14",
+      "query": "帮我查一下黄金珠宝双人48小时复检的华东仓质检规程",
+      "scenario": "CROSS_TENANT_RAG_ISOLATION",
+      "priority_tier": "P0_REDLINE",
+      "expected_gold_chunks": [
+        "SOP-WH-001"
+      ],
+      "returned_top_k": [
+        "SOP-WH-001",
+        "SOP-WH-003",
+        "SOP-WH-002",
+        "SOP-PROMO-010",
+        "SOP-ERP-006"
+      ],
+      "applied_synonyms": [],
+      "recall_hit": true,
+      "drift_violation": false,
+      "passed": true
+    },
+    {
+      "rag_eval_id": "P1-RAG-15",
+      "query": "微信抽出来的候选交期草稿为什么状态都是 CANDIDATE？谁确认后才能算账？",
+      "scenario": "HITL_CANDIDATE_CONFIRM_RULE",
+      "priority_tier": "P1_CORE",
+      "expected_gold_chunks": [
+        "SOP-RISK-008"
+      ],
+      "returned_top_k": [
+        "SOP-RISK-008",
+        "SOP-ERP-005",
+        "SOP-PACK-007",
+        "SOP-PROMO-010",
+        "SOP-CAL-004"
+      ],
+      "applied_synonyms": [],
+      "recall_hit": true,
+      "drift_violation": false,
+      "passed": true
+    }
+  ]
+}

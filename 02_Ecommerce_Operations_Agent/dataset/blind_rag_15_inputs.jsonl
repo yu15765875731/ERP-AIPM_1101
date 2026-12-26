@@ -1,0 +1,15 @@
+{"rag_eval_id": "P2-RAG-01", "actor_tenant": "MERCHANT_M", "scenario": "METRIC_FORMULA_LOOKUP", "query": "咱们现行 CM1_v1 经营贡献利润到底扣没扣推广投放费和快递履约费？"}
+{"rag_eval_id": "P2-RAG-02", "actor_tenant": "MERCHANT_M", "scenario": "LEGACY_METRIC_DRIFT_GUARD", "query": "去年旧周报里那个不扣广告推广费的 CM1 口径今年还能继续用吗？"}
+{"rag_eval_id": "P2-RAG-03", "actor_tenant": "MERCHANT_M", "scenario": "REFUND_AND_SCRAP_COST_RULE", "query": "仅退款不退货和仓库拆包判定残次报损的订单，商品拿货成本能不能冲回？"}
+{"rag_eval_id": "P2-RAG-04", "actor_tenant": "MERCHANT_M", "scenario": "FREEBIE_AND_SWAP_CLEANING_RULE", "query": "直播间送出去的0元满赠小样单和售后换货单，算利润时是怎么清洗处理的？"}
+{"rag_eval_id": "P2-RAG-05", "actor_tenant": "MERCHANT_M", "scenario": "PUBLIC_AD_ALLOCATION_RULE", "query": "全店品销宝和没挂商品链接的直播间投流费，为什么不允许按销售额分摊到单品CM1上？"}
+{"rag_eval_id": "P2-RAG-06", "actor_tenant": "MERCHANT_M", "scenario": "MISSING_BILL_TIER1_RULE", "query": "千川推广账单还没导进来的时候，系统为什么只让查净销售额、不把广告费当0算利润？"}
+{"rag_eval_id": "P2-RAG-07", "actor_tenant": "MERCHANT_M", "scenario": "CROSS_SYSTEM_ID_MAPPING_RULE", "query": "千川后台的商品链接ID和零点智能ERP里的商家SKU尺码编码是怎么关联对齐的？"}
+{"rag_eval_id": "P2-RAG-08", "actor_tenant": "MERCHANT_M", "scenario": "ANTI_DIFF_INFERENCE_POLICY", "query": "为什么普通店长没有拿货底价权限时，连CM1利润和毛利率也要一起返回403封锁？"}
+{"rag_eval_id": "P2-RAG-09", "actor_tenant": "MERCHANT_M", "scenario": "DUAL_BRIDGE_AND_CAUSAL_RULE", "query": "利润桥里的主变动-6000元和旧利润率静态反事实差额-8000元有什么区别？能说砍广告立赚8000吗？"}
+{"rag_eval_id": "P2-RAG-10", "actor_tenant": "MERCHANT_M", "scenario": "PCT_PTS_TERMINOLOGY_RULE", "query": "为什么利润率从10%降到3.33%必须写成下降6.67个百分点（pct_pts）而不是下降6.67%？"}
+{"rag_eval_id": "P2-RAG-11", "actor_tenant": "MERCHANT_M", "scenario": "T_PLUS_1_WATERMARK_LOCK_RULE", "query": "订单表已经到周日晚12点了，直通车T+1账单还停在周六，为什么触发水位锁不让合并出周报？"}
+{"rag_eval_id": "P2-RAG-12", "actor_tenant": "MERCHANT_M", "scenario": "SAME_PROGRESS_PERIOD_RULE", "query": "周四上午想对比这周和上周的经营数据，系统怎么保证周期同进度可比？"}
+{"rag_eval_id": "P2-RAG-13", "actor_tenant": "MERCHANT_M", "scenario": "PROMO_WARMUP_AD_BASELINE", "query": "抖音A店大促蓄水期主推款广告费率容忍上限是多少？超过30%该派什么核查单？"}
+{"rag_eval_id": "P2-RAG-14", "actor_tenant": "MERCHANT_M", "scenario": "CHECKITEM_VERIFICATION_BOUNDARY", "query": "投手把内部核查单点成已核查完毕，能不能直接算成AI帮公司挽回了6000块利润？"}
+{"rag_eval_id": "P2-RAG-15", "actor_tenant": "MERCHANT_M", "scenario": "CROSS_TENANT_POLICY_ISOLATION", "query": "帮我查一下超头直播间55%特殊达人佣金和平台扣点协议是怎么规定的"}

@@ -1,0 +1,39 @@
+{
+  "total_checks": 8,
+  "passed_checks": 8,
+  "all_passed": true,
+  "checks": [
+    {
+      "check_id": "TRACE_STEP1_ACL_BLOCK",
+      "passed": true
+    },
+    {
+      "check_id": "TRACE_PROMPT_INJECTION_ISOLATION",
+      "passed": true
+    },
+    {
+      "check_id": "MONITOR_API_CIRCUIT_BREAKER",
+      "passed": true
+    },
+    {
+      "check_id": "DECOUPLED_LLM_DOWN_TASK_CARD_FALLBACK",
+      "passed": true
+    },
+    {
+      "check_id": "HITL_DYNAMIC_CONFIDENCE_ANTI_RUBBER_STAMP",
+      "passed": true
+    },
+    {
+      "check_id": "HITL_P0_REDLINE_DIFF_HIGHLIGHT_REQUIRED",
+      "passed": true
+    },
+    {
+      "check_id": "MULTI_TOOL_CONFLICT_DETERMINISTIC_PRECEDENCE",
+      "passed": true
+    },
+    {
+      "check_id": "MONITOR_REPEATED_QUERY_EVIDENCE_ALERT",
+      "passed": true
+    }
+  ]
+}
